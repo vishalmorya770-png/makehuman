@@ -73,11 +73,15 @@ def add(e, kind, name, loc, rot_z=0.0, **kw):
 
 # ------------------------------------------------------------------ interiors
 @env
-def kitchen(variant='modern'):
-    e = Env('kitchen'); room(e, 4.6, 4.4, 2.7, 'wood_floor', 'wall_paint', back_wall=M.get('paint', color='#cdb79a'))
+def kitchen(variant='warm'):
+    # variant 'warm' (reference-matched, v3 default): deeper walls, teal cabinets, wood tops -> richer, less white frame
+    warm = variant != 'modern_white'
+    wall = M.get('paint', color='#b98f6a') if warm else 'wall_paint'
+    e = Env('kitchen'); room(e, 4.6, 4.4, 2.7, 'wood_floor', wall, back_wall=M.get('paint', color='#8f5a3c' if warm else '#cdb79a'))
+    body = '#2f6f73' if warm else '#e9e5dc'; top = 'wood_light' if warm else 'granite'
     # L-shaped counter along the back wall and the right wall
-    add(e, 'counter', 'Counter', (-0.3, 2.2 - 0.31, 0), w=3.4)
-    add(e, 'counter', 'CounterR', (2.3 - 0.31, -0.2, 0), -90, w=2.2, upper=False)
+    add(e, 'counter', 'Counter', (-0.3, 2.2 - 0.31, 0), w=3.4, body=body, top=top)
+    add(e, 'counter', 'CounterR', (2.3 - 0.31, -0.2, 0), -90, w=2.2, upper=False, body=body, top=top)
     s = add(e, 'sink', 'Sink', (-0.9, 1.78, 0.92))
     add(e, 'stove', 'Stove', (0.6, 1.8, 0.9))
     add(e, 'kettle', 'Kettle', (0.75, 1.75, 0.92))

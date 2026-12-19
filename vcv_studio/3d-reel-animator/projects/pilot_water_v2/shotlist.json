@@ -6,15 +6,15 @@
    "f1": 45,
    "kind": "wide",
    "move": "push_in",
-   "lens": 30,
+   "lens": 36,
    "fstop": 4.0,
    "camera": "CAM_s01_hook",
    "subject": "Aman",
    "side": null,
    "cam_loc": [
-    0.249,
-    -0.985,
-    1.75
+    0.25,
+    -0.996,
+    1.7
    ]
   },
   {

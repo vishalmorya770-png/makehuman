@@ -167,6 +167,7 @@ def to_post(sb, TL, anchors=None):
             post['overlays'].append(o)
         if s.get('subtitles'): post.update({k: v for k, v in s['subtitles'].items() if k in ('cap_y', 'cap_size')})
     if P.get('music', {}).get('end'): post['music_end'] = P['music']['end']
+    if P.get('grade'): post['grade'] = P['grade']
     return post
 
 

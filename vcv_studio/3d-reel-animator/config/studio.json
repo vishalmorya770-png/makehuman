@@ -2,11 +2,28 @@
   "brand": "VishalCartoonVerse",
   "version": "3.0",
   "default_workflow": "CINEMATIC",
-  "workflows": ["CINEMATIC", "FAST"],
+  "workflows": [
+    "CINEMATIC",
+    "FAST"
+  ],
   "engine": "EEVEE",
-  "engine_options": ["EEVEE", "CYCLES"],
-  "output": {"resolution": [1080, 1920], "fps": 30, "container": "mp4", "video_codec": "libx264", "crf": 18,
-             "audio_codec": "aac", "audio_bitrate": "192k", "pix_fmt": "yuv420p"},
+  "engine_options": [
+    "EEVEE",
+    "CYCLES"
+  ],
+  "output": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "container": "mp4",
+    "video_codec": "libx264",
+    "crf": 18,
+    "audio_codec": "aac",
+    "audio_bitrate": "192k",
+    "pix_fmt": "yuv420p"
+  },
   "quality_presets": {
     "proxy": "25% (270x480), 8 EEVEE / 4 Cycles samples, no motion blur - layout check",
     "preview": "50% (540x960), 16 EEVEE / 12 Cycles samples - scene approval",
@@ -22,10 +39,38 @@
     "resume_render": true,
     "tips": "Render scene by scene (render_scenes.bat). Close the browser while rendering. EEVEE on Intel UHD: about 2-8 s per 1080p frame for a character interior (estimate, not measured on that laptop)."
   },
-  "duration_target_s": [60, 75],
-  "captions": {"font": "templates/test1/fonts/Mukta-ExtraBold.ttf", "y": 0.70, "size": 92, "keyword_color": "#ffd23f",
-               "outline": 7, "max_words": 4},
-  "graphics_colors": {"danger": "#ff4d4d", "correct": "#3ddc84", "explain": "#2ee6ff", "label": "#ffd23f"},
-  "audio": {"target_lufs": -14, "true_peak": -1.0, "music_bed_db": -11, "duck_db": 6},
-  "default_narrator": "arjun"
+  "duration_target_s": [
+    60,
+    75
+  ],
+  "captions": {
+    "font": "templates/test1/fonts/Mukta-ExtraBold.ttf",
+    "y": 0.7,
+    "size": 92,
+    "keyword_color": "#ffd23f",
+    "outline": 7,
+    "max_words": 4
+  },
+  "graphics_colors": {
+    "danger": "#ff4d4d",
+    "correct": "#3ddc84",
+    "explain": "#2ee6ff",
+    "label": "#ffd23f"
+  },
+  "audio": {
+    "target_lufs": -14,
+    "true_peak": -1.0,
+    "music_bed_db": -11,
+    "duck_db": 6
+  },
+  "default_narrator": "arjun",
+  "grade": {
+    "bloom": 0.15,
+    "contrast": 1.25,
+    "saturation": 1.45,
+    "brightness": -0.06,
+    "gamma": 0.88,
+    "vignette": "PI/5",
+    "_note": "reference-matched in the pilot review: refs are darker, more contrasty and saturated than the v1 post chain"
+  }
 }

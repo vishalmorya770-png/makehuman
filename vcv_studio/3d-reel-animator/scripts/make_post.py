@@ -171,9 +171,11 @@ fps = C.get('fps', 24)
 inputs = ['-framerate', str(fps), '-start_number', '1', '-i', 'frames/%04d.png', '-i', 'audio_mix.wav']
 ALL = chunks + OVS
 for c in ALL: inputs += ['-i', c['file']]
+G = dict({'bloom': 0.55, 'contrast': 1.0, 'saturation': 1.0, 'brightness': 0.0, 'gamma': 1.0, 'vignette': 'PI/6'}, **C.get('grade', {}))
 fc = (f"[0:v]scale=1080:1920:flags=lanczos,format=gbrp,split[a][b];"
-      f"[b]curves=all='0/0 0.72/0 1/1',gblur=sigma=28[g];[a][g]blend=all_mode=screen:all_opacity=0.55,"
-      f"vignette=angle=PI/6,format=yuv420p[v0]")
+      f"[b]curves=all='0/0 0.72/0 1/1',gblur=sigma=28[g];[a][g]blend=all_mode=screen:all_opacity={G['bloom']},"
+      f"eq=contrast={G['contrast']}:saturation={G['saturation']}:brightness={G['brightness']}:gamma={G['gamma']},"
+      f"vignette=angle={G['vignette']},format=yuv420p[v0]")   # grade: see config/studio.json "grade" (reference-matched)
 for i, c in enumerate(ALL):
     fc += f";[v{i}][{i + 2}:v]overlay=0:0:enable='between(t,{c['start']:.3f},{c['end'] - 0.001:.3f})'[v{i + 1}]"
 last = f'v{len(ALL)}'
