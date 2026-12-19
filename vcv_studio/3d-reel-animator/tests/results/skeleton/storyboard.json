@@ -1,0 +1,458 @@
+{
+ "project": {
+  "title": "test topic",
+  "mode": "B_what_if",
+  "topic": "test topic",
+  "fps": 30,
+  "quality": "preview",
+  "engine": "EEVEE",
+  "narrator": "arjun",
+  "duration_target": [
+   54.0,
+   66.0
+  ],
+  "facts": []
+ },
+ "environment": {
+  "name": "kitchen"
+ },
+ "cast": [
+  {
+   "id": "aman",
+   "spot": "center"
+  }
+ ],
+ "props": [],
+ "scenes": [
+  {
+   "id": "s01_hook_1",
+   "beat": "hook",
+   "camera": {
+    "shot": "close_up",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "one striking line + image in the first 2 s (\"सोचो, अगर तुम...\")",
+   "narration": "TODO (hook) लिखो",
+   "captions": []
+  },
+  {
+   "id": "s02_hook_2",
+   "beat": "hook",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s03_curiosity_gap_1",
+   "beat": "curiosity_gap",
+   "camera": {
+    "shot": "reaction",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "the question the viewer now needs answered",
+   "narration": "TODO (curiosity_gap) लिखो",
+   "captions": []
+  },
+  {
+   "id": "s04_curiosity_gap_2",
+   "beat": "curiosity_gap",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s05_setup_1",
+   "beat": "setup",
+   "camera": {
+    "shot": "wide",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "who, where, normal situation",
+   "narration": "TODO (setup) लिखो",
+   "captions": []
+  },
+  {
+   "id": "s06_setup_2",
+   "beat": "setup",
+   "camera": {
+    "shot": "close_up",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s07_setup_3",
+   "beat": "setup",
+   "camera": {
+    "shot": "close_up",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s08_demonstration_1",
+   "beat": "demonstration",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "show the thing happening, in the body/world",
+   "narration": "TODO (demonstration) लिखो",
+   "captions": []
+  },
+  {
+   "id": "s09_demonstration_2",
+   "beat": "demonstration",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s10_demonstration_3",
+   "beat": "demonstration",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s11_demonstration_4",
+   "beat": "demonstration",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s12_explanation_1",
+   "beat": "explanation",
+   "camera": {
+    "shot": "demonstration",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "the simple why (x-ray, cutaway, labels)",
+   "narration": "TODO (explanation) लिखो",
+   "captions": []
+  },
+  {
+   "id": "s13_explanation_2",
+   "beat": "explanation",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s14_explanation_3",
+   "beat": "explanation",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s15_explanation_4",
+   "beat": "explanation",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s16_explanation_5",
+   "beat": "explanation",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s17_escalation_1",
+   "beat": "escalation",
+   "camera": {
+    "shot": "close_up",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "raise the stakes / bigger number / what if it goes further",
+   "narration": "TODO (escalation) लिखो",
+   "captions": []
+  },
+  {
+   "id": "s18_escalation_2",
+   "beat": "escalation",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s19_escalation_3",
+   "beat": "escalation",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s20_escalation_4",
+   "beat": "escalation",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s21_twist_1",
+   "beat": "twist",
+   "camera": {
+    "shot": "reaction",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "the surprising fact",
+   "narration": "TODO (twist) लिखो",
+   "captions": []
+  },
+  {
+   "id": "s22_twist_2",
+   "beat": "twist",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s23_twist_3",
+   "beat": "twist",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s24_payoff_1",
+   "beat": "payoff",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "resolve: what it means for the viewer",
+   "narration": "TODO (payoff) लिखो",
+   "captions": []
+  },
+  {
+   "id": "s25_payoff_2",
+   "beat": "payoff",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s26_payoff_3",
+   "beat": "payoff",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s27_ending_1",
+   "beat": "ending",
+   "camera": {
+    "shot": "wide",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "button: joke or callback",
+   "narration": "TODO (ending) लिखो",
+   "captions": []
+  },
+  {
+   "id": "s28_ending_2",
+   "beat": "ending",
+   "camera": {
+    "shot": "close_up",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  },
+  {
+   "id": "s29_cta_1",
+   "beat": "cta",
+   "camera": {
+    "shot": "close_up",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "follow / comment prompt in one short line",
+   "narration": "TODO (cta) लिखो",
+   "captions": []
+  },
+  {
+   "id": "s30_cta_2",
+   "beat": "cta",
+   "camera": {
+    "shot": "medium",
+    "subject": "aman"
+   },
+   "actions": [],
+   "expressions": [],
+   "sfx": [],
+   "overlays": [],
+   "_todo": "cutaway / reaction / insert",
+   "duration": 2.0
+  }
+ ]
+}

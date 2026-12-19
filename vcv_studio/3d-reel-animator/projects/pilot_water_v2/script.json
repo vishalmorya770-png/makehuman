@@ -1,0 +1,53 @@
+{
+ "voice": "arjun",
+ "speed": 1.1,
+ "fps": 30,
+ "lead": 0.3,
+ "gap": 0.14,
+ "tail": 0.9,
+ "lines": [
+  {
+   "text": "सोचो, तुमने अभी एक गिलास पानी पिया।",
+   "caps": [
+    "सोचो,",
+    "तुमने अभी",
+    "एक गिलास *पानी* पिया"
+   ],
+   "scene": "s01_hook"
+  },
+  {
+   "text": "पर ये पानी जाता कहाँ है?",
+   "caps": [
+    "पर ये पानी",
+    "जाता *कहाँ* है?"
+   ],
+   "scene": "s03_glass_down",
+   "gap": 0.2
+  },
+  {
+   "text": "पहले पेट में, और सिर्फ़ पाँच मिनट में, ये खून तक पहुँचने लगता है!",
+   "caps": [
+    "पहले *पेट* में,",
+    "और सिर्फ़",
+    "*5 मिनट* में,",
+    "ये *खून* तक",
+    "पहुँचने लगता है!"
+   ],
+   "scene": "s05_xray_stomach"
+  },
+  {
+   "text": "लेकिन मज़े की बात? प्यास तो पहले घूँट पर ही बुझ जाती है!",
+   "caps": [
+    "लेकिन मज़े की बात?",
+    "*प्यास* तो",
+    "पहले घूँट पर ही",
+    "बुझ जाती है!"
+   ],
+   "scene": "s07_twist"
+  }
+ ],
+ "_facts": [
+  "Drunk water appears in blood plasma within about 5 minutes; about half of a 300 mL drink is absorbed in ~11-13 minutes (Peronnet F. et al. (2012) Eur J Appl Physiol 112:4091-4099, deuterium-labelled water)",
+  "Thirst is relieved within seconds of drinking, before the blood changes, by signals from the mouth and throat (Zimmerman C.A. et al. (2016) Nature 537:680-684)"
+ ]
+}

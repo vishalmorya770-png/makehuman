@@ -1,0 +1,12 @@
+{
+ "_note": "Voice bank. All local and free: Kokoro (kokoro-onnx) Hindi voices, blended, then pitch-shifted with ffmpeg rubberband. mix = weights of Kokoro base voices. pitch in semitones. formant: preserved keeps the voice natural, shifted makes it bigger or smaller. fx: none | narrator | warm | old.",
+ "ananya":  {"gender": "female", "label": "अनन्या: युवा महिला, साफ़ और दोस्ताना",     "mix": {"hf_alpha": 1.0},                  "speed": 1.00, "pitch": 0.0,  "formant": "preserved", "fx": "warm"},
+ "meera":   {"gender": "female", "label": "मीरा: शांत, भरोसेमंद, न्यूज़ जैसी",          "mix": {"hf_beta": 1.0},                   "speed": 0.97, "pitch": 0.0,  "formant": "preserved", "fx": "warm"},
+ "kavya":   {"gender": "female", "label": "काव्या: बच्ची या किशोरी, तेज़ और चुलबुली",    "mix": {"hf_alpha": 0.6, "hf_beta": 0.4}, "speed": 1.07, "pitch": 2.5,  "formant": "shifted",   "fx": "warm"},
+ "sunita":  {"gender": "female", "label": "सुनीता: माँ या आंटी, गहरी और गर्म",          "mix": {"hf_beta": 0.7, "hf_alpha": 0.3}, "speed": 0.93, "pitch": -2.0, "formant": "preserved", "fx": "warm"},
+ "arjun":   {"gender": "male",   "label": "अर्जुन: युवा पुरुष, सीधा और साफ़",            "mix": {"hm_omega": 1.0},                  "speed": 1.00, "pitch": 0.0,  "formant": "preserved", "fx": "warm"},
+ "rohan":   {"gender": "male",   "label": "रोहन: दोस्ताना, थोड़ा हल्का",                "mix": {"hm_psi": 1.0},                    "speed": 1.02, "pitch": 0.0,  "formant": "preserved", "fx": "warm"},
+ "kabir":   {"gender": "male",   "label": "कबीर: लड़का या किशोर, जोश वाला",            "mix": {"hm_psi": 0.6, "hm_omega": 0.4},   "speed": 1.08, "pitch": 2.5,  "formant": "shifted",   "fx": "warm"},
+ "dada":    {"gender": "male",   "label": "दादा: बुज़ुर्ग, धीमा और भारी",                "mix": {"hm_omega": 0.7, "hm_psi": 0.3},   "speed": 0.88, "pitch": -3.0, "formant": "preserved", "fx": "old"},
+ "bhairav": {"gender": "male",   "label": "भैरव: नैरेटर, भारी और गहरी आवाज़ (हेवी पिच)", "mix": {"hm_omega": 0.8, "hm_psi": 0.2},   "speed": 0.94, "pitch": -5.5, "formant": "shifted",   "fx": "narrator"}
+}

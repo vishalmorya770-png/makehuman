@@ -1,0 +1,51 @@
+{
+ "id": "meera",
+ "name": "Meera",
+ "role": "mother / doctor / teacher",
+ "description": "Indian woman ~45, chin-length black bob, maroon long-sleeve top, black trousers, dark shoes",
+ "voice": "sunita",
+ "body": {
+  "gender": 0.0,
+  "age": 45,
+  "races": {
+   "caucasian": 0.38,
+   "asian": 0.25,
+   "african": 0.37
+  },
+  "muscle": 0.45,
+  "weight": 0.55,
+  "height": 0.42,
+  "proportions": 0.6
+ },
+ "skin": {
+  "tone": [
+   0.32,
+   0.17,
+   0.1
+  ],
+  "lip": [
+   0.28,
+   0.085,
+   0.08
+  ],
+  "beard": 0.0
+ },
+ "hair": {
+  "style": "bob",
+  "melanin": 0.97,
+  "count": 60000,
+  "scalp_tint": 0.6,
+  "brow_thickness": 0.0034,
+  "brow_count": 1300,
+  "brow_melanin": 0.99,
+  "brow_redness": 0.05
+ },
+ "outfit": {
+  "top": "#6e1f2d",
+  "sleeves": "long",
+  "pants": "#1c1c1e",
+  "pants_kind": "plain",
+  "shoes": "#222222",
+  "soles": "#111111"
+ }
+}

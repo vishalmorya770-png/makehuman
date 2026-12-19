@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VishalCartoonVerse executable storyboard v3",
+  "description": "One file = one video. studio/storyboard.py validates it and exports script.json + post.json; studio/executor.py builds the Blender scene from it. Times inside a scene are seconds from the scene start.",
+  "type": "object",
+  "required": ["project", "environment", "cast", "scenes"],
+  "properties": {
+    "project": {
+      "type": "object",
+      "required": ["title", "mode"],
+      "properties": {
+        "title": {"type": "string"},
+        "mode": {"enum": ["A_educational", "B_what_if", "C_true_story"]},
+        "topic": {"type": "string"},
+        "fps": {"type": "integer", "enum": [24, 25, 30], "default": 30},
+        "resolution": {"type": "array", "items": {"type": "integer"}, "minItems": 2, "maxItems": 2, "default": [1080, 1920]},
+        "quality": {"enum": ["proxy", "preview", "standard", "high"], "default": "preview"},
+        "engine": {"enum": ["EEVEE", "CYCLES"], "default": "EEVEE"},
+        "narrator": {"type": "string", "default": "arjun"},
+        "speed": {"type": "number", "default": 1.1},
+        "duration_target": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+        "facts": {"type": "array", "items": {"type": "object", "required": ["claim", "source"],
+                  "properties": {"claim": {"type": "string"}, "source": {"type": "string"}, "verified": {"type": "boolean"}}}},
+        "music": {"type": "object"},
+        "loudness": {"type": "number", "default": -14}
+      }
+    },
+    "environment": {
+      "type": "object", "required": ["name"],
+      "properties": {"name": {"type": "string"}, "lighting": {"type": "string"}, "light_target": {"type": "array"}, "kwargs": {"type": "object"}}
+    },
+    "cast": {
+      "type": "array", "minItems": 1,
+      "items": {"type": "object", "required": ["id"],
+                "properties": {"id": {"type": "string"}, "name": {"type": "string"}, "spot": {"type": "string"},
+                               "loc": {"type": "array", "items": {"type": "number"}, "minItems": 3, "maxItems": 3},
+                               "facing": {"type": "number"}, "seated": {"type": "boolean"}, "colors": {"type": "object"}}}
+    },
+    "props": {
+      "type": "array",
+      "items": {"type": "object", "required": ["id"],
+                "properties": {"id": {"type": "string"}, "use": {"type": "string", "description": "existing environment prop name"},
+                               "make": {"type": "string", "description": "props.py builder"}, "loc": {"type": "array"},
+                               "rot_z": {"type": "number"}, "params": {"type": "object"}}}
+    },
+    "scenes": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "camera"],
+        "properties": {
+          "id": {"type": "string"},
+          "beat": {"enum": ["hook", "curiosity_gap", "setup", "demonstration", "explanation", "escalation", "twist", "payoff", "ending", "cta"]},
+          "duration": {"type": "number", "minimum": 0.4, "maximum": 8},
+          "narration": {"type": "string", "description": "spoken Devanagari text of this scene (empty = no new line)"},
+          "captions": {"type": "array", "items": {"type": "string"}, "description": "caption chunks, *keyword* highlighted"},
+          "characters": {"type": "array", "items": {"type": "string"}},
+          "appearance": {"type": "object", "description": "per-scene look: {actor: 'xray'|'real'}"},
+          "actions": {"type": "array", "items": {"type": "object", "required": ["actor", "do"],
+                      "properties": {"actor": {"type": "string"}, "do": {"type": "string"}, "at": {"type": "number"}, "args": {"type": "object"}}}},
+          "expressions": {"type": "array", "items": {"type": "object", "required": ["actor", "face"],
+                          "properties": {"actor": {"type": "string"}, "face": {"type": "string"}, "at": {"type": "number"}, "amount": {"type": "number"}}}},
+          "environment": {"type": "string", "description": "must equal the project environment (one location per storyboard in v3)"},
+          "props": {"type": "array", "items": {"type": "string"}},
+          "camera": {"type": "object", "required": ["shot"],
+                     "properties": {"shot": {"type": "string"}, "subject": {}, "move": {"type": "string"}, "az": {"type": "number"},
+                                    "dist": {"type": "number"}, "h": {}, "aim": {"type": "string"}, "lens": {"type": "number"},
+                                    "fstop": {"type": "number"}, "orbit": {"type": "number"}, "keys": {"type": "integer"}}},
+          "lighting": {"type": "object", "properties": {"dim": {"type": "number"}, "flash": {"type": "string"}}},
+          "animation": {"type": "object", "description": "free notes for the animator (not executed)"},
+          "vfx": {"type": "array", "items": {"type": "object", "required": ["type"]}},
+          "subtitles": {"type": "object", "description": "caption style overrides (y, size)"},
+          "sfx": {"type": "array", "items": {"type": "object", "required": ["kind"], "properties": {"kind": {"type": "string"}, "at": {"type": "number"}, "gain": {"type": "number"}}}},
+          "music": {"type": "object"},
+          "overlays": {"type": "array", "items": {"type": "object", "required": ["kind"]}},
+          "transition": {"enum": ["cut", "whip", "flash", "fade_black"], "default": "cut"},
+          "render": {"type": "object", "description": "per-scene overrides: quality, samples"}
+        }
+      }
+    }
+  }
+}

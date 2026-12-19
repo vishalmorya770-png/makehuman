@@ -1,0 +1,41 @@
+{
+  "_doc": "Shot classification library. Each type: reference examples (ref id + second, see docs/reference_analysis/sheets), and a camera recipe the camera director executes. Recipe coordinates are relative to the SUBJECT: az = degrees around the subject measured from the direction the subject faces (0 = in front, 90 = subject's left, 180 = behind), dist = metres from the aim point, h = camera height in metres above the floor (or 'aim+X'), aim = body point or prop ('head','chest','hips','hands','feet','prop','full'), lens mm, fstop, move = default motivated move. 'why' says what the shot communicates.",
+  "types": {
+    "establishing": {"examples": [["ref1", 0], ["ref2", 52], ["ref3", 0], ["ref4", 26]], "az": 35, "dist": 6.5, "h": 2.6, "aim": "hips", "lens": 24, "fstop": 5.6, "move": "push_in", "why": "where are we, who is here"},
+    "wide": {"examples": [["ref1", 36], ["ref3", 5], ["ref4", 24]], "az": 30, "dist": 4.2, "h": 1.5, "aim": "hips", "lens": 28, "fstop": 4.0, "move": "track_lateral", "why": "the whole action and the space around it"},
+    "full_body": {"examples": [["ref3", 2], ["ref1", 11]], "az": 20, "dist": 3.2, "h": 1.2, "aim": "hips", "lens": 35, "fstop": 2.8, "move": "push_in", "why": "body language, a full action (jump, walk, fall)"},
+    "medium": {"examples": [["ref1", 13], ["ref2", 14], ["ref3", 11]], "az": 25, "dist": 1.6, "h": 1.45, "aim": "chest", "lens": 40, "fstop": 2.2, "move": "push_in", "why": "action plus face"},
+    "close_up": {"examples": [["ref1", 35], ["ref2", 16], ["ref3", 4], ["ref4", 2]], "az": 15, "dist": 0.75, "h": "aim+0.02", "aim": "head", "lens": 55, "fstop": 1.8, "move": "push_in", "why": "emotion, reaction"},
+    "extreme_close_up": {"examples": [["ref1", 6], ["ref2", 35], ["ref4", 4]], "az": 8, "dist": 0.42, "h": "aim+0.01", "aim": "head", "lens": 85, "fstop": 1.6, "move": "push_in_slow", "why": "the moment of realisation, the eyes"},
+    "macro": {"examples": [["ref1", 31], ["ref3", 16], ["ref3", 66], ["ref4", 7]], "az": 40, "dist": 0.35, "h": "aim+0.06", "aim": "prop", "lens": 85, "fstop": 1.4, "move": "drift_up", "why": "the object that matters, its detail"},
+    "insert": {"examples": [["ref2", 21], ["ref4", 22]], "az": 0, "dist": 0.5, "h": "aim+0.05", "aim": "prop", "lens": 60, "fstop": 2.0, "move": "push_in", "why": "read a screen, a document, a number"},
+    "pov": {"examples": [["ref3", 0], ["ref3", 9], ["ref2", 30], ["ref1", 70]], "az": 180, "dist": 0.12, "h": "eye", "aim": "hands", "lens": 24, "fstop": 2.8, "move": "handheld", "why": "YOU are doing it (imagination prompt: 'socho agar tum...')"},
+    "over_shoulder": {"examples": [["ref4", 31], ["ref1", 52]], "az": 160, "dist": 0.9, "h": "aim+0.12", "aim": "other", "lens": 45, "fstop": 2.2, "move": "push_in_slow", "why": "one character looking at another / at a thing"},
+    "top_down": {"examples": [["ref1", 40], ["ref3", 45], ["ref4", 30]], "az": 0, "dist": 0, "h": "aim+4.5", "aim": "hips", "lens": 30, "fstop": 5.6, "move": "rotate_slow", "why": "layout, distance, the plan, being alone"},
+    "low_angle": {"examples": [["ref1", 6], ["ref4", 2], ["ref2", 47]], "az": 20, "dist": 1.3, "h": 0.35, "aim": "chest", "lens": 22, "fstop": 2.8, "move": "push_in", "why": "power, danger, a reveal, a hero moment"},
+    "high_angle": {"examples": [["ref1", 2], ["ref4", 10]], "az": 25, "dist": 2.6, "h": "aim+2.0", "aim": "hips", "lens": 30, "fstop": 4.0, "move": "pull_out", "why": "vulnerability, trapped, small"},
+    "tracking": {"examples": [["ref1", 17], ["ref3", 18], ["ref4", 47]], "az": 80, "dist": 2.8, "h": 1.3, "aim": "chest", "lens": 35, "fstop": 2.8, "move": "track_subject", "why": "movement through space, a chase"},
+    "reaction": {"examples": [["ref1", 35], ["ref2", 66], ["ref4", 38]], "az": 12, "dist": 0.9, "h": "aim+0.03", "aim": "head", "lens": 50, "fstop": 1.8, "move": "push_in_fast", "why": "how the character feels about what just happened"},
+    "demonstration": {"examples": [["ref1", 20], ["ref3", 26], ["ref3", 28]], "az": 10, "dist": 2.4, "h": 1.2, "aim": "chest", "lens": 40, "fstop": 4.0, "move": "orbit_slow", "why": "explain a mechanism: x-ray, cutaway, arrows, labels"},
+    "two_shot": {"examples": [["ref1", 37], ["ref4", 31]], "az": 0, "dist": 2.4, "h": 1.5, "aim": "pair", "lens": 35, "fstop": 2.8, "move": "push_in_slow", "why": "relationship between two characters"}
+  },
+  "moves": {
+    "static": "locked off (use rarely; give the subject the motion)",
+    "push_in": "dolly 12-18% closer over the shot, ease in-out",
+    "push_in_slow": "dolly 6-8% closer",
+    "push_in_fast": "dolly 25% closer in the first third, then settle (impact)",
+    "pull_out": "dolly 15-25% away (reveal context, isolation)",
+    "drift_up": "rise 3-6 cm while aiming at the prop (macro life)",
+    "track_lateral": "slide sideways 0.4-0.8 m, parallax",
+    "track_subject": "camera = subject position + fixed offset per frame",
+    "orbit_slow": "orbit 12-20 degrees around the aim point",
+    "rotate_slow": "top-down roll 6-10 degrees",
+    "pan": "rotate aim from A to B, camera fixed",
+    "tilt": "aim moves vertically (feet -> face reveal)",
+    "crane_up": "rise 0.6-1.5 m while keeping the aim",
+    "handheld": "small noise on location/rotation (POV, tension)",
+    "whip": "6-8 frame fast pan with motion blur, cut on the blur"
+  },
+  "rhythm": {"mean_shot_s": [1.2, 2.2], "max_hold_s": 3.5, "never_repeat_type_back_to_back": true,
+             "rotation_hint": ["establishing", "medium", "close_up", "macro", "pov", "top_down", "reaction", "low_angle", "wide", "demonstration"]}
+}

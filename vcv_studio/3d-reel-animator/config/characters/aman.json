@@ -1,0 +1,51 @@
+{
+ "id": "aman",
+ "name": "Aman",
+ "role": "recurring lead",
+ "description": "Indian man ~28, 1.76 m, short dark side-parted hair, light stubble, wheatish skin, mustard tee, black jeans, white sneakers",
+ "voice": "rohan",
+ "body": {
+  "gender": 1.0,
+  "age": 25,
+  "races": {
+   "caucasian": 0.45,
+   "asian": 0.22,
+   "african": 0.33
+  },
+  "muscle": 0.6,
+  "weight": 0.42,
+  "height": 0.51,
+  "proportions": 0.75
+ },
+ "skin": {
+  "tone": [
+   0.36,
+   0.19,
+   0.105
+  ],
+  "lip": [
+   0.3,
+   0.11,
+   0.09
+  ],
+  "beard": 1.0
+ },
+ "hair": {
+  "style": "short_side",
+  "melanin": 0.99,
+  "count": 130000,
+  "brow_thickness": 0.0048,
+  "brow_count": 2000,
+  "brow_melanin": 0.99,
+  "brow_redness": 0.05
+ },
+ "outfit": {
+  "top": "#c59529",
+  "sleeves": "short",
+  "pants": "#222224",
+  "pants_kind": "denim",
+  "shoes": "#ededeb"
+ },
+ "prebuilt": "assets/characters/aman.blend",
+ "legacy_asset": "assets/aman_real.blend (v1, kept unchanged for old templates)"
+}

@@ -1,0 +1,3 @@
+shot_id,in_time,out_time,format,location,characters,action_and_blocking,prop,shot_size_angle,camera_move,lighting,narration_or_dialogue,caption,vfx_or_graphics,music_sfx,asset_or_build_notes,qa_notes
+SH001,0.0,1.8,hook,LOCATION_NAME,AMAN,Describe the visible action,KEY_PROP,wide_3_4,fast_push_in,Motivated key and rim,HOOK LINE,HOOK WORD,Optional impact graphic,Impact + music hit,Required models and props,Check safe framing and readable action
+SH002,1.8,3.5,explainer,LOCATION_NAME,AMAN,Show the cause or next action,KEY_PROP,macro_insert,short_track,Soft focused practical light,EXPLANATION LINE,KEYWORD,Label or x-ray if useful,Prop foley,Asset requirements,Check object continuity

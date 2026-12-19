@@ -1,0 +1,50 @@
+{
+ "id": "vikram",
+ "name": "Vikram",
+ "role": "guard / officer / worker",
+ "description": "Indian man ~35, heavier build, buzz cut, beard shadow, navy full-sleeve uniform shirt, dark grey trousers, black shoes",
+ "voice": "bhairav",
+ "body": {
+  "gender": 1.0,
+  "age": 35,
+  "races": {
+   "caucasian": 0.35,
+   "asian": 0.2,
+   "african": 0.45
+  },
+  "muscle": 0.65,
+  "weight": 0.68,
+  "height": 0.56,
+  "proportions": 0.6
+ },
+ "skin": {
+  "tone": [
+   0.24,
+   0.125,
+   0.07
+  ],
+  "lip": [
+   0.22,
+   0.085,
+   0.07
+  ],
+  "beard": 1.3
+ },
+ "hair": {
+  "style": "buzz",
+  "melanin": 1.0,
+  "count": 60000,
+  "brow_thickness": 0.005,
+  "brow_count": 2000,
+  "brow_melanin": 0.99,
+  "brow_redness": 0.05
+ },
+ "outfit": {
+  "top": "#1f2c4a",
+  "sleeves": "long",
+  "pants": "#34363b",
+  "pants_kind": "plain",
+  "shoes": "#141414",
+  "soles": "#0d0d0d"
+ }
+}

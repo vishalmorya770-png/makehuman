@@ -1,0 +1,7 @@
+# Har line alag boli jaayegi. Khaali line = lamba thehraav. # wali line nahi boli jaati.
+# Line ke shuru mein andaaz likh sakte ho: [shant] [normal] [josh] [drama]
+# Number shabdon mein likho: 300 nahi, तीन सौ
+[josh] क्या आपने कभी सोचा है, कागज़ का जहाज़ ज़मीन में क्यों घुस जाता है?
+इसका जवाब हवा में छिपा है। जब जहाज़ आगे बढ़ता है, तो हवा उसे ऊपर धकेलती है।
+
+[drama] और फिर, सब कुछ बदल गया!

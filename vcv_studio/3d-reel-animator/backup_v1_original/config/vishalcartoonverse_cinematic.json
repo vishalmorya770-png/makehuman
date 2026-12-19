@@ -1,0 +1,110 @@
+{
+  "brand": "VishalCartoonVerse",
+  "workflow": "cinematic_mixed",
+  "version": "1.0",
+  "character_direction": "realistic_human_3d",
+  "content_modes": [
+    "educational_explainer",
+    "cinematic_what_if_story"
+  ],
+  "main_character": {
+    "name": "Aman",
+    "role": "recurring_optional_lead",
+    "rule": "reuse consistently; do not force into every story"
+  },
+  "supporting_characters": "add_when_story_requires",
+  "shorts": {
+    "duration_seconds": {
+      "target_min": 60,
+      "target_max": 75
+    },
+    "aspect_ratio": "9:16",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "container": "mp4",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+  },
+  "render": {
+    "engine": "BLENDER_EEVEE",
+    "preview_resolution": [
+      540,
+      960
+    ],
+    "preview_samples": 16,
+    "final_samples_initial": 32,
+    "optimize_for_integrated_graphics": true,
+    "avoid_by_default": [
+      "heavy_volumetrics",
+      "excessive_transparency_layers",
+      "unbaked_high_cost_simulations"
+    ],
+    "final_render_requires_preview_qa": true
+  },
+  "visual_direction": {
+    "realistic_human_characters": true,
+    "natural_materials_and_motivated_lighting": true,
+    "multi_location_sets": true,
+    "camera_coverage": [
+      "wide_3_4",
+      "medium",
+      "close_up",
+      "macro_insert",
+      "pov",
+      "over_shoulder",
+      "top_down",
+      "low_angle",
+      "tracking"
+    ],
+    "average_shot_seconds": [
+      1.2,
+      2.2
+    ],
+    "target_shots_per_short": [
+      28,
+      45
+    ],
+    "captions": {
+      "language": "Devanagari Hindi by default",
+      "words_per_caption": [
+        1,
+        4
+      ],
+      "position": "lower_middle_safe_area"
+    },
+    "graphic_color_logic": {
+      "problem": "red",
+      "mechanism": "cyan_blue",
+      "solution": "green"
+    }
+  },
+  "audio": {
+    "narration": "Arjun voice-bank default; Vishal clone only when explicitly selected and available",
+    "language": "natural Indian Hindi/Hinglish",
+    "target_lufs_integrated": -14,
+    "true_peak_max_dbtp": -1,
+    "music_ducking": true,
+    "foley_and_motivated_sfx": true
+  },
+  "quality_control": [
+    "shot_continuity",
+    "character_consistency",
+    "facial_and_hand_integrity",
+    "prop_interaction",
+    "camera_framing",
+    "caption_legibility",
+    "voice_sync",
+    "music_and_sfx_balance",
+    "black_or_missing_frames",
+    "final_export_playback"
+  ],
+  "originality_and_rights": {
+    "copy_reference_techniques_not_exact_content": true,
+    "record_asset_licences": true,
+    "label_fictional_scenarios_when_ambiguous": true,
+    "label_3d_recreations_of_real_events": true
+  }
+}

@@ -1,0 +1,14 @@
+{"fps":30,"cap_y":0.70,"cap_size":88,
+ "cuts":[1.533,3.067,5.0,7.333,9.533,11.467],
+ "sfx":[{"t":0.95,"kind":"clink","gain":0.35},{"t":2.05,"kind":"gulp","gain":0.5},{"t":2.4,"kind":"gulp","gain":0.45},
+        {"t":3.25,"kind":"knock","gain":0.55},{"t":4.85,"kind":"riser","gain":0.5},{"t":5.0,"kind":"glow","gain":0.7},
+        {"t":5.6,"kind":"pop","gain":0.5},{"t":7.6,"kind":"pop","gain":0.5},{"t":9.5,"kind":"impact","gain":0.5},{"t":11.5,"kind":"ding","gain":0.55}],
+ "music":true,"mood":"curious","bpm":104,"bed_db":-11,"duck_db":6,"loudness":-14,
+ "overlays":[
+  {"kind":"pill","text":"पानी कहाँ जाता है?","dot":"#2ee6ff","t0":0.25,"t1":3.0,"y":0.075},
+  {"kind":"tag","text":"सरल चित्रण / illustrative","t0":5.0,"t1":9.5,"y":0.035,"x":0.05,"size":28},
+  {"kind":"label","text":"पेट","anchor":[0.586,0.573],"x":0.84,"y":0.47,"t0":5.55,"t1":7.3,"color":"#ffd23f"},
+  {"kind":"label","text":"खून","anchor":[0.532,0.432],"x":0.18,"y":0.34,"t0":8.0,"t1":9.5,"color":"#ff6b6b"},
+  {"kind":"counter","from":0,"to":5,"suffix":" मिनट","t0":7.4,"t1":9.5,"y":0.17,"size":130,"final_color":"#ffd23f"}
+ ],
+ "_sources":"see script.json _facts"}

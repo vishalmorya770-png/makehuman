@@ -1,0 +1,52 @@
+{
+ "source": "59b5bc52-ab90-4ebc-bde7-2dca23e3646e.m4a",
+ "duration_s": 517.3,
+ "main_voice_f0_hz": 175.8,
+ "chosen": [
+  {
+   "start": 421.5,
+   "end": 431.41,
+   "score": 49.26,
+   "floor_gap_db": 50.3,
+   "speech_ratio": 0.7,
+   "longest_pause_s": 0.39,
+   "side_mid_db": -101.3,
+   "clipped_frames": 0,
+   "f0_median_hz": 154.6,
+   "pitch_off_st": 2.2,
+   "file": "ref.wav"
+  },
+  {
+   "start": 355.79,
+   "end": 366.37,
+   "score": 49.14,
+   "floor_gap_db": 51.1,
+   "speech_ratio": 0.81,
+   "longest_pause_s": 0.19,
+   "side_mid_db": -106.7,
+   "clipped_frames": 0,
+   "f0_median_hz": 186.1,
+   "pitch_off_st": 1.0,
+   "file": "ref_2.wav"
+  },
+  {
+   "start": 238.38,
+   "end": 248.63,
+   "score": 48.9,
+   "floor_gap_db": 51.8,
+   "speech_ratio": 0.76,
+   "longest_pause_s": 0.28,
+   "side_mid_db": -53.8,
+   "clipped_frames": 0,
+   "f0_median_hz": 191.7,
+   "pitch_off_st": 1.5,
+   "file": "ref_3.wav"
+  }
+ ],
+ "candidates_checked": 1007,
+ "median_candidate": {
+  "floor_gap_db": 30.8,
+  "side_mid_db": -34.5,
+  "speech_ratio": 0.87
+ }
+}

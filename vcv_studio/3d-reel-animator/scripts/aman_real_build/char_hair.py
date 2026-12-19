@@ -1,0 +1,142 @@
+"""Hair styles for the character factory (v3).
+styles: short_side (Aman's original), buzz, receding (older men: thin crown/temples), long (shoulder length,
+centre part), bob (chin length), bald.
+hair_material(): Principled Hair BSDF for Cycles PLUS a Principled BSDF on an EEVEE-only output, because EEVEE does
+not support the hair BSDF (v1 Aman rendered with white brows / brown hair in EEVEE)."""
+import math, numpy as np, bpy
+from mathutils import Vector
+import real_hair as rh, real_head as rhd
+
+
+def melanin_rgb(melanin, redness=0.12):
+    """approximate linear RGB of a melanin hair colour (for EEVEE / viewport)"""
+    v = 0.008 + 0.55 * (1 - melanin) ** 1.25
+    return (v * (1 + 1.6 * redness), v * (1 + 0.25 * redness), v * (1 - 0.5 * redness))
+
+
+def add_eevee_output(m, rgb, rough=0.42):
+    """EEVEE-only surface for a material whose main shader is Cycles-only (hair BSDF)."""
+    N = m.node_tree.nodes; L = m.node_tree.links
+    for n in N:
+        if n.type == 'OUTPUT_MATERIAL' and n.target == 'EEVEE':
+            return
+    main = [n for n in N if n.type == 'OUTPUT_MATERIAL'][0]
+    main.target = 'CYCLES'
+    b = N.new('ShaderNodeBsdfPrincipled'); b.location = (main.location.x - 300, main.location.y - 350)
+    b.inputs['Base Color'].default_value = (*rgb, 1); b.inputs['Roughness'].default_value = rough
+    b.inputs['Specular IOR Level'].default_value = 0.35
+    try:
+        b.inputs['Sheen Weight'].default_value = 0.3; b.inputs['Coat Weight'].default_value = 0.1
+    except Exception:
+        pass
+    o = N.new('ShaderNodeOutputMaterial'); o.target = 'EEVEE'; o.location = (main.location.x, main.location.y - 350)
+    L.new(b.outputs[0], o.inputs['Surface'])
+
+
+def hair_material(name, melanin=0.985, rough=0.3, redness=0.12, color=None):
+    m = bpy.data.materials.new(name); m.use_nodes = True
+    N = m.node_tree.nodes; L = m.node_tree.links
+    for n in list(N):
+        if n.type == 'BSDF_PRINCIPLED':
+            N.remove(n)
+    h = N.new('ShaderNodeBsdfHairPrincipled')
+    if color:
+        c = color.lstrip('#'); rgb = [int(c[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+        rgb = tuple(v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4 for v in rgb)
+        h.parametrization = 'COLOR'; h.inputs['Color'].default_value = (*rgb, 1)
+    else:
+        h.parametrization = 'MELANIN'
+        h.inputs['Melanin'].default_value = melanin; h.inputs['Melanin Redness'].default_value = redness
+        rgb = melanin_rgb(melanin, redness)
+    h.inputs['Roughness'].default_value = rough; h.inputs['Radial Roughness'].default_value = 0.5
+    h.inputs['Random Roughness'].default_value = 0.2
+    if 'Random Color' in h.inputs:
+        h.inputs['Random Color'].default_value = 0.08
+    L.new(h.outputs[0], N['Material Output'].inputs['Surface'])
+    add_eevee_output(m, rgb)
+    return m
+
+
+def scalp_mask(lm, style):
+    w, az, z = rhd.scalp_weight(lm)
+    if style == 'bald':
+        return w * 0.0
+    if style == 'receding':
+        co = lm['co']; y = co[:, 1] - lm['yc']
+        crown = rh.smoothstep(0.075, 0.10, z) * rh.smoothstep(0.05, -0.04, y)      # thin top/front
+        temples = rh.smoothstep(0.03, 0.06, z) * rh.smoothstep(-0.03, -0.08, y) * (az < 60)
+        return w * np.clip(1 - 0.85 * crown - 0.6 * temples, 0, 1)
+    if style in ('long', 'bob'):
+        # fuller hairline: lift the front edge a little lower, extend down the nape
+        co = lm['co']; y = co[:, 1] - lm['yc']
+        nape = rh.smoothstep(-0.11, -0.07, z) * (az > 110) * (np.sqrt(co[:, 0] ** 2 + y ** 2) < 0.12)
+        return np.clip(np.maximum(w, nape), 0, 1)
+    return w
+
+
+def head_hair(body, lm, mat, style='short_side', count=90000, seed=3):
+    if style == 'short_side':
+        return rhd.head_hair(body, lm, mat, count=count, seed=seed)
+    rng = np.random.default_rng(seed)
+    w = scalp_mask(lm, style)
+    if style in ('long', 'bob'):
+        return _long(body, lm, mat, w, count, rng, 0.30 if style == 'long' else 0.15)
+    pos, nrm, uvs, wt = rh.sample_roots(body, w, count, rng)
+    E = lm['E']; yc = lm['yc']; bvh = rh.make_bvh(body)
+    if style == 'buzz':
+        length = 0.006 + 0.003 * rng.random(len(pos)); lift = np.full(len(pos), 0.0012); npts = 4
+    else:   # receding: short, combed back, a little longer on top
+        zr = pos[:, 2] - E[2]; top = rh.smoothstep(0.04, 0.09, zr)
+        length = (0.012 + 0.018 * top) * (0.8 + 0.4 * rng.random(len(pos))); lift = 0.0015 + 0.004 * top; npts = 5
+
+    def dirfn(p, n):
+        if p.z - E[2] > 0.05:
+            return Vector((0, 1.0, 0.2))           # back over the top
+        return Vector((math.copysign(0.2, p.x), 0.5, -1.0))
+    strands = rh.grow(bvh, pos - nrm * 0.0008, nrm, dirfn, length, lift, npts, rng, kink=0.0005, surface_follow=0.9)
+    ob = rh.make_curves('CharHair', strands, uvs, body, mat, 0.00007, 0.00003)
+    rh.deform_on_surface(ob)
+    return ob
+
+
+def _long(body, lm, mat, w, count, rng, hang):
+    """Shoulder-length hair: strands follow the scalp away from a centre part, then hang with gravity while staying
+    a few mm off the head, neck and shoulders (BVH push-out)."""
+    pos, nrm, uvs, wt = rh.sample_roots(body, w, count, rng)
+    E = lm['E']; yc = lm['yc']; bvh = rh.make_bvh(body)
+    N = len(pos); npts = 14
+    zr = pos[:, 2] - E[2]
+    length = (hang + 0.06 * np.clip(zr / 0.1, 0, 1)) * (0.88 + 0.24 * rng.random(N))
+    out = np.zeros((N, npts, 3))
+    head_c = Vector((0, yc, E[2] + 0.02))
+    for i in range(N):
+        p = Vector(pos[i]) - Vector(nrm[i]) * 0.0006; n = Vector(nrm[i])
+        seg = length[i] / (npts - 1)
+        side = 1.0 if p.x >= 0 else -1.0
+        jit = Vector((rng.normal(), rng.normal(), rng.normal())) * 0.12
+        pts = [p + n * 0.0008]; cur = p.copy(); curn = n.copy()
+        for k in range(1, npts):
+            on_head = (cur - head_c).length < 0.115 and cur.z > E[2] - 0.035
+            if on_head:
+                # comb away from the centre part and towards the back, hugging the scalp
+                d = Vector((side * 0.9, 0.55, -0.35)) + jit
+                d = d - curn * d.dot(curn)
+            else:
+                d = Vector((side * 0.08, 0.12, -1.0)) + jit * 0.6       # gravity, slight outward/back
+            d.normalize(); cur = cur + d * seg
+            hit = bvh.find_nearest(cur)
+            if hit[0] is not None:
+                sp, sn = hit[0], hit[1].normalized()
+                off = cur - sp; dist = off.dot(sn)
+                lift = 0.004 if on_head else 0.009 + 0.004 * (k / npts)
+                if dist < lift:
+                    cur = sp + sn * lift
+                if on_head:
+                    curn = sn
+            pts.append(cur.copy())
+        for k, q in enumerate(pts):
+            out[i, k] = q
+    out = rh.clump(out, 0.55, 18, rng)
+    ob = rh.make_curves('CharHair', out, uvs, body, mat, 0.00008, 0.00003)
+    rh.deform_on_surface(ob)
+    return ob

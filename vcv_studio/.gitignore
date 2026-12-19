@@ -1,0 +1,16 @@
+# large binaries live in the delivery ZIP, not in git
+*.blend
+*.blend1
+*.mp4
+*.wav
+*.onnx
+*.bin
+*.pt
+**/frames/
+**/stills/
+**/captions/
+**/qa/
+**/__pycache__/
+*.zip
+# frames taken from the reference videos: study material for the user only, never published
+**/reference_analysis/sheets/

@@ -1,0 +1,9 @@
+# Studio tools (normal Python 3.10+, NOT Blender's Python)
+numpy>=1.26
+scipy>=1.11
+soundfile>=0.12
+pillow>=10.0        # needs libraqm for Devanagari captions (the Windows wheels include it)
+kokoro-onnx>=0.4    # local Hindi TTS (models: install_windows.bat downloads them to %USERPROFILE%\kokoro)
+jsonschema>=4.0     # storyboard validation (optional: semantic checks still run without it)
+# Blender 4.2 LTS or newer is used for every 3D step (set BLENDER=...\blender.exe). Developed/tested with Blender 5.3 (bpy module).
+# ffmpeg full build with rubberband + libx264 + aac:  winget install Gyan.FFmpeg
