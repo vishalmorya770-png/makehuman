@@ -1,4 +1,4 @@
-# Automated test results (2026-12-19 08:42)
+# Automated test results (2026-12-19 12:13)
 
 {'PASS': 20, 'FAIL': 0, 'ERROR': 0, 'SKIP': 1}
 
@@ -12,7 +12,7 @@
 | C1 | facial animation: expressions, blink, lipsync drive real shape keys | **PASS** | {"expressions": 17, "shape_keys": 13} |
 | D1 | every environment builds (geometry, materials, spots, camera bounds) | **PASS** | {"bathroom": {"objects": 45, "materials": 13, "spots": 3, "light": "indoor_cool"}, "bedroom": {"objects": 160, "materials": 27, "spots": 4, "light": "indoor_warm"}, "car_interior": {"objects": 15, "materials": 9, "spots": 2, "light": "daylight"}, "desert": {"objects": 70, "materials": 11, "spots": 4 |
 | E1 | object interaction: grab -> carried glass follows the hand -> drink -> release on the table | **PASS** | {"glass_to_hand_m": 0.088, "rest_z": 0.92} |
-| F1 | camera director: every shot type keeps the subject in frame, cameras inside the room | **PASS** | {"shot_types": 17, "outside": [["pov", [-0.81, 0.5, 0.15]]], "issues": []} |
+| F1 | camera director: every shot type keeps the subject in frame, cameras inside the room | **PASS** | {"shot_types": 17, "outside": [["pov", [-0.92, 0.5, 0.14]]], "issues": []} |
 | G1 | lighting presets and PBR material library | **PASS** | {"presets": ["daylight", "desert", "sunset", "sunrise", "indoor_warm", "indoor_cool", "hospital", "night", "dramatic", "emergency", "diagram"], "materials": 38} |
 | H1 | educational VFX: x-ray swap, illustrative organs, flow, fill, ring, arrow, cutaway, exploded, puff | **PASS** | {"organs": 10, "flow_particles": 10} |
 | I1 | Hindi narration: Kokoro voice bank produces speech (48 kHz, not silent) - voices.json presets | **PASS** | {"seconds": 1.88, "rms": 0.175, "presets": ["ananya", "meera", "kavya", "sunita", "arjun", "rohan", "kabir", "dada", "bhairav"]} |

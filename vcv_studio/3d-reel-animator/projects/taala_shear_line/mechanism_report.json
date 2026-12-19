@@ -1,0 +1,76 @@
+{
+ "cyl": [
+  {
+   "frame": 1075,
+   "turn_to": 90,
+   "opened": false,
+   "pin_gap_offsets_m": [
+    -0.028,
+    -0.014,
+    -0.035,
+    -0.021,
+    -0.042
+   ]
+  },
+  {
+   "frame": 1117,
+   "turn_to": 90,
+   "opened": false,
+   "pin_gap_offsets_m": [
+    -0.028,
+    -0.014,
+    -0.035,
+    -0.021,
+    -0.042
+   ]
+  },
+  {
+   "frame": 1368,
+   "turn_to": 90,
+   "opened": true,
+   "pin_gap_offsets_m": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "frame": 1418,
+   "turn_to": 0,
+   "opened": true,
+   "pin_gap_offsets_m": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "frame": 1532,
+   "turn_to": 90,
+   "opened": false,
+   "pin_gap_offsets_m": [
+    -0.007,
+    0.014,
+    0.0,
+    0.021,
+    -0.028
+   ]
+  },
+  {
+   "frame": 1571,
+   "turn_to": 90,
+   "opened": false,
+   "pin_gap_offsets_m": [
+    -0.007,
+    0.014,
+    0.0,
+    0.021,
+    -0.028
+   ]
+  }
+ ]
+}

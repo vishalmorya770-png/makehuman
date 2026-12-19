@@ -36,15 +36,25 @@ def check(actors, props, rep, sb=None, TL=None, sample=1):
         if len(slides) > 6: out['issues'].append(f'{cid}: possible foot sliding on {len(slides)} frames (first {slides[:3]})')
         if floats: out['issues'].append(f'{cid}: both feet off the floor on {len(floats)} frames without a jump (first {floats[:3]})')
         if sinks: out['issues'].append(f'{cid}: foot below the floor on {len(sinks)} frames')
-    for pid, ob in props.items():
-        jumps = []; prev = None
+    # props: one pass over the timeline for all moving props (static, unconstrained props cannot teleport)
+    def moving(ob):
+        obs = [ob] + list(ob.children_recursive)
+        return any((o.animation_data and o.animation_data.action) or len(o.constraints) for o in obs) or \
+            any((p.animation_data and p.animation_data.action) or len(p.constraints) for p in ob.parent_recursive) if ob.parent else \
+            any((o.animation_data and o.animation_data.action) or len(o.constraints) for o in obs)
+    live = {pid: ob for pid, ob in props.items() if moving(ob)}
+    jumps = {pid: [] for pid in props}; prev = {}
+    if live:
         for f in range(s.frame_start, s.frame_end + 1):
-            s.frame_set(f); p = ob.matrix_world.translation.copy()
-            if prev is not None and (p - prev).length > 0.12 and f not in cuts:
-                jumps.append((f, round((p - prev).length, 3)))
-            prev = p
-        out['props'][pid] = {'teleports': jumps[:10]}
-        if jumps: out['issues'].append(f'prop {pid} jumps {jumps[:3]} (teleport)')
+            s.frame_set(f)
+            for pid, ob in live.items():
+                p = ob.matrix_world.translation.copy()
+                if pid in prev and (p - prev[pid]).length > 0.12 and f not in cuts:
+                    jumps[pid].append((f, round((p - prev[pid]).length, 3)))
+                prev[pid] = p
+    for pid in props:
+        out['props'][pid] = {'teleports': jumps[pid][:10], 'animated': pid in live}
+        if jumps[pid]: out['issues'].append(f'prop {pid} jumps {jumps[pid][:3]} (teleport)')
     out['issues'] += rep.get('issues', [])
     out['summary'] = 'OK' if not out['issues'] else f"{len(out['issues'])} issue(s): " + '; '.join(out['issues'][:4])
     return out

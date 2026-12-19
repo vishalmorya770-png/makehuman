@@ -1,0 +1,14 @@
+{
+ "voice": {
+  "state": "done",
+  "cmd": "/root/tvenv/bin/python /home/user/makehuman/vcv_studio/3d-reel-animator/scripts/studio/storyboard.py timeline /home/user/makehuman/vcv_studio/3d-reel-animator/projects/taala_shear_line/storyboard.json",
+  "time": "2026-12-19 11:06:41",
+  "outputs": [
+   "script.json",
+   "narration.wav",
+   "timing.json",
+   "lipsync.json",
+   "timeline.json"
+  ]
+ }
+}

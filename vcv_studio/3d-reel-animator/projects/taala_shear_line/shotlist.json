@@ -1,0 +1,675 @@
+{
+ "shots": [
+  {
+   "name": "s01_hook",
+   "f0": 1,
+   "f1": 67,
+   "kind": "medium",
+   "move": "push_in",
+   "lens": 35,
+   "fstop": 2.2,
+   "camera": "CAM_s01_hook",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    -0.492,
+    -1.203,
+    1.5
+   ]
+  },
+  {
+   "name": "s02_socho",
+   "f0": 68,
+   "f1": 99,
+   "kind": "close_up",
+   "move": "push_in_slow",
+   "lens": 55,
+   "fstop": 1.8,
+   "camera": "CAM_s02_socho",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    -1.14,
+    -0.609,
+    1.672
+   ]
+  },
+  {
+   "name": "s03_padlock",
+   "f0": 100,
+   "f1": 153,
+   "kind": "macro",
+   "move": "push_in",
+   "lens": 70,
+   "fstop": 1.4,
+   "camera": "CAM_s03_padlock",
+   "subject": "padlock",
+   "side": null,
+   "cam_loc": [
+    -2.308,
+    -1.007,
+    1.15
+   ]
+  },
+  {
+   "name": "s03b_confused",
+   "f0": 154,
+   "f1": 186,
+   "kind": "reaction",
+   "move": "push_in_fast",
+   "lens": 50,
+   "fstop": 1.8,
+   "camera": "CAM_s03b_confused",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    -1.172,
+    -0.636,
+    1.682
+   ]
+  },
+  {
+   "name": "s04_inside",
+   "f0": 187,
+   "f1": 213,
+   "kind": "insert",
+   "move": "push_in_fast",
+   "lens": 60,
+   "fstop": 2.0,
+   "camera": "CAM_s04_inside",
+   "subject": "padlock",
+   "side": null,
+   "cam_loc": [
+    -2.3,
+    -0.95,
+    1.13
+   ]
+  },
+  {
+   "name": "s04b_reveal",
+   "f0": 214,
+   "f1": 245,
+   "kind": "wide",
+   "move": "push_in",
+   "lens": 40,
+   "fstop": 4.0,
+   "camera": "CAM_s04b_reveal",
+   "subject": "cyl",
+   "side": null,
+   "cam_loc": [
+    40.111,
+    -0.791,
+    1.12
+   ]
+  },
+  {
+   "name": "s05_shear",
+   "f0": 246,
+   "f1": 282,
+   "kind": "close_up",
+   "move": "push_in_slow",
+   "lens": 55,
+   "fstop": 2.8,
+   "camera": "CAM_s05_shear",
+   "subject": "cyl.shear",
+   "side": null,
+   "cam_loc": [
+    40.0,
+    -0.41,
+    1.06
+   ]
+  },
+  {
+   "name": "s06_tika",
+   "f0": 283,
+   "f1": 345,
+   "kind": "demonstration",
+   "move": "orbit_slow",
+   "lens": 45,
+   "fstop": 4.0,
+   "camera": "CAM_s06_tika",
+   "subject": "cyl",
+   "side": null,
+   "cam_loc": [
+    39.987,
+    -0.743,
+    1.1
+   ]
+  },
+  {
+   "name": "s07_chalo",
+   "f0": 346,
+   "f1": 402,
+   "kind": "medium",
+   "move": "push_in",
+   "lens": 40,
+   "fstop": 2.2,
+   "camera": "CAM_s07_chalo",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    -0.625,
+    -0.032,
+    1.45
+   ]
+  },
+  {
+   "name": "s08_ancient",
+   "f0": 403,
+   "f1": 491,
+   "kind": "establishing",
+   "move": "push_in",
+   "lens": 30,
+   "fstop": 4.0,
+   "camera": "CAM_s08_ancient",
+   "subject": "wood",
+   "side": null,
+   "cam_loc": [
+    59.186,
+    -1.765,
+    1.45
+   ]
+  },
+  {
+   "name": "s09_pins_fall",
+   "f0": 492,
+   "f1": 555,
+   "kind": "close_up",
+   "move": "push_in_slow",
+   "lens": 50,
+   "fstop": 2.8,
+   "camera": "CAM_s09_pins_fall",
+   "subject": "wood.pin2",
+   "side": null,
+   "cam_loc": [
+    59.911,
+    -0.233,
+    1.14
+   ]
+  },
+  {
+   "name": "s10_wood_key",
+   "f0": 556,
+   "f1": 596,
+   "kind": "medium",
+   "move": "static",
+   "lens": 35,
+   "fstop": 4.0,
+   "camera": "CAM_s10_wood_key",
+   "subject": "wood.pin2",
+   "side": null,
+   "cam_loc": [
+    59.518,
+    -0.763,
+    1.27
+   ]
+  },
+  {
+   "name": "s11_yale",
+   "f0": 597,
+   "f1": 647,
+   "kind": "wide",
+   "move": "push_in",
+   "lens": 35,
+   "fstop": 2.8,
+   "camera": "CAM_s11_yale",
+   "subject": "cyl2",
+   "side": null,
+   "cam_loc": [
+    78.967,
+    -0.496,
+    1.285
+   ]
+  },
+  {
+   "name": "s11b_model",
+   "f0": 648,
+   "f1": 691,
+   "kind": "insert",
+   "move": "push_in",
+   "lens": 55,
+   "fstop": 2.0,
+   "camera": "CAM_s11b_model",
+   "subject": "cyl2",
+   "side": null,
+   "cam_loc": [
+    79.506,
+    0.057,
+    1.005
+   ]
+  },
+  {
+   "name": "s12_cylinder",
+   "f0": 692,
+   "f1": 727,
+   "kind": "extreme_close_up",
+   "move": "rotate_slow",
+   "lens": 70,
+   "fstop": 2.8,
+   "camera": "CAM_s12_cylinder",
+   "subject": "cyl2.face",
+   "side": null,
+   "cam_loc": [
+    79.567,
+    0.35,
+    0.835
+   ]
+  },
+  {
+   "name": "s13_flat_key",
+   "f0": 728,
+   "f1": 778,
+   "kind": "macro",
+   "move": "drift_up",
+   "lens": 70,
+   "fstop": 2.0,
+   "camera": "CAM_s13_flat_key",
+   "subject": "key_real",
+   "side": null,
+   "cam_loc": [
+    -1.524,
+    -1.576,
+    0.873
+   ]
+  },
+  {
+   "name": "s13b_jeb",
+   "f0": 779,
+   "f1": 824,
+   "kind": "medium",
+   "move": "push_in_slow",
+   "lens": 40,
+   "fstop": 2.2,
+   "camera": "CAM_s13b_jeb",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    -0.623,
+    0.07,
+    1.45
+   ]
+  },
+  {
+   "name": "s14_maze",
+   "f0": 825,
+   "f1": 853,
+   "kind": "reaction",
+   "move": "push_in_fast",
+   "lens": 50,
+   "fstop": 1.8,
+   "camera": "CAM_s14_maze",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    -1.173,
+    -0.379,
+    1.663
+   ]
+  },
+  {
+   "name": "s15_code",
+   "f0": 854,
+   "f1": 912,
+   "kind": "macro",
+   "move": "push_in_slow",
+   "lens": 50,
+   "fstop": 5.6,
+   "camera": "CAM_s15_code",
+   "subject": "key_ok.cut3",
+   "side": null,
+   "cam_loc": [
+    39.455,
+    -0.355,
+    1.065
+   ]
+  },
+  {
+   "name": "s16_pins",
+   "f0": 913,
+   "f1": 958,
+   "kind": "medium",
+   "move": "push_in",
+   "lens": 45,
+   "fstop": 4.0,
+   "camera": "CAM_s16_pins",
+   "subject": "cyl",
+   "side": null,
+   "cam_loc": [
+    40.0,
+    -0.521,
+    1.08
+   ]
+  },
+  {
+   "name": "s17_keypin",
+   "f0": 959,
+   "f1": 986,
+   "kind": "close_up",
+   "move": "push_in_slow",
+   "lens": 60,
+   "fstop": 3.2,
+   "camera": "CAM_s17_keypin",
+   "subject": "cyl.keypin2",
+   "side": null,
+   "cam_loc": [
+    39.911,
+    -0.296,
+    1.023
+   ]
+  },
+  {
+   "name": "s18_driver",
+   "f0": 987,
+   "f1": 1021,
+   "kind": "close_up",
+   "move": "push_in_slow",
+   "lens": 60,
+   "fstop": 3.2,
+   "camera": "CAM_s18_driver",
+   "subject": "cyl.driver3",
+   "side": null,
+   "cam_loc": [
+    40.029,
+    -0.297,
+    1.06
+   ]
+  },
+  {
+   "name": "s19_spring",
+   "f0": 1022,
+   "f1": 1056,
+   "kind": "close_up",
+   "move": "drift_up",
+   "lens": 60,
+   "fstop": 3.2,
+   "camera": "CAM_s19_spring",
+   "subject": "cyl.spring4",
+   "side": null,
+   "cam_loc": [
+    40.102,
+    -0.315,
+    1.21
+   ]
+  },
+  {
+   "name": "s20_no_key",
+   "f0": 1057,
+   "f1": 1110,
+   "kind": "wide",
+   "move": "static",
+   "lens": 40,
+   "fstop": 4.0,
+   "camera": "CAM_s20_no_key",
+   "subject": "cyl",
+   "side": null,
+   "cam_loc": [
+    39.917,
+    -0.789,
+    1.1
+   ]
+  },
+  {
+   "name": "s20b_blocked",
+   "f0": 1111,
+   "f1": 1159,
+   "kind": "close_up",
+   "move": "static",
+   "lens": 60,
+   "fstop": 3.2,
+   "camera": "CAM_s20b_blocked",
+   "subject": "cyl.driver3",
+   "side": null,
+   "cam_loc": [
+    40.0,
+    -0.28,
+    1.04
+   ]
+  },
+  {
+   "name": "s21_insert",
+   "f0": 1160,
+   "f1": 1200,
+   "kind": "medium",
+   "move": "push_in",
+   "lens": 40,
+   "fstop": 4.0,
+   "camera": "CAM_s21_insert",
+   "subject": "cyl",
+   "side": null,
+   "cam_loc": [
+    39.735,
+    -0.567,
+    1.12
+   ]
+  },
+  {
+   "name": "s22_lift",
+   "f0": 1201,
+   "f1": 1285,
+   "kind": "close_up",
+   "move": "push_in_slow",
+   "lens": 50,
+   "fstop": 3.5,
+   "camera": "CAM_s22_lift",
+   "subject": "cyl.keypin3",
+   "side": null,
+   "cam_loc": [
+    40.0,
+    -0.353,
+    1.023
+   ]
+  },
+  {
+   "name": "s23_align",
+   "f0": 1286,
+   "f1": 1358,
+   "kind": "close_up",
+   "move": "push_in_slow",
+   "lens": 55,
+   "fstop": 3.2,
+   "camera": "CAM_s23_align",
+   "subject": "cyl.shear",
+   "side": null,
+   "cam_loc": [
+    40.0,
+    -0.392,
+    1.06
+   ]
+  },
+  {
+   "name": "s24_turn",
+   "f0": 1359,
+   "f1": 1417,
+   "kind": "demonstration",
+   "move": "orbit_slow",
+   "lens": 40,
+   "fstop": 4.0,
+   "camera": "CAM_s24_turn",
+   "subject": "cyl",
+   "side": null,
+   "cam_loc": [
+    39.666,
+    -0.717,
+    1.12
+   ]
+  },
+  {
+   "name": "s25_wrong",
+   "f0": 1418,
+   "f1": 1452,
+   "kind": "medium",
+   "move": "push_in",
+   "lens": 40,
+   "fstop": 4.0,
+   "camera": "CAM_s25_wrong",
+   "subject": "cyl",
+   "side": null,
+   "cam_loc": [
+    39.755,
+    -0.672,
+    1.1
+   ]
+  },
+  {
+   "name": "s26_mismatch",
+   "f0": 1453,
+   "f1": 1516,
+   "kind": "close_up",
+   "move": "push_in_slow",
+   "lens": 45,
+   "fstop": 3.5,
+   "camera": "CAM_s26_mismatch",
+   "subject": "cyl.keypin2",
+   "side": null,
+   "cam_loc": [
+    39.95,
+    -0.409,
+    1.043
+   ]
+  },
+  {
+   "name": "s27_jam",
+   "f0": 1517,
+   "f1": 1567,
+   "kind": "wide",
+   "move": "static",
+   "lens": 40,
+   "fstop": 4.0,
+   "camera": "CAM_s27_jam",
+   "subject": "cyl",
+   "side": null,
+   "cam_loc": [
+    40.11,
+    -0.786,
+    1.1
+   ]
+  },
+  {
+   "name": "s27b_jam_close",
+   "f0": 1568,
+   "f1": 1606,
+   "kind": "close_up",
+   "move": "push_in_fast",
+   "lens": 60,
+   "fstop": 3.2,
+   "camera": "CAM_s27b_jam_close",
+   "subject": "cyl.driver4",
+   "side": null,
+   "cam_loc": [
+    40.05,
+    -0.23,
+    1.054
+   ]
+  },
+  {
+   "name": "s28_lesson",
+   "f0": 1607,
+   "f1": 1654,
+   "kind": "macro",
+   "move": "pull_out",
+   "lens": 50,
+   "fstop": 5.6,
+   "camera": "CAM_s28_lesson",
+   "subject": "key_ok.cut3",
+   "side": null,
+   "cam_loc": [
+    39.456,
+    -0.443,
+    1.055
+   ]
+  },
+  {
+   "name": "s28b_both",
+   "f0": 1655,
+   "f1": 1705,
+   "kind": "wide",
+   "move": "pull_out",
+   "lens": 35,
+   "fstop": 5.6,
+   "camera": "CAM_s28b_both",
+   "subject": "cyl",
+   "side": null,
+   "cam_loc": [
+    40.258,
+    -1.464,
+    1.2
+   ]
+  },
+  {
+   "name": "s29_like",
+   "f0": 1706,
+   "f1": 1773,
+   "kind": "medium",
+   "move": "push_in_slow",
+   "lens": 40,
+   "fstop": 2.2,
+   "camera": "CAM_s29_like",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    -0.43,
+    -0.989,
+    1.45
+   ]
+  },
+  {
+   "name": "s30_comment",
+   "f0": 1774,
+   "f1": 1861,
+   "kind": "close_up",
+   "move": "push_in_slow",
+   "lens": 55,
+   "fstop": 1.8,
+   "camera": "CAM_s30_comment",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    -1.097,
+    -0.595,
+    1.647
+   ]
+  }
+ ],
+ "shot_seconds": [
+  2.23,
+  1.07,
+  1.8,
+  1.1,
+  0.9,
+  1.07,
+  1.23,
+  2.1,
+  1.9,
+  2.97,
+  2.13,
+  1.37,
+  1.7,
+  1.47,
+  1.2,
+  1.7,
+  1.53,
+  0.97,
+  1.97,
+  1.53,
+  0.93,
+  1.17,
+  1.17,
+  1.8,
+  1.63,
+  1.37,
+  2.83,
+  2.43,
+  1.97,
+  1.17,
+  2.13,
+  1.7,
+  1.3,
+  1.6,
+  1.7,
+  2.27,
+  2.93
+ ],
+ "mean_shot_s": 1.68,
+ "issues": [],
+ "reference_mean_shot_s": 2.24
+}

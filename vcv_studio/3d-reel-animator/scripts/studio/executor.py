@@ -11,7 +11,7 @@ import os, sys, json, math
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, '..'))
 import bpy
 from mathutils import Vector
-from studio import core, cast as CAST, environments as E, lighting as Li, props as PR, vfx as VFX, continuity
+from studio import core, cast as CAST, environments as E, lighting as Li, props as PR, vfx as VFX, continuity, mechanisms as MK
 from studio.animation import Actor
 from studio.camera_director import Director
 
@@ -37,6 +37,8 @@ def run(sb_path, quality=None, engine=None, stills=False):
             ob = PR.make(p['make'], p['id'], tuple(p.get('loc', (0, 0, 0))), **p.get('params', {}))
         if p.get('loc'): ob.location = p['loc']
         if 'rot_z' in p: ob.rotation_euler.z = math.radians(p['rot_z'])
+        if 'rot' in p: ob.rotation_euler = tuple(math.radians(v) for v in p['rot'])
+        if 'scale' in p: ob.scale = (p['scale'],) * 3
         props[p['id']] = ob
     home = {k: tuple(v.location) for k, v in props.items()}
     # --- cast
@@ -51,8 +53,18 @@ def run(sb_path, quality=None, engine=None, stills=False):
     tgt = envd.get('light_target') or list(next(iter(actors.values())).root_at(1)[0] + Vector((0, 0, 0.35)))
     Li.apply(envd.get('lighting') or env.light, tuple(tgt))
 
+    def sub(x):
+        """'lock.keypin2' -> the interaction-point empty of a prop"""
+        if isinstance(x, str) and '.' in x and x.split('.', 1)[0] in props:
+            ob = bpy.data.objects.get(props[x.split('.', 1)[0]].name + '.' + x.split('.', 1)[1])
+            if ob is None: raise KeyError(f'prop point "{x}" does not exist')
+            return ob
+        return None
+
     def point_of(x, f=1):
         if isinstance(x, (list, tuple)): return Vector(x)
+        if sub(x) is not None:
+            bpy.context.scene.frame_set(f); return sub(x).matrix_world.translation.copy()
         if x in props:
             g = bpy.data.objects.get(props[x].name + '.grip'); return (g or props[x]).matrix_world.translation.copy()
         if x in actors: return actors[x].mouth_point(f)
@@ -97,6 +109,34 @@ def run(sb_path, quality=None, engine=None, stills=False):
         elif do == 'idle': pass
         else: raise KeyError(f'action "{do}" not implemented')
 
+    # --- mechanisms (locks): events in time order, pin heights baked per frame from the key geometry
+    mech = {}
+    def ctl(lock, key=None):
+        if lock not in mech: mech[lock] = MK.controller(props[lock], props.get(key) if key else None)
+        return mech[lock]
+    mev = sorted(((F(sc['id'], m.get('at', 0)), sc, m) for sc in sb['scenes'] for m in sc.get('mechanisms', [])), key=lambda e: e[0])
+    for f, sc, m in mev:
+        do = m['do']; c = ctl(m['lock'], m.get('key')); f1 = f + max(1, int(round(m.get('dur', 1.0) * fps)))
+        if isinstance(c, MK.PinTumbler):
+            if do == 'insert': c.move(props[m['key']], f, f1, 0.0)
+            elif do == 'withdraw': c.move(props[m['key']], f, f1, MK.OUT)
+            elif do == 'turn': c.turns.append((f, f1, m.get('angle', 90)))
+            elif do == 'shear_glow': c.glows.append((f, F(sc['id'], m['until']) if 'until' in m else scene_t[sc['id']]['f1'], m.get('strength', 8.0)))
+            else: raise KeyError(f'{sc["id"]}: pin_tumbler has no mechanism action "{do}"')
+        elif isinstance(c, MK.WoodenLock):
+            if do == 'drop_pins': c.drop_pins(f)
+            elif do in ('insert', 'lift', 'slide'): getattr(c, do)(f, f1)
+            else: raise KeyError(f'{sc["id"]}: wooden_lock has no mechanism action "{do}"')
+        elif isinstance(c, MK.Padlock):
+            if do in ('insert', 'turn'): getattr(c, do)(f, f1)
+            else: raise KeyError(f'{sc["id"]}: padlock has no mechanism action "{do}"')
+    mrep = {}
+    for lid, c in mech.items():
+        if isinstance(c, MK.PinTumbler): mrep[lid] = c.bake(1, END)
+    json.dump(mrep, open(os.path.join(d, 'mechanism_report.json'), 'w'), indent=1)
+    for lid, lg in mrep.items():
+        for e in lg: print('MECH', lid, 'frame', e['frame'], 'turn->', e['turn_to'], 'OPENED' if e['opened'] else 'JAMMED', e['pin_gap_offsets_m'])
+
     # --- VFX: merge contiguous x-ray / organ scenes into one interval per actor
     order = [sc['id'] for sc in sb['scenes']]
     def intervals(kind):
@@ -133,7 +173,7 @@ def run(sb_path, quality=None, engine=None, stills=False):
                              travel=int(v['travel'] * fps) if 'travel' in v else None, stagger=v.get('stagger', 0.55), seed=hash(sid) % 100 + i)
             elif t == 'fill':
                 ob = org_obj(v['target']); VFX.fill(ob, f0, f1, to=v.get('to', 0.032))
-            elif t == 'ring': VFX.ring(point_of(v['target'], f0) if not isinstance(v['target'], str) or v['target'] in props or v['target'] in actors else org_obj(v['target']).matrix_world.translation, f0, f1, v.get('color', '#ffd23f'), v.get('r', 0.08))
+            elif t == 'ring': VFX.ring(point_of(v['target'], f0) if not isinstance(v['target'], str) or v['target'] in props or v['target'] in actors or sub(v['target']) is not None else org_obj(v['target']).matrix_world.translation, f0, f1, v.get('color', '#ffd23f'), v.get('r', 0.08), normal=v.get('normal'))
             elif t == 'arrow': VFX.arrow(f'ARW_{sid}', point_of(v['from'], f0), point_of(v['to'], f0), f0, f1, v.get('color', '#ffd23f'))
             elif t == 'puff': VFX.puff(point_of(v['at_point'], f0), f0, v.get('count', 14), v.get('color', '#d9d9d9'))
             elif t == 'cutaway': VFX.cutaway(props[v['target']], f0, f1)
@@ -178,6 +218,7 @@ def run(sb_path, quality=None, engine=None, stills=False):
         if isinstance(x, list): return [subj(y) for y in x]
         if x in actors: return actors[x]
         if x in props: return props[x]
+        if sub(x) is not None: return sub(x)
         return Vector(x) if isinstance(x, (list, tuple)) else next(iter(actors.values()))
     for sc in sb['scenes']:
         c = dict(sc['camera']); shot = c.pop('shot'); sj = subj(c.pop('subject', next(iter(actors))))
@@ -192,7 +233,7 @@ def run(sb_path, quality=None, engine=None, stills=False):
         for o in sc.get('overlays', []):
             if o.get('kind') == 'label' and o.get('anchor_vfx'):
                 t = scene_t[sc['id']]; fm = (t['f0'] + t['f1']) // 2; name = o['anchor_vfx']
-                ob = props.get(name) or org_obj(name)
+                ob = props.get(name) or sub(name) or org_obj(name)
                 anchors[f"{sc['id']}:{name}"] = VFX.screen_xy(bpy.data.objects['CAM_' + sc['id']], ob.matrix_world.translation, fm)
     json.dump(anchors, open(os.path.join(d, 'anchors.json'), 'w'), indent=1)
 

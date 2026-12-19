@@ -63,7 +63,7 @@ class Director:
                 p = world_at(R.root, f).translation; return Vector((p.x, p.y, 0.08))
             return world_at(R.root, f).translation
         # a Blender object (prop): evaluate with frame_set (props can be constrained to hands)
-        cur = self.s.frame_current; self.s.frame_set(f)
+        cur = self.s.frame_current; self.s.frame_set(int(round(f)))
         p = subject.matrix_world.translation.copy()
         g = bpy.data.objects.get(subject.name + '.grip')
         if aim in ('prop', 'grip') and g: p = g.matrix_world.translation.copy()
@@ -95,7 +95,9 @@ class Director:
         p = Vector((aim_p.x, aim_p.y, 0)) + fwd * flat
         p.z = hz
         if self.env is not None and getattr(self.env, 'interior', False):
-            p = self.env.clamp(p, 0.12)
+            (x0, y0), (x1, y1) = self.env.bounds
+            if x0 <= aim_p.x <= x1 and y0 <= aim_p.y <= y1:      # only shots of the set itself (inserts built far away are free)
+                p = self.env.clamp(p, 0.12)
         return p
 
     def _cam(self, name, lens, fstop, sensor=36):

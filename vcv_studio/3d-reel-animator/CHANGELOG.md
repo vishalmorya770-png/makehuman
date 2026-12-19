@@ -32,3 +32,17 @@ Changed:
 
 ## v1 (18 Dec 2026)
 See `VISHALCARTOONVERSE_CHANGELOG.md` (the original changelog, kept as it was).
+
+## v3.1 — lock / shear-line storyboard (external voiceover)
+- `scripts/import_voiceover.py`: align a recorded/ElevenLabs voiceover to the script lines (silence detection + per-line
+  syllable-pace DP, optional `alignment_fix.json`); writes narration.wav, timing.json, lipsync.json, alignment.json.
+  `pipeline.py voice` uses it when `project.voiceover` is set.
+- `scripts/studio/mechanisms.py`: pin-tumbler cutaway (key pins, driver pins, springs, shear line), flat key whose
+  profile is its bitting, ancient wooden pin lock, padlock, insert stage. Pin heights are baked per frame from the key
+  geometry; a turn opens only if every gap is on the shear line, else it jams (logged in mechanism_report.json).
+- Storyboard: scene `mechanisms` list, `prop.point` subjects/anchors, prop `rot`/`scale`; external-voice storyboards may
+  contain digits.
+- `scripts/animatic.py` (stills animatic with full post) and `scripts/studio/storyboard_doc.py` (STORYBOARD.md).
+- Fixes: camera clamp no longer drags insert-stage cameras into the room; float frame in prop aim; continuity prop check
+  is one pass over moving props only (build of a 62 s video: ~5 min instead of >40 min).
+- New project `projects/taala_shear_line` (37 shots, 62 s).

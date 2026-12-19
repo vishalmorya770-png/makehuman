@@ -14,3 +14,6 @@
 *.zip
 # frames taken from the reference videos: study material for the user only, never published
 **/reference_analysis/sheets/
+*.mp3
+**/animatic_frames/
+**/logs/

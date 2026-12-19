@@ -25,6 +25,7 @@ ENVIRONMENTS = {'bedroom', 'bathroom', 'kitchen', 'restaurant', 'elevator', 'pri
 VFX = {'xray', 'organs', 'flow', 'fill', 'ring', 'arrow', 'cutaway', 'exploded', 'puff'}
 SFX = {'clink', 'knock', 'gulp', 'glow', 'whoosh', 'impact', 'boom', 'riser', 'pop', 'ding', 'swish', 'tick', 'flick', 'win'}
 OVERLAYS = {'pill', 'big', 'label', 'tag', 'counter'}
+MECHANISMS = {'insert', 'withdraw', 'turn', 'shear_glow', 'drop_pins', 'lift', 'slide'}
 BEATS = ['hook', 'curiosity_gap', 'setup', 'demonstration', 'explanation', 'escalation', 'twist', 'payoff', 'ending', 'cta']
 
 
@@ -64,11 +65,16 @@ def validate(sb, strict_beats=False):
         if cam['shot'] not in shots: E.append(f'{sid}: unknown shot type "{cam["shot"]}"')
         subj = cam.get('subject')
         for sj in (subj if isinstance(subj, list) else [subj]):
-            if isinstance(sj, str) and sj not in cast and sj not in props: E.append(f'{sid}: camera subject "{sj}" is not in cast or props')
+            if isinstance(sj, str) and sj not in cast and sj not in props and sj.split('.', 1)[0] not in props:
+                E.append(f'{sid}: camera subject "{sj}" is not in cast or props')
+        for m in s.get('mechanisms', []):
+            if m.get('do') not in MECHANISMS: E.append(f'{sid}: unknown mechanism action "{m.get("do")}" (have: {sorted(MECHANISMS)})')
+            for k in ('lock', 'key'):
+                if m.get(k) and m[k] not in props: E.append(f'{sid}: mechanism {k} "{m[k]}" not declared in props')
         if s.get('narration'):
             narrated += 1
             if not s.get('captions'): W.append(f'{sid}: narration without captions (captions will be auto-split)')
-            if re.search(r'\d', s['narration']): E.append(f'{sid}: digits in narration - write numbers as words for the voice ("paanch", not "5")')
+            if re.search(r'\d', s['narration']) and not P.get('voiceover'): E.append(f'{sid}: digits in narration - write numbers as words for the voice ("paanch", not "5")')
             for c in s.get('captions', []):
                 if len(c.replace('*', '').split()) > 4: W.append(f'{sid}: caption "{c}" has more than 4 words (refs: 1-4)')
         elif i == 0:
