@@ -1,0 +1,95 @@
+{
+ "validate": {
+  "state": "done",
+  "cmd": "/root/tvenv/bin/python /home/user/makehuman/vcv_studio/3d-reel-animator/scripts/studio/script_engine.py check /home/user/makehuman/vcv_studio/3d-reel-animator/projects/pilot_water_v2/storyboard.json",
+  "time": "2026-12-19 08:32:57",
+  "outputs": [
+   "storyboard.json"
+  ]
+ },
+ "voice": {
+  "state": "done",
+  "cmd": "/root/tvenv/bin/python /home/user/makehuman/vcv_studio/3d-reel-animator/scripts/studio/storyboard.py timeline /home/user/makehuman/vcv_studio/3d-reel-animator/projects/pilot_water_v2/storyboard.json",
+  "time": "2026-12-19 08:33:02",
+  "outputs": [
+   "script.json",
+   "narration.wav",
+   "timing.json",
+   "lipsync.json",
+   "timeline.json"
+  ]
+ },
+ "build": {
+  "state": "done",
+  "cmd": "/root/bvenv/bin/python /home/user/makehuman/vcv_studio/3d-reel-animator/scripts/runb.py /home/user/makehuman/vcv_studio/3d-reel-animator/scripts/studio/executor.py /home/user/makehuman/vcv_studio/3d-reel-animator/projects/pilot_water_v2/storyboard.json --quality preview",
+  "time": "2026-12-19 08:33:40",
+  "outputs": [
+   "scene.blend",
+   "shotlist.json",
+   "anchors.json",
+   "continuity_report.json"
+  ]
+ },
+ "stills": {
+  "state": "done",
+  "cmd": "/root/bvenv/bin/python /home/user/makehuman/vcv_studio/3d-reel-animator/scripts/runb.py /home/user/makehuman/vcv_studio/3d-reel-animator/scripts/studio/executor.py /home/user/makehuman/vcv_studio/3d-reel-animator/projects/pilot_water_v2/storyboard.json --stills --quality preview",
+  "time": "2026-12-19 08:39:17",
+  "outputs": [
+   "stills_sheet.jpg"
+  ]
+ },
+ "render": {
+  "state": "done",
+  "cmd": "/root/bvenv/bin/python /home/user/makehuman/vcv_studio/3d-reel-animator/scripts/runb.py /home/user/makehuman/vcv_studio/3d-reel-animator/scripts/studio/render_frames.py /home/user/makehuman/vcv_studio/3d-reel-animator/projects/pilot_water_v2/scene.blend --quality preview",
+  "time": "2026-12-19 08:39:18",
+  "outputs": [
+   "frames/0001.png"
+  ]
+ },
+ "post": {
+  "state": "done",
+  "cmd": "/root/tvenv/bin/python /home/user/makehuman/vcv_studio/3d-reel-animator/scripts/make_post.py /home/user/makehuman/vcv_studio/3d-reel-animator/projects/pilot_water_v2",
+  "time": "2026-12-19 08:40:36",
+  "outputs": [
+   "post.json",
+   "audio_mix.wav",
+   "finish_cmd.json",
+   "captions/captions.json"
+  ]
+ },
+ "finish": {
+  "state": "done",
+  "cmd": "ffmpeg -y -framerate 30 -start_number 1 -i frames/%04d.png -i audio_mix.wav -i captions/c00.png -i captions/c01.png -i captions/c02.png -i captions/c03.png -i captions/c04.png -i captions/c05.png -i captions/c06.png -i captions/c07.png -i captions/c08.png -i captions/c09.png -i captions/c10.png -i captions/c11.png -i captions/c12.png -i captions/c13.png -i captions/o00.png -i captions/o01.png -i captions/o02.png -i captions/o03.png -i captions/o04.png -i captions/o05.png -i captions/o06.png -i captions/o07.png -i captions/o08.png -i captions/o09.png -filter_complex [0:v]scale=1080:1920:flags=lanczos,format=gbrp,split[a][b];[b]curves=all='0/0 0.72/0 1/1',gblur=sigma=28[g];[a][g]blend=all_mode=screen:all_opacity=0.25,eq=contrast=1.1:saturation=1.15:brightness=0.0:gamma=1.0,vignette=angle=PI/5,format=yuv420p[v0];[v0][2:v]overlay=0:0:enable='between(t,0.300,0.509)'[v1];[v1][3:v]overlay=0:0:enable='between(t,0.510,1.239)'[v2];[v2][4:v]overlay=0:0:enable='between(t,1.240,3.158)'[v3];[v3][5:v]overlay=0:0:enable='between(t,3.159,4.038)'[v4];[v4][6:v]overlay=0:0:enable='between(t,4.039,5.081)'[v5];[v5][7:v]overlay=0:0:enable='between(t,5.082,6.101)'[v6];[v6][8:v]overlay=0:0:enable='between(t,6.102,6.951)'[v7];[v7][9:v]overlay=0:0:enable='between(t,6.952,7.701)'[v8];[v8][10:v]overlay=0:0:enable='between(t,7.702,8.451)'[v9];[v9][11:v]overlay=0:0:enable='between(t,8.452,9.624)'[v10];[v10][12:v]overlay=0:0:enable='between(t,9.625,10.984)'[v11];[v11][13:v]overlay=0:0:enable='between(t,10.985,11.484)'[v12];[v12][14:v]overlay=0:0:enable='between(t,11.485,12.654)'[v13];[v13][15:v]overlay=0:0:enable='between(t,12.655,14.417)'[v14];[v14][16:v]overlay=0:0:enable='between(t,0.250,2.899)'[v15];[v15][17:v]overlay=0:0:enable='between(t,5.002,9.501)'[v16];[v16][18:v]overlay=0:0:enable='between(t,5.552,7.301)'[v17];[v17][19:v]overlay=0:0:enable='between(t,7.902,9.544)'[v18];[v18][20:v]overlay=0:0:enable='between(t,7.402,7.606)'[v19];[v19][21:v]overlay=0:0:enable='between(t,7.607,7.811)'[v20];[v20][22:v]overlay=0:0:enable='between(t,7.812,8.016)'[v21];[v21][23:v]overlay=0:0:enable='between(t,8.017,8.221)'[v22];[v22][24:v]overlay=0:0:enable='between(t,8.222,8.426)'[v23];[v23][25:v]overlay=0:0:enable='between(t,8.427,9.451)'[v24];[1:a]loudnorm=I=-14:TP=-1.0:LRA=7[aout] -map [v24] -map [aout] -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart final.mp4",
+  "time": "2026-12-19 08:41:11",
+  "probe": {
+   "programs": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1"
+    },
+    {
+     "codec_name": "aac",
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "14.466667"
+   }
+  },
+  "outputs": [
+   "final.mp4"
+  ]
+ },
+ "qa": {
+  "state": "done",
+  "cmd": "/root/tvenv/bin/python -I /home/user/makehuman/vcv_studio/3d-reel-animator/scripts/studio/reference_match.py /home/user/makehuman/vcv_studio/3d-reel-animator/projects/pilot_water_v2/qa /home/user/makehuman/vcv_studio/3d-reel-animator/projects/pilot_water_v2/final.mp4 --refs /root/.claude/uploads/77d663d6-889d-534e-9da5-e4dfdc844b8b/481470d5-videoplayback.mp4 /root/.claude/uploads/77d663d6-889d-534e-9da5-e4dfdc844b8b/fdc6b815-videoplayback_2.mp4 /root/.claude/uploads/77d663d6-889d-534e-9da5-e4dfdc844b8b/fe5881ec-videoplayback_3.mp4 /root/.claude/uploads/77d663d6-889d-534e-9da5-e4dfdc844b8b/480b3d57-videoplayback_4.mp4",
+  "time": "2026-12-19 08:41:25",
+  "outputs": [
+   "qa/REFERENCE_MATCH.md",
+   "qa/pairs.jpg"
+  ]
+ }
+}

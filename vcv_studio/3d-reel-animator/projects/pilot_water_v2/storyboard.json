@@ -31,11 +31,11 @@
    }
   ],
   "grade": {
-   "bloom": 0.15,
-   "contrast": 1.25,
-   "saturation": 1.45,
-   "brightness": -0.06,
-   "gamma": 0.88,
+   "bloom": 0.25,
+   "contrast": 1.1,
+   "saturation": 1.15,
+   "brightness": 0.0,
+   "gamma": 1.0,
    "vignette": "PI/5"
   }
  },

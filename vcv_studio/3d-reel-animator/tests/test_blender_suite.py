@@ -107,7 +107,7 @@ def _():
     out = {}
     for name in sorted(E.BUILDERS):
         fresh(); n0 = len(bpy.data.objects); e = E.build(name); n = len(bpy.data.objects) - n0
-        assert n >= 8, f'{name}: only {n} objects'
+        assert n >= (2 if name == 'diagram_void' else 8), f'{name}: only {n} objects'   # diagram_void = deliberate empty backdrop
         assert e.spots, f'{name}: no spots'
         mats = len({m for o in bpy.data.objects if o.type == 'MESH' for m in o.data.materials if m})
         out[name] = {'objects': n, 'materials': mats, 'spots': len(e.spots), 'light': e.light}

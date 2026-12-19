@@ -314,8 +314,13 @@ PRESETS = {
 def get(name, **kw):
     """Material by preset name (cached). With keyword args, a new variant is built (e.g. get('paint', color=...))."""
     key = (name, tuple(sorted(kw.items())))
-    if key in _cache and _cache[key].name in bpy.data.materials:
-        return _cache[key]
+    if key in _cache:
+        try:
+            if _cache[key].name in bpy.data.materials:      # still alive (a scene reset removes materials)
+                return _cache[key]
+        except ReferenceError:
+            pass
+        del _cache[key]
     if kw:
         fn = globals()[name]
         m = fn(name + '_' + '_'.join(str(v).strip('#') for v in kw.values()), **kw)
