@@ -1,0 +1,22 @@
+Motion capture clips in this folder (upper body only, converted by scripts/mocap_import.py).
+
+Source: CMU Graphics Lab Motion Capture Database, mocap.cs.cmu.edu
+"This data is free for use in research and commercial projects worldwide."
+Acknowledgement requested by CMU:
+  The data used in this project was obtained from mocap.cs.cmu.edu.
+  The database was created with funding from NSF EIA-0196217.
+BVH conversion by Bruce Hahne (cgspeed), mirrored at github.com/una-dinosauria/cmu-mocap
+
+clip              CMU trial   seconds     description
+talk_explain_a    19_08       1.0-8.0     conversation, explaining with both hands
+talk_explain_b    19_08       8.0-16.0    conversation, explaining, more animated
+talk_explain_c    18_08       10.0-14.5   conversation, one big explaining gesture
+wave_hello        141_16      all         wave hello
+wave_big          143_25      2.5-end     big waving
+shrug             141_21      all         shrug
+surprised         120_15      3.0-6.5     cartoon-style surprise
+point_at          22_21       all         pounds a stool, then points at someone
+
+Storyboard use:
+  {"actor": "aman", "do": "mocap", "at": 0.2, "args": {"clip": "talk_explain_a", "dur": 4.0, "amount": 0.9}}
+  args: clip, dur (seconds, loops/cuts), amount (0-1), speed, mirror (swap hands), arms ("L", "R", "LR"), body

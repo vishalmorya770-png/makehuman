@@ -17,7 +17,7 @@ ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 CONFIG = os.path.join(ROOT, 'config')
 
 ACTIONS = {'idle', 'walk', 'run', 'turn', 'sit', 'stand_up', 'jump', 'fall', 'lie_flat', 'point', 'gesture', 'grab', 'release',
-           'drink', 'eat', 'open_door', 'press', 'react', 'look', 'blink', 'talk', 'lipsync', 'place', 'arms_rest', 'pose'}
+           'drink', 'eat', 'open_door', 'press', 'react', 'look', 'blink', 'talk', 'lipsync', 'place', 'arms_rest', 'pose', 'mocap'}
 FACES = {'neutral', 'happy', 'smile', 'laugh', 'talk', 'surprised', 'shock', 'fear', 'worried', 'sad', 'angry', 'confused',
          'disgust', 'determined', 'thinking', 'eyes_closed', 'drink'}
 ENVIRONMENTS = {'bedroom', 'bathroom', 'kitchen', 'restaurant', 'elevator', 'prison', 'desert', 'street', 'hospital', 'laboratory',

@@ -107,6 +107,8 @@ def run(sb_path, quality=None, engine=None, stills=False):
         elif do == 'lipsync': A.lipsync(json.load(open(os.path.join(d, 'lipsync.json'))), str(g['line']), g.get('offset', 0))
         elif do == 'pose': A.k(g['pivot'], f, rot=tuple(g['rot']))
         elif do == 'arms_rest': A.arms_rest(f, g.get('side', 'LR'))
+        elif do == 'mocap': A.mocap(f, g['clip'], g.get('amount', 1.0), int(g['dur'] * fps) if g.get('dur') else None,
+                                    g.get('speed', 1.0), g.get('mirror', False), g.get('arms', 'LR'), g.get('body', True))
         elif do == 'place': A.place(f, tuple(g['xy']), g.get('facing'))
         elif do == 'blink': A.blink(f)
         elif do == 'idle': pass

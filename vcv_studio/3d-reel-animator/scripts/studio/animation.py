@@ -650,6 +650,51 @@ class Actor:
         self.events.append((f, 'gesture:' + kind))
         return f + dur + 8
 
+    # ------------------------------------------------------------ motion capture
+    def mocap(self, f, clip, amount=1.0, dur=None, speed=1.0, mirror=False, arms='LR', body=True, blend=6):
+        """Play a recorded human upper-body motion (assets/mocap/<clip>.json, made by scripts/mocap_import.py from
+        the free CMU database): arm directions, chest and head turns. The legs keep the procedural stance, so the
+        feet stay planted. amount < 1 tones it down, mirror swaps left/right, dur loops or cuts the clip (frames).
+        Returns the frame the actor is back at rest."""
+        import json as _j, os as _o
+        C = _j.load(open(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)), '..', '..', 'assets', 'mocap', clip + '.json')))
+        n = C['frames']; total = int(dur) if dur else int(n / speed)
+        sw = {'L': 'R', 'R': 'L'}
+
+        def vec(kind, side, j):
+            src = sw[side] if mirror else side
+            v = Vector(C[kind + '_' + src][j])
+            if mirror: v.x = -v.x
+            return v
+        med = lambda key: [sorted(r[i] for r in C[key])[n // 2] for i in range(3)]
+        msp, mhd = med('spine'), med('head')
+        self.hold(f)
+        sp0, nk0, hd0 = self.rot_now('spine', f), self.rot_now('neck', f), self.rot_now('head', f)
+        rest = {'L': (Vector((-0.1, 0.07, -1)), Vector((-0.04, -0.36, -1))), 'R': (Vector((0.1, 0.07, -1)), Vector((0.04, -0.36, -1)))}
+        for sd in arms:
+            self.fingers(f + blend, sd, 0.22, thumb=0.15)
+        for i in range(0, total, 2):
+            t = f + blend + i; j = int(i * speed) % n
+            for sd in arms:
+                u, fo = vec('upper', sd, j), vec('fore', sd, j)
+                if amount < 1:
+                    u = rest[sd][0].normalized().lerp(u, amount); fo = rest[sd][1].normalized().lerp(fo, amount)
+                self.arm(t, sd, tuple(u), tuple(fo))
+            if body:
+                cs, ch = C['spine'][j], C['head'][j]
+                sx = -1 if mirror else 1
+                self.k('spine', t, rot=(sp0[0] + 0.8 * amount * (cs[0] - msp[0]), sp0[1] + sx * 0.8 * amount * (cs[1] - msp[1]),
+                                        sp0[2] + sx * 0.8 * amount * (cs[2] - msp[2])))
+                dh = [amount * (ch[k] - mhd[k]) * (sx if k else 1) for k in range(3)]
+                self.k('neck', t, rot=(nk0[0] + 0.4 * dh[0], nk0[1] + 0.4 * dh[1], nk0[2] + 0.4 * dh[2]))
+                self.k('head', t, rot=(hd0[0] + 0.6 * dh[0], hd0[1] + 0.6 * dh[1], hd0[2] + 0.6 * dh[2]))
+        e = f + blend + total
+        self.arms_rest(e + 10, arms)
+        if body:
+            self.k('spine', e + 10, rot=sp0); self.k('neck', e + 10, rot=nk0); self.k('head', e + 10, rot=hd0)
+        self.events.append((f, 'mocap:' + clip))
+        return e + 10
+
     # ------------------------------------------------------------ object interaction
     def grab(self, f, prop_root, side='R', point='grip', reach_frames=12, hand=None):
         """reach the prop's interaction point, close the fingers, then the prop follows the hand (Child Of, keyed)"""
