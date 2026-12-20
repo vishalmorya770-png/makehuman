@@ -188,9 +188,26 @@ class Actor:
         self._sk('open', 0.02, f1)
 
     def lipsync(self, LS, line, offset_frames=0, gain=1.0):
-        """drive the jaw from voice2.py lipsync.json (per-frame openness)"""
+        """Mouth from lipsync.json. With 'visemes' (scripts/lipsync_visemes.py, Rhubarb) real mouth shapes are keyed:
+        lips close on M/B/P, round on O/U, teeth on lip for F/V...; otherwise the jaw follows loudness."""
         d = LS['lines'][line] if isinstance(LS, dict) and 'lines' in LS else LS[line]
         f0 = d.get('start_frame', 1) + offset_frames
+        if d.get('visemes'):
+            try:
+                from . import visemes as VZ
+            except ImportError:
+                import visemes as VZ
+            cues = [(f + offset_frames, sh) for f, sh in d['visemes']]
+            for k, v in VZ.weights('X').items(): self._sk(k, v, cues[0][0] - 2)
+            for j, (f, sh) in enumerate(cues):
+                nxt = cues[j + 1][0] if j + 1 < len(cues) else f + 6
+                w = VZ.weights(sh, gain)
+                for k, v in w.items(): self._sk(k, v, f)
+                if nxt - f >= 5:                       # long sound: hold the shape instead of drifting to the next
+                    for k, v in w.items(): self._sk(k, v, nxt - 2)
+            if cues[-1][1] != 'X':
+                for k, v in VZ.weights('X').items(): self._sk(k, v, cues[-1][0] + 4)
+            return
         for i, v in enumerate(d['open']):
             if i % 2 == 0:
                 self._sk('open', 0.03 + 0.6 * v * gain, f0 + i)

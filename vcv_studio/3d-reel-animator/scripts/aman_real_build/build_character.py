@@ -425,6 +425,13 @@ EXPR = {
     'press': unit('mouth-compression'),
     'sneer': unit('nose-compression'),
     'lift': unit('mouth-elevation'),
+    # extra mouth shapes for viseme lip-sync (Rhubarb A-H/X are mixed from these + open/press/smile)
+    'pucker': unit('mouth-pursing'),
+    'protrude': unit('mouth-protusion'),
+    'part': unit('mouth-parling'),
+    'wide': unit('mouth-retraction'),
+    'grin': unit('mouth-upward-retraction'),
+    'evert': unit('mouth-eversion'),
 }
 DELTA = {k: D.delta_bl(v) for k, v in EXPR.items()}
 for ob, used in ((body, ubody), (mouthm, umouth), (lashb, ulash), (teeo, utee)):
