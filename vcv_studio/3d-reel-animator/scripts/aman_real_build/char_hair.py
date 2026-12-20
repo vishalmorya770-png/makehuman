@@ -165,9 +165,11 @@ def _wavy_volume(body, lm, mat, w, count, rng):
     return ob
 
 
-def facial_hair(body, lm, lips, mat, mustache=1.0, goatee=1.0, beard=0.0, count=6000, seed=11):
+def facial_hair(body, lm, lips, mat, mustache=1.0, goatee=1.0, beard=0.0, count=6000, seed=11, style='goatee'):
     """Mustache (a neat line over the lip, tips running past the mouth corners), pointed goatee and optional short
-    jaw beard joining them. Strands are bound to the face surface, so they follow the lips and jaw."""
+    jaw beard joining them. style='balbo' (the Italian style): mustache floating free with tips turned up, a broad
+    chin beard below the corners of the mouth and a soul patch joining it to the lower lip, clean cheeks.
+    Strands are bound to the face surface, so they follow the lips and jaw."""
     co = lm['co']; rng = np.random.default_rng(seed); bvh = rh.make_bvh(body)
     L = lips > 0.3; lc = co[L].mean(0); ztop = co[L, 2].max(); zbot = co[L, 2].min()
     half = np.abs(co[L, 0] - lc[0]).max()
@@ -178,6 +180,14 @@ def facial_hair(body, lm, lips, mat, mustache=1.0, goatee=1.0, beard=0.0, count=
     t = np.clip((zbot - 0.003 - z) / 0.055, 0, 1)                                      # 0 under the lip .. 1 chin tip
     gw = rh.smoothstep(0.028 - 0.015 * t, 0.021 - 0.013 * t, x) * rh.smoothstep(zbot + 0.001, zbot - 0.004, z) * \
         rh.smoothstep(zbot - 0.072, zbot - 0.054, z) * front * nolip
+    if style == 'balbo':
+        tip = rh.smoothstep(0.7 * half, 1.35 * half, x)
+        zc = ztop + 0.005 + 0.0045 * tip                                                 # tips turn up
+        mw = rh.smoothstep(0.0042 - 0.0022 * tip, 0.0022 - 0.0012 * tip, np.abs(z - zc)) * \
+            rh.smoothstep(1.45 * half, 1.3 * half, x) * front * nolip
+        chin = rh.smoothstep(0.037 - 0.008 * t, 0.031 - 0.008 * t, x) * rh.smoothstep(zbot - 0.007, zbot - 0.013, z)
+        soul = rh.smoothstep(0.009, 0.006, x) * rh.smoothstep(zbot + 0.001, zbot - 0.003, z)
+        gw = np.maximum(chin, soul) * rh.smoothstep(zbot - 0.066, zbot - 0.05, z) * front * nolip
     # jaw beard: on the jaw (by rig weights, not the neck), below a line from the mouth corner up to the sideburn
     def vg(names):
         w = np.zeros(len(co))
@@ -192,14 +202,26 @@ def facial_hair(body, lm, lips, mat, mustache=1.0, goatee=1.0, beard=0.0, count=
     zl = zbot - 0.006 + 0.045 * np.clip((x - 0.8 * half) / 0.05, 0, 1)
     bw = rh.smoothstep(zl + 0.004, zl - 0.004, z) * rh.smoothstep(0.9 * half, 1.25 * half, x) * \
         rh.smoothstep(lc[1] + 0.115, lc[1] + 0.09, y) * rh.smoothstep(0.3, 0.05, neck) * rh.smoothstep(zlo - 0.006, zlo + 0.004, z) * nolip
+    blen = None
+    if style == 'full':
+        zc = ztop + 0.0065 - 0.011 * rh.smoothstep(0.55 * half, 1.35 * half, x)
+        mw = rh.smoothstep(0.0075, 0.0042, np.abs(z - zc)) * rh.smoothstep(1.7 * half, 1.45 * half, x) * front * nolip
+        zl = zbot - 0.002 + 0.048 * rh.smoothstep(0.95 * half, 0.075, x) ** 1.4          # cheek line up to the sideburn
+        bw = rh.smoothstep(zl + 0.003, zl - 0.003, z) * rh.smoothstep(lc[1] + 0.12, lc[1] + 0.095, y) * \
+            rh.smoothstep(0.3, 0.05, neck) * rh.smoothstep(zlo - 0.008, zlo + 0.002, z) * nolip
+        gw = gw * 0; beard = max(beard, 1.0)
+        blen = lambda p: (0.0055 + 0.02 * np.clip(1 - np.abs(p[:, 0] - lc[0]) / 0.04, 0, 1) ** 1.5 *
+                          np.clip((zbot - 0.012 - p[:, 2]) / 0.025, 0, 1))
     out = []
     for name, wv, n, dirv, l0, l1 in (('CharMustache', mw * mustache, count, None, 0.0065, 0.0025),
                                        ('CharGoatee', gw * goatee, int(count * 1.3), Vector((0, -0.25, -1.0)), 0.011, 0.009),
-                                       ('CharBeard', bw * beard, int(count * 6), Vector((0, 0.15, -1.0)), 0.0024, 0.0012)):
+                                       ('CharBeard', bw * beard, int(count * (14 if style == 'full' else 6)), Vector((0, 0.15, -1.0)), 0.0024, 0.0012)):
         if wv.max() <= 0: continue
         pos, nrm, uvs, wt = rh.sample_roots(body, wv, n, rng)
         if name == 'CharGoatee':
             tt = np.clip((zbot - pos[:, 2]) / 0.06, 0, 1); length = (l0 + l1 * tt) * (0.85 + 0.3 * rng.random(len(pos)))
+        elif name == 'CharBeard' and blen is not None:
+            length = blen(pos) * (0.85 + 0.3 * rng.random(len(pos)))
         else:
             length = (l0 + l1 * rng.random(len(pos)))
         lift = np.full(len(pos), 0.0012 if name != 'CharGoatee' else 0.002)

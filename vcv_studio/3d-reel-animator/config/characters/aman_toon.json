@@ -2,7 +2,7 @@
  "id": "aman_toon",
  "name": "Aman",
  "role": "recurring lead",
- "description": "Aman, stylised-cartoon look: big expressive brown eyes, round nose, thick brows, full wavy swept hair, thick mustache + pointed goatee, warm smile; mustard tee",
+ "description": "Aman, stylised-cartoon look: big expressive brown eyes, round nose, thick brows, full wavy swept hair, short groomed Italian full beard: thick mustache, clean cheek line, longer pointed chin, warm smile; bright yellow tee",
  "voice": "rohan",
  "body": {
   "gender": 1.0,
@@ -120,16 +120,18 @@
   "brow_lift": 0.7
  },
  "outfit": {
-  "top": "#c59529",
+  "top": "#ffd000",
   "sleeves": "short",
   "pants": "#222224",
   "pants_kind": "denim",
-  "shoes": "#ededeb"
+  "shoes": "#ededeb",
+  "top_sheen": 0.08
  },
  "prebuilt": "assets/characters/aman_toon.blend",
  "facial_hair": {
+  "style": "full",
   "mustache": 1.0,
-  "goatee": 1.0,
+  "goatee": 0.0,
   "beard": 1.0,
   "count": 6000
  },

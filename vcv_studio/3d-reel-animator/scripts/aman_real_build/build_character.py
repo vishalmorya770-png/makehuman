@@ -365,7 +365,7 @@ def fabric(name, color, rough, weave_scale, sheen=0.4, twill=False, bump=0.25, t
     return m
 
 
-teeo.data.materials.append(fabric(P + 'TeeMat', srgb(OU.get('top', '#c59529')), 0.9, 900, sheen=0.25))
+teeo.data.materials.append(fabric(P + 'TeeMat', srgb(OU.get('top', '#c59529')), 0.9, 900, sheen=OU.get('top_sheen', 0.25)))
 if OU.get('pants_kind', 'denim') == 'denim':
     jeanso.data.materials.append(fabric(P + 'JeansMat', srgb(OU.get('pants', '#222224')), 0.86, 700, sheen=0.06, twill=True,
                                         bump=0.35, twill_hi=1.7, twill_amt=0.6, fade_hi=2.4))
