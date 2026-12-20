@@ -1,0 +1,111 @@
+{
+ "id": "aman_toon",
+ "name": "Aman",
+ "role": "recurring lead",
+ "description": "Aman, stylised-cartoon look: big expressive brown eyes, round nose, thick brows, full wavy swept hair, thick mustache + pointed goatee, warm smile; mustard tee",
+ "voice": "rohan",
+ "body": {
+  "gender": 1.0,
+  "age": 25,
+  "races": {
+   "caucasian": 0.45,
+   "asian": 0.22,
+   "african": 0.33
+  },
+  "muscle": 0.6,
+  "weight": 0.42,
+  "height": 0.51,
+  "proportions": 0.75,
+  "tweaks": [
+   [
+    "head/head-oval.target",
+    0.2
+   ],
+   [
+    "head/head-round.target",
+    0.25
+   ],
+   [
+    "eyes/l-eye-scale-incr.target",
+    1.0
+   ],
+   [
+    "eyes/r-eye-scale-incr.target",
+    1.0
+   ],
+   [
+    "eyes/l-eye-height2-incr.target",
+    0.5
+   ],
+   [
+    "eyes/r-eye-height2-incr.target",
+    0.5
+   ],
+   [
+    "nose/nose-volume-incr.target",
+    0.9
+   ],
+   [
+    "nose/nose-point-width-incr.target",
+    1.0
+   ],
+   [
+    "nose/nose-scale-horiz-incr.target",
+    0.5
+   ],
+   [
+    "nose/nose-flaring-incr.target",
+    0.3
+   ],
+   [
+    "eyebrows/eyebrows-trans-down.target",
+    0.2
+   ],
+   [
+    "mouth/mouth-scale-horiz-incr.target",
+    0.3
+   ],
+   [
+    "mouth/mouth-lowerlip-volume-incr.target",
+    0.2
+   ]
+  ]
+ },
+ "skin": {
+  "tone": [
+   0.42,
+   0.22,
+   0.12
+  ],
+  "lip": [
+   0.3,
+   0.11,
+   0.09
+  ],
+  "beard": 1.0
+ },
+ "hair": {
+  "style": "wavy_volume",
+  "melanin": 0.99,
+  "count": 110000,
+  "brow_thickness": 0.0075,
+  "brow_count": 4200,
+  "brow_melanin": 0.99,
+  "brow_redness": 0.05,
+  "brow_length": 1.0,
+  "brow_lift": 0.7
+ },
+ "outfit": {
+  "top": "#c59529",
+  "sleeves": "short",
+  "pants": "#222224",
+  "pants_kind": "denim",
+  "shoes": "#ededeb"
+ },
+ "prebuilt": "assets/characters/aman_toon.blend",
+ "facial_hair": {
+  "mustache": 1.0,
+  "goatee": 1.0,
+  "count": 6000
+ }
+}

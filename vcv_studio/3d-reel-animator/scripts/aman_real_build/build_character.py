@@ -444,6 +444,9 @@ if STYLE != 'bald':
 rhd.BROW_TH = float(HA.get('brow_thickness', 0.0042)); rhd.BROW_LEN = float(HA.get('brow_length', 0.7)); rhd.BROW_LIFT = float(HA.get('brow_lift', 0.45))
 brw = rhd.brows(body, lm, brm, count=int(HA.get('brow_count', 1700))); link(brw); brw.name = P + 'Brows'
 lsh = rhd.lashes(lashb, lm, brm); link(lsh); lsh.name = P + 'Lashes'
+if SPEC.get('facial_hair'):        # v3.1: mustache / goatee strands (spec facial_hair: {mustache, goatee, count})
+    for fo in chh.facial_hair(body, lm, lw, brm, **SPEC['facial_hair']):
+        link(fo); fo.name = P + fo.name[4:]
 
 # ---------- armature ----------
 ad = bpy.data.armatures.new(P + 'Skel'); arm = bpy.data.objects.new(P + 'Rig', ad); sc.collection.objects.link(arm); link(arm)

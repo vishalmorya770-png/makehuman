@@ -79,6 +79,8 @@ def head_hair(body, lm, mat, style='short_side', count=90000, seed=3):
         return rhd.head_hair(body, lm, mat, count=count, seed=seed)
     rng = np.random.default_rng(seed)
     w = scalp_mask(lm, style)
+    if style == 'wavy_volume':
+        return _wavy_volume(body, lm, mat, w, count, rng)
     if style in ('long', 'bob'):
         return _long(body, lm, mat, w, count, rng, 0.30 if style == 'long' else 0.15)
     pos, nrm, uvs, wt = rh.sample_roots(body, w, count, rng)
@@ -140,3 +142,54 @@ def _long(body, lm, mat, w, count, rng, hang):
     ob = rh.make_curves('CharHair', out, uvs, body, mat, 0.00008, 0.00003)
     rh.deform_on_surface(ob)
     return ob
+
+
+def _wavy_volume(body, lm, mat, w, count, rng):
+    """Voluminous wavy hair (stylised lead look): long on top, swept up, back and to one side with real lift;
+    shorter on the sides. kink = waves, clump = chunky strands."""
+    pos, nrm, uvs, wt = rh.sample_roots(body, w, count, rng)
+    E = lm['E']; yc = lm['yc']; bvh = rh.make_bvh(body); N = len(pos)
+    zr = pos[:, 2] - E[2]; y = pos[:, 1] - yc
+    top = rh.smoothstep(0.035, 0.09, zr); front = rh.smoothstep(0.02, -0.07, y)
+    length = (0.03 + 0.06 * top + 0.025 * front * top) * (0.85 + 0.3 * rng.random(N))
+    lift = 0.005 + 0.026 * top + 0.008 * front * top
+
+    def dirfn(p, n):
+        if p.z - E[2] > 0.045:
+            return Vector((0.55, 0.8, 0.35))                # top: up, back and over to one side
+        return Vector((math.copysign(0.25, p.x), 0.5, -1.0))  # sides: combed down and back
+    strands = rh.grow(bvh, pos - nrm * 0.0008, nrm, dirfn, length, lift, 9, rng, kink=0.0035, surface_follow=0.5)
+    strands = rh.clump(strands, 0.6, 16, rng)
+    ob = rh.make_curves('CharHair', strands, uvs, body, mat, 0.00008, 0.00003)
+    rh.deform_on_surface(ob)
+    return ob
+
+
+def facial_hair(body, lm, lips, mat, mustache=1.0, goatee=1.0, count=6000, seed=11):
+    """Thick mustache (ends drooping at the mouth corners) + pointed goatee with soul patch. Strands are bound to the
+    face surface, so they follow the lips and jaw (lip-sync, expressions)."""
+    co = lm['co']; rng = np.random.default_rng(seed); bvh = rh.make_bvh(body)
+    L = lips > 0.3; lc = co[L].mean(0); ztop = co[L, 2].max(); zbot = co[L, 2].min()
+    half = np.abs(co[L, 0] - lc[0]).max()
+    x = np.abs(co[:, 0] - lc[0]); z = co[:, 2]; front = rh.smoothstep(lc[1] + 0.045, lc[1] + 0.02, co[:, 1])
+    nolip = 1 - np.clip(lips * 4, 0, 1)
+    zc = ztop + 0.0065 - 0.011 * rh.smoothstep(0.55 * half, 1.3 * half, x)              # band centre droops at the corners
+    mw = rh.smoothstep(0.0075, 0.004, np.abs(z - zc)) * rh.smoothstep(1.45 * half, 1.2 * half, x) * front * nolip
+    t = np.clip((zbot - 0.003 - z) / 0.055, 0, 1)                                      # 0 under the lip .. 1 chin tip
+    gw = rh.smoothstep(0.026 - 0.014 * t, 0.019 - 0.012 * t, x) * rh.smoothstep(zbot + 0.001, zbot - 0.004, z) * \
+        rh.smoothstep(zbot - 0.068, zbot - 0.05, z) * front * nolip
+    out = []
+    for name, wv, n, dirv, l0, l1 in (('CharMustache', mw * mustache, count, None, 0.009, 0.004),
+                                       ('CharGoatee', gw * goatee, int(count * 1.2), Vector((0, -0.25, -1.0)), 0.011, 0.008)):
+        if wv.max() <= 0: continue
+        pos, nrm, uvs, wt = rh.sample_roots(body, wv, n, rng)
+        if name == 'CharGoatee':
+            tt = np.clip((zbot - pos[:, 2]) / 0.06, 0, 1); length = (l0 + l1 * tt) * (0.85 + 0.3 * rng.random(len(pos)))
+        else:
+            length = (l0 + l1 * rng.random(len(pos)))
+        lift = np.full(len(pos), 0.0022)
+        dfn = (lambda p, nn, d=dirv: d) if dirv is not None else (lambda p, nn: Vector((math.copysign(0.7, p.x - lc[0]), -0.2, -1.0)))
+        st = rh.grow(bvh, pos - nrm * 0.0005, nrm, dfn, length, lift, 5, rng, kink=0.0006, surface_follow=0.7)
+        ob = rh.make_curves(name, st, uvs, body, mat, 0.00013, 0.00005)
+        rh.deform_on_surface(ob); out.append(ob)
+    return out
