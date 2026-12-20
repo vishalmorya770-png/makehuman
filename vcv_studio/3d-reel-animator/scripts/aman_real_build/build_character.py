@@ -366,6 +366,48 @@ def fabric(name, color, rough, weave_scale, sheen=0.4, twill=False, bump=0.25, t
 
 
 teeo.data.materials.append(fabric(P + 'TeeMat', srgb(OU.get('top', '#c59529')), 0.9, 900, sheen=OU.get('top_sheen', 0.25)))
+
+
+def chest_print(ob, img_path, size=0.14, drop=0.15):
+    """Print an image (with alpha) on the front of a top: projected straight on from the front in the cloth's rest
+    space, so it moves and folds with the shirt. size = print width (m), drop = centre below the collar (m)."""
+    m = ob.data.materials[0]; N = m.node_tree.nodes; L = m.node_tree.links
+    b = N['Principled BSDF']; src = b.inputs['Base Color'].links[0].from_socket
+    co = np.empty(len(ob.data.vertices) * 3); ob.data.vertices.foreach_get('co', co); co = co.reshape(-1, 3)
+    cz = co[:, 2].max() - drop
+    band = co[(np.abs(co[:, 0]) < 0.03) & (np.abs(co[:, 2] - cz) < 0.02)]
+    cy_front = band[:, 1].min(); cy_mid = co[np.abs(co[:, 2] - cz) < 0.02][:, 1].mean()
+    at = N.new('ShaderNodeAttribute'); at.attribute_name = 'rest'
+    sep = N.new('ShaderNodeSeparateXYZ'); L.new(at.outputs['Vector'], sep.inputs[0])
+
+    def lin(sock, sub, mul):                       # (sock - sub) * mul + 0.5
+        a = N.new('ShaderNodeMath'); a.operation = 'MULTIPLY_ADD'; L.new(sock, a.inputs[0])
+        a.inputs[1].default_value = mul; a.inputs[2].default_value = 0.5 - sub * mul
+        return a.outputs[0]
+    cmb = N.new('ShaderNodeCombineXYZ')
+    L.new(lin(sep.outputs['X'], 0.0, 1 / size), cmb.inputs['X']); L.new(lin(sep.outputs['Z'], cz, 1 / size), cmb.inputs['Y'])
+    tex = N.new('ShaderNodeTexImage'); tex.image = bpy.data.images.load(os.path.abspath(img_path)); tex.image.pack()
+    tex.extension = 'CLIP'; tex.interpolation = 'Cubic'; L.new(cmb.outputs[0], tex.inputs['Vector'])
+    front = N.new('ShaderNodeMath'); front.operation = 'LESS_THAN'; L.new(sep.outputs['Y'], front.inputs[0])
+    front.inputs[1].default_value = cy_mid                                                # front half of the shirt only
+    fac = N.new('ShaderNodeMath'); fac.operation = 'MULTIPLY'
+    L.new(tex.outputs['Alpha'], fac.inputs[0]); L.new(front.outputs[0], fac.inputs[1])
+    mx = N.new('ShaderNodeMix'); mx.data_type = 'RGBA'
+    L.new(fac.outputs[0], mx.inputs['Factor']); L.new(src, mx.inputs[6]); L.new(tex.outputs['Color'], mx.inputs[7])
+    L.new(mx.outputs[2], b.inputs['Base Color'])
+    rough = N.new('ShaderNodeMath'); rough.operation = 'MULTIPLY_ADD'                       # the print is a bit smoother
+    L.new(fac.outputs[0], rough.inputs[0]); rough.inputs[1].default_value = -0.35; rough.inputs[2].default_value = b.inputs['Roughness'].default_value
+    L.new(rough.outputs[0], b.inputs['Roughness'])
+    print('chest print', img_path, 'centre z', round(cz, 3), 'front y', round(cy_front, 3))
+
+
+if OU.get('print'):
+    pr = OU['print']
+    ip = pr['image']
+    if not os.path.exists(ip):                     # relative to the studio root (two folders above this script)
+        ip = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(sys.argv[0] if not globals().get('__file__') else __file__)))), ip)
+    chest_print(teeo, ip,
+                pr.get('size', 0.14), pr.get('drop', 0.15))
 if OU.get('pants_kind', 'denim') == 'denim':
     jeanso.data.materials.append(fabric(P + 'JeansMat', srgb(OU.get('pants', '#222224')), 0.86, 700, sheen=0.06, twill=True,
                                         bump=0.35, twill_hi=1.7, twill_amt=0.6, fade_hi=2.4))

@@ -125,7 +125,12 @@
   "pants": "#222224",
   "pants_kind": "denim",
   "shoes": "#ededeb",
-  "top_sheen": 0.08
+  "top_sheen": 0.08,
+  "print": {
+   "image": "assets/logos/vishalcartoonverse_badge.png",
+   "size": 0.15,
+   "drop": 0.16
+  }
  },
  "prebuilt": "assets/characters/aman_toon.blend",
  "facial_hair": {
