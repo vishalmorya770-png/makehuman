@@ -617,7 +617,7 @@ class Actor:
             'count': [((sg * 0.3, -0.4, -0.6), (sg * 0.05, -0.3, 1.0))],
             'shrug': [((sg * 0.6, -0.2, -0.75), (sg * 0.9, -0.6, 0.3))],
             'wave': [((sg * 0.85, -0.25, 0.0), (sg * 0.15, -0.25, 1.0))],   # elbow at shoulder height, hand by the head
-            'scratch_head': [((sg * 0.7, -0.3, 0.6), (-sg * 0.6, 0.2, 0.75))],
+            'scratch_head': [((sg * 0.55, -0.35, 0.75), (-sg * 0.85, 0.3, 0.3))],   # elbow out-up, hand back at the side of the head   # elbow forward-up, hand at the side of the head
             'facepalm': [((sg * 0.25, -0.8, -0.4), (-sg * 0.25, -0.2, 1.0))],
             'stop': [((sg * 0.25, -0.95, -0.2), (sg * 0.05, -1.0, 0.1))],
         }[kind]

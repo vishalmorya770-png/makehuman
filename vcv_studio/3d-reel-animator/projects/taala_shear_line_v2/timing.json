@@ -1,0 +1,524 @@
+{
+ "lines": [
+  {
+   "voice": "external",
+   "text": "Yaar, roz taala kholte ho —",
+   "start": 0.3,
+   "end": 1.866,
+   "caps": [
+    {
+     "text": "Yaar,",
+     "start": 0.3
+    },
+    {
+     "text": "roz *taala* kholte ho",
+     "start": 0.4
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "par kabhi socha,",
+   "start": 2.3,
+   "end": 3.039,
+   "caps": [
+    {
+     "text": "par kabhi *socha*,",
+     "start": 2.3
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "taale ko pata kaise chalta hai ki chaabi sahi hai?",
+   "start": 3.388,
+   "end": 5.672,
+   "caps": [
+    {
+     "text": "taale ko pata",
+     "start": 3.388
+    },
+    {
+     "text": "kaise chalta hai",
+     "start": 4.038
+    },
+    {
+     "text": "ki *chaabi* sahi hai?",
+     "start": 4.858
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "Andar ek chhupi si line hoti hai —",
+   "start": 6.292,
+   "end": 7.886,
+   "caps": [
+    {
+     "text": "Andar ek",
+     "start": 6.292
+    },
+    {
+     "text": "*chhupi* si line",
+     "start": 6.752
+    },
+    {
+     "text": "hoti hai",
+     "start": 7.592
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "shear line.",
+   "start": 8.263,
+   "end": 8.948,
+   "caps": [
+    {
+     "text": "*SHEAR LINE*",
+     "start": 8.263
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "Poora taala bas usi par tika hai.",
+   "start": 9.468,
+   "end": 11.148,
+   "caps": [
+    {
+     "text": "Poora taala",
+     "start": 9.468
+    },
+    {
+     "text": "bas usi par",
+     "start": 10.188
+    },
+    {
+     "text": "*tika* hai",
+     "start": 10.858
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "Chalo, 3D mein dekhte hain.",
+   "start": 11.594,
+   "end": 12.876,
+   "caps": [
+    {
+     "text": "Chalo,",
+     "start": 11.594
+    },
+    {
+     "text": "*3D* mein dekhte hain",
+     "start": 12.064
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "Hazaaron saal pehle lakdi ke bade taale hote the.",
+   "start": 13.469,
+   "end": 16.01,
+   "caps": [
+    {
+     "text": "*Hazaaron saal* pehle",
+     "start": 13.469
+    },
+    {
+     "text": "lakdi ke",
+     "start": 14.369
+    },
+    {
+     "text": "bade taale hote the",
+     "start": 14.898
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "Pins gir ke bolt ko jaam kar dete,",
+   "start": 16.459,
+   "end": 18.277,
+   "caps": [
+    {
+     "text": "*Pins* gir ke",
+     "start": 16.459
+    },
+    {
+     "text": "bolt ko",
+     "start": 17.129
+    },
+    {
+     "text": "*jaam* kar dete,",
+     "start": 17.599
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "chaabi unhe utha deti.",
+   "start": 18.591,
+   "end": 19.531,
+   "caps": [
+    {
+     "text": "chaabi unhe",
+     "start": 18.591
+    },
+    {
+     "text": "*utha* deti",
+     "start": 19.142
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "Phir Linus Yale Jr. ne ise chhota kar diya —",
+   "start": 19.963,
+   "end": 22.782,
+   "caps": [
+    {
+     "text": "Phir",
+     "start": 19.963
+    },
+    {
+     "text": "*Linus Yale Jr.* ne",
+     "start": 20.313
+    },
+    {
+     "text": "ise *chhota* kar diya",
+     "start": 21.563
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "gol cylinder,",
+   "start": 23.104,
+   "end": 23.947,
+   "caps": [
+    {
+     "text": "gol *cylinder*,",
+     "start": 23.104
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "aur wahi flat chaabi jo aaj bhi tumhari jeb mein hai.",
+   "start": 24.328,
+   "end": 27.042,
+   "caps": [
+    {
+     "text": "aur wahi",
+     "start": 24.328
+    },
+    {
+     "text": "*flat chaabi*",
+     "start": 24.858
+    },
+    {
+     "text": "jo aaj bhi",
+     "start": 25.518
+    },
+    {
+     "text": "tumhari jeb mein hai",
+     "start": 25.888
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "Maze ki baat —",
+   "start": 27.53,
+   "end": 28.216,
+   "caps": [
+    {
+     "text": "*Maze* ki baat",
+     "start": 27.53
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "uske daant ek code hain!",
+   "start": 28.503,
+   "end": 30.036,
+   "caps": [
+    {
+     "text": "uske *daant*",
+     "start": 28.503
+    },
+    {
+     "text": "ek *code* hain!",
+     "start": 29.193
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "Har chhed mein do pins —",
+   "start": 30.474,
+   "end": 31.715,
+   "caps": [
+    {
+     "text": "Har chhed mein",
+     "start": 30.474
+    },
+    {
+     "text": "*do pins*",
+     "start": 31.214
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "neeche key pin,",
+   "start": 32.019,
+   "end": 32.625,
+   "caps": [
+    {
+     "text": "neeche *key pin*,",
+     "start": 32.019
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "upar driver pin,",
+   "start": 32.934,
+   "end": 33.797,
+   "caps": [
+    {
+     "text": "upar *driver pin*,",
+     "start": 32.934
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "upar spring.",
+   "start": 34.125,
+   "end": 34.811,
+   "caps": [
+    {
+     "text": "upar *spring*",
+     "start": 34.125
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "Chaabi nahi, to driver pins cylinder ko ghoomne hi nahi dete.",
+   "start": 35.275,
+   "end": 38.237,
+   "caps": [
+    {
+     "text": "Chaabi nahi,",
+     "start": 35.275
+    },
+    {
+     "text": "to driver pins",
+     "start": 36.005
+    },
+    {
+     "text": "cylinder ko",
+     "start": 36.595
+    },
+    {
+     "text": "*ghoomne* hi nahi dete",
+     "start": 37.215
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "Ab chaabi andar daalo.",
+   "start": 38.698,
+   "end": 39.65,
+   "caps": [
+    {
+     "text": "Ab chaabi",
+     "start": 38.698
+    },
+    {
+     "text": "*andar* daalo",
+     "start": 39.148
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "Har daant ek pin ko alag unchai tak uthata hai —",
+   "start": 40.087,
+   "end": 42.53,
+   "caps": [
+    {
+     "text": "Har daant",
+     "start": 40.087
+    },
+    {
+     "text": "ek pin ko",
+     "start": 40.378
+    },
+    {
+     "text": "*alag unchai* tak",
+     "start": 40.928
+    },
+    {
+     "text": "uthata hai",
+     "start": 41.817
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "aur jaise hi sabka gap shear line par aaya,",
+   "start": 42.901,
+   "end": 45.095,
+   "caps": [
+    {
+     "text": "aur jaise hi",
+     "start": 42.901
+    },
+    {
+     "text": "sabka *gap*",
+     "start": 43.641
+    },
+    {
+     "text": "*shear line* par aaya,",
+     "start": 44.201
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "bas, cylinder ghoom gaya!",
+   "start": 45.344,
+   "end": 46.857,
+   "caps": [
+    {
+     "text": "bas,",
+     "start": 45.344
+    },
+    {
+     "text": "cylinder *ghoom gaya!*",
+     "start": 45.894
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "Galat chaabi daali?",
+   "start": 47.297,
+   "end": 48.079,
+   "caps": [
+    {
+     "text": "*Galat* chaabi daali?",
+     "start": 47.297
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "Koi pin zyada uthega, koi kam —",
+   "start": 48.468,
+   "end": 50.271,
+   "caps": [
+    {
+     "text": "Koi pin *zyada* uthega,",
+     "start": 48.468
+    },
+    {
+     "text": "koi *kam*",
+     "start": 49.988
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "ek bhi line ke paar reh gaya, to taala jaam.",
+   "start": 50.621,
+   "end": 53.156,
+   "caps": [
+    {
+     "text": "ek bhi line ke",
+     "start": 50.621
+    },
+    {
+     "text": "paar reh gaya,",
+     "start": 51.721
+    },
+    {
+     "text": "to taala *jaam*",
+     "start": 52.341
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "Taala chaabi nahi, daanton ki unchai pehchanta hai.",
+   "start": 53.618,
+   "end": 56.519,
+   "caps": [
+    {
+     "text": "Taala chaabi nahi,",
+     "start": 53.618
+    },
+    {
+     "text": "*daanton ki unchai*",
+     "start": 54.868
+    },
+    {
+     "text": "pehchanta hai",
+     "start": 55.908
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "Maza aaya to like karo, subscribe karo —",
+   "start": 56.918,
+   "end": 58.953,
+   "caps": [
+    {
+     "text": "Maza aaya to",
+     "start": 56.918
+    },
+    {
+     "text": "*like* karo,",
+     "start": 57.448
+    },
+    {
+     "text": "*subscribe* karo",
+     "start": 58.258
+    }
+   ]
+  },
+  {
+   "voice": "external",
+   "text": "aur comment mein batao, kabhi chaabi taale mein fansi hai?",
+   "start": 59.196,
+   "end": 61.761,
+   "caps": [
+    {
+     "text": "aur *comment* mein batao,",
+     "start": 59.196
+    },
+    {
+     "text": "kabhi chaabi",
+     "start": 60.296
+    },
+    {
+     "text": "taale mein *fansi* hai?",
+     "start": 60.966
+    }
+   ]
+  }
+ ],
+ "source": "voiceover.mp3",
+ "trimmed_lead_s": -0.3,
+ "note": "negative = silence padded",
+ "duration": 62.027
+}

@@ -47,7 +47,7 @@ def run(sb_path, quality=None, engine=None, stills=False):
         loc, fac = (env.spots[c['spot']] if c.get('spot') else (tuple(c.get('loc', (0, 0, 0))), c.get('facing', 0)))
         if 'facing' in c: fac = c['facing']
         if 'loc' in c: loc = tuple(c['loc'])
-        R = CAST.character(c['id'], name=c.get('name'), loc=loc, facing=fac, seated=c.get('seated', False), colors=c.get('colors'))
+        R = CAST.character(c.get('character', c['id']), name=c.get('name'), loc=loc, facing=fac, seated=c.get('seated', False), colors=c.get('colors'))
         A = Actor(R, seed=len(actors) + 3); actors[c['id']] = A
         moves = {a.get('do') for sc in sb.get('scenes', []) for a in sc.get('actions', []) if a.get('actor') == c['id']}
         still = not moves & {'walk', 'run', 'sit', 'stand_up', 'jump', 'fall', 'lie_flat', 'place', 'turn'}

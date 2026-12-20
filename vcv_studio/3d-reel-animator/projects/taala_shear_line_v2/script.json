@@ -1,0 +1,264 @@
+{
+ "voice": "external",
+ "speed": 1.1,
+ "fps": 30,
+ "lead": 0.3,
+ "gap": 0.14,
+ "tail": 0.9,
+ "lines": [
+  {
+   "text": "Yaar, roz taala kholte ho —",
+   "caps": [
+    "Yaar,",
+    "roz *taala* kholte ho"
+   ],
+   "scene": "s01_hook"
+  },
+  {
+   "text": "par kabhi socha,",
+   "caps": [
+    "par kabhi *socha*,"
+   ],
+   "scene": "s02_socho"
+  },
+  {
+   "text": "taale ko pata kaise chalta hai ki chaabi sahi hai?",
+   "caps": [
+    "taale ko pata",
+    "kaise chalta hai",
+    "ki *chaabi* sahi hai?"
+   ],
+   "scene": "s03_padlock"
+  },
+  {
+   "text": "Andar ek chhupi si line hoti hai —",
+   "caps": [
+    "Andar ek",
+    "*chhupi* si line",
+    "hoti hai"
+   ],
+   "scene": "s04_inside"
+  },
+  {
+   "text": "shear line.",
+   "caps": [
+    "*SHEAR LINE*"
+   ],
+   "scene": "s05_shear"
+  },
+  {
+   "text": "Poora taala bas usi par tika hai.",
+   "caps": [
+    "Poora taala",
+    "bas usi par",
+    "*tika* hai"
+   ],
+   "scene": "s06_tika"
+  },
+  {
+   "text": "Chalo, 3D mein dekhte hain.",
+   "caps": [
+    "Chalo,",
+    "*3D* mein dekhte hain"
+   ],
+   "scene": "s07_chalo"
+  },
+  {
+   "text": "Hazaaron saal pehle lakdi ke bade taale hote the.",
+   "caps": [
+    "*Hazaaron saal* pehle",
+    "lakdi ke",
+    "bade taale hote the"
+   ],
+   "scene": "s08_ancient"
+  },
+  {
+   "text": "Pins gir ke bolt ko jaam kar dete,",
+   "caps": [
+    "*Pins* gir ke",
+    "bolt ko",
+    "*jaam* kar dete,"
+   ],
+   "scene": "s09_pins_fall"
+  },
+  {
+   "text": "chaabi unhe utha deti.",
+   "caps": [
+    "chaabi unhe",
+    "*utha* deti"
+   ],
+   "scene": "s10_wood_key"
+  },
+  {
+   "text": "Phir Linus Yale Jr. ne ise chhota kar diya —",
+   "caps": [
+    "Phir",
+    "*Linus Yale Jr.* ne",
+    "ise *chhota* kar diya"
+   ],
+   "scene": "s11_yale"
+  },
+  {
+   "text": "gol cylinder,",
+   "caps": [
+    "gol *cylinder*,"
+   ],
+   "scene": "s12_cylinder"
+  },
+  {
+   "text": "aur wahi flat chaabi jo aaj bhi tumhari jeb mein hai.",
+   "caps": [
+    "aur wahi",
+    "*flat chaabi*",
+    "jo aaj bhi",
+    "tumhari jeb mein hai"
+   ],
+   "scene": "s13_flat_key"
+  },
+  {
+   "text": "Maze ki baat —",
+   "caps": [
+    "*Maze* ki baat"
+   ],
+   "scene": "s14_maze"
+  },
+  {
+   "text": "uske daant ek code hain!",
+   "caps": [
+    "uske *daant*",
+    "ek *code* hain!"
+   ],
+   "scene": "s15_code"
+  },
+  {
+   "text": "Har chhed mein do pins —",
+   "caps": [
+    "Har chhed mein",
+    "*do pins*"
+   ],
+   "scene": "s16_pins"
+  },
+  {
+   "text": "neeche key pin,",
+   "caps": [
+    "neeche *key pin*,"
+   ],
+   "scene": "s17_keypin"
+  },
+  {
+   "text": "upar driver pin,",
+   "caps": [
+    "upar *driver pin*,"
+   ],
+   "scene": "s18_driver"
+  },
+  {
+   "text": "upar spring.",
+   "caps": [
+    "upar *spring*"
+   ],
+   "scene": "s19_spring"
+  },
+  {
+   "text": "Chaabi nahi, to driver pins cylinder ko ghoomne hi nahi dete.",
+   "caps": [
+    "Chaabi nahi,",
+    "to driver pins",
+    "cylinder ko",
+    "*ghoomne* hi nahi dete"
+   ],
+   "scene": "s20_no_key"
+  },
+  {
+   "text": "Ab chaabi andar daalo.",
+   "caps": [
+    "Ab chaabi",
+    "*andar* daalo"
+   ],
+   "scene": "s21_insert"
+  },
+  {
+   "text": "Har daant ek pin ko alag unchai tak uthata hai —",
+   "caps": [
+    "Har daant",
+    "ek pin ko",
+    "*alag unchai* tak",
+    "uthata hai"
+   ],
+   "scene": "s22_lift"
+  },
+  {
+   "text": "aur jaise hi sabka gap shear line par aaya,",
+   "caps": [
+    "aur jaise hi",
+    "sabka *gap*",
+    "*shear line* par aaya,"
+   ],
+   "scene": "s23_align"
+  },
+  {
+   "text": "bas, cylinder ghoom gaya!",
+   "caps": [
+    "bas,",
+    "cylinder *ghoom gaya!*"
+   ],
+   "scene": "s24_turn"
+  },
+  {
+   "text": "Galat chaabi daali?",
+   "caps": [
+    "*Galat* chaabi daali?"
+   ],
+   "scene": "s25_wrong"
+  },
+  {
+   "text": "Koi pin zyada uthega, koi kam —",
+   "caps": [
+    "Koi pin *zyada* uthega,",
+    "koi *kam*"
+   ],
+   "scene": "s26_mismatch"
+  },
+  {
+   "text": "ek bhi line ke paar reh gaya, to taala jaam.",
+   "caps": [
+    "ek bhi line ke",
+    "paar reh gaya,",
+    "to taala *jaam*"
+   ],
+   "scene": "s27_jam"
+  },
+  {
+   "text": "Taala chaabi nahi, daanton ki unchai pehchanta hai.",
+   "caps": [
+    "Taala chaabi nahi,",
+    "*daanton ki unchai*",
+    "pehchanta hai"
+   ],
+   "scene": "s28_lesson"
+  },
+  {
+   "text": "Maza aaya to like karo, subscribe karo —",
+   "caps": [
+    "Maza aaya to",
+    "*like* karo,",
+    "*subscribe* karo"
+   ],
+   "scene": "s29_like"
+  },
+  {
+   "text": "aur comment mein batao, kabhi chaabi taale mein fansi hai?",
+   "caps": [
+    "aur *comment* mein batao,",
+    "kabhi chaabi",
+    "taale mein *fansi* hai?"
+   ],
+   "scene": "s30_comment"
+  }
+ ],
+ "_facts": [
+  "Wooden pin locks (pins drop into a bolt, a peg key lifts them) were used in ancient Egypt and Mesopotamia about 4,000 years ago (Encyclopaedia Britannica, \"lock\" (history section); the oldest known example is often cited from the Khorsabad palace ruins near Nineveh)",
+  "Linus Yale Jr. patented pin-tumbler cylinder locks in the 1860s (US patents 31,278 in 1861 and 48,475 in 1865), the basis of the modern flat-key cylinder (US Patent Office records; Encyclopaedia Britannica, \"Linus Yale, Jr.\")",
+  "Each chamber has a key pin and a driver pin pushed by a spring; the plug turns only when every key pin/driver pin gap sits on the shear line (standard pin-tumbler mechanism (e.g. Britannica \"lock\"; Tobias, Locks, Safes and Security))"
+ ]
+}

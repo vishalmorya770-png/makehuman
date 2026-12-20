@@ -1,0 +1,89 @@
+{
+ "characters": {
+  "aman": {
+   "asset": "aman_toon",
+   "outfit_override": "{}"
+  }
+ },
+ "props": {
+  "door": {
+   "teleports": [],
+   "animated": false
+  },
+  "padlock": {
+   "teleports": [],
+   "animated": true
+  },
+  "padkey": {
+   "teleports": [],
+   "animated": true
+  },
+  "side_table": {
+   "teleports": [],
+   "animated": false
+  },
+  "key_real": {
+   "teleports": [],
+   "animated": false
+  },
+  "stage_cut": {
+   "teleports": [],
+   "animated": false
+  },
+  "cyl": {
+   "teleports": [],
+   "animated": true
+  },
+  "key_ok": {
+   "teleports": [],
+   "animated": true
+  },
+  "key_bad": {
+   "teleports": [],
+   "animated": true
+  },
+  "stage_old": {
+   "teleports": [],
+   "animated": false
+  },
+  "wood": {
+   "teleports": [],
+   "animated": true
+  },
+  "stage_yale": {
+   "teleports": [],
+   "animated": false
+  },
+  "desk": {
+   "teleports": [],
+   "animated": false
+  },
+  "cyl2": {
+   "teleports": [],
+   "animated": false
+  },
+  "key_desk": {
+   "teleports": [],
+   "animated": false
+  },
+  "desk_lamp": {
+   "teleports": [],
+   "animated": false
+  }
+ },
+ "feet": {
+  "aman": {
+   "slide_frames": 0,
+   "float_frames": 0,
+   "sink_frames": 0,
+   "examples": {
+    "slide": [],
+    "float": [],
+    "sink": []
+   }
+  }
+ },
+ "camera": [],
+ "issues": [],
+ "summary": "OK"
+}

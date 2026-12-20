@@ -46,3 +46,22 @@ See `VISHALCARTOONVERSE_CHANGELOG.md` (the original changelog, kept as it was).
 - Fixes: camera clamp no longer drags insert-stage cameras into the room; float frame in prop aim; continuity prop check
   is one pass over moving props only (build of a 62 s video: ~5 min instead of >40 min).
 - New project `projects/taala_shear_line` (37 shots, 62 s).
+
+## v3.2 — new Aman, real lip-sync, natural motion, motion capture (20 Dec 2026)
+- **Cartoon-style Aman** (`config/characters/aman_toon.json`, built by `build_characters`; `aman.json` is unchanged):
+  bigger amber eyes, rounder nose, thick brows, wavy volume hair (`char_hair` style `wavy_volume`), neat mustache, short
+  jaw beard and goatee (`char_hair.facial_hair`, styles `goatee` / `full` / `balbo`, bounded by the measured jaw line so it
+  stays off the neck), bright yellow tee (`outfit.top_sheen`). Spec key `eyes` grades the iris. A cast entry can pick a look
+  with `"character": "aman_toon"` while keeping its id, so cameras and actions stay the same.
+- **Viseme lip-sync**: six new mouth shape keys (pucker, protrude, part, wide, grin, evert); `studio/visemes.py` mixes the
+  nine Rhubarb shapes; `scripts/lipsync_visemes.py` runs Rhubarb Lip Sync (free; `scripts/get_rhubarb.py` downloads it to
+  `tools/rhubarb`) with the language-independent phonetic recognizer, so Hinglish works. The voice step runs it; without
+  Rhubarb the old loudness lip-sync stays.
+- **Natural motion**: relaxed rest arms with curled fingers, contrapposto stance with the feet under the hips (changes
+  sides every 5–8 s), arm sway that lags the breath, head nods and brow lifts on stressed syllables while talking, new wave /
+  explain / scratch-head poses, blink on big head turns, no doubled blinks.
+- **Motion capture**: `scripts/mocap_import.py` turns CMU BVH files into upper-body clips; `Actor.mocap` and the storyboard
+  action `mocap` play them (amount, speed, mirror, loop). Eight clips in `assets/mocap/` (talking ×3, wave ×2, shrug,
+  surprised, point) from the free CMU database (credit in `assets/mocap/CREDITS.txt`).
+- `scripts/render_range.py`: render chosen frame ranges of a scene (re-render only the shots that changed).
+- `projects/taala_shear_line_v2`: the lock video with the new Aman (mocap explain/wave in s07, s29, s30).

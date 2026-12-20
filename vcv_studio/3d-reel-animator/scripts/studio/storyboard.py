@@ -50,10 +50,11 @@ def validate(sb, strict_beats=False):
     P = sb['project']; env = sb['environment']['name']
     if env not in ENVIRONMENTS: E.append(f'unknown environment "{env}" (have: {sorted(ENVIRONMENTS)})')
     cast = {c['id'] for c in sb['cast']}
-    for c in sb['cast']:
-        if c['id'] not in chars: E.append(f'cast "{c["id"]}" has no config/characters/{c["id"]}.json (MISSING CHARACTER)')
-        elif not os.path.exists(os.path.join(ROOT, 'assets', 'characters', c['id'] + '.blend')):
-            E.append(f'cast "{c["id"]}": assets/characters/{c["id"]}.blend missing - run build_characters.bat')
+    for c in sb['cast']:      # 'character' (optional) picks the look; 'id' is the name actions and cameras use
+        ch = c.get('character', c['id'])
+        if ch not in chars: E.append(f'cast "{c["id"]}" has no config/characters/{ch}.json (MISSING CHARACTER)')
+        elif not os.path.exists(os.path.join(ROOT, 'assets', 'characters', ch + '.blend')):
+            E.append(f'cast "{c["id"]}": assets/characters/{ch}.blend missing - run build_characters.bat')
     props = {p['id'] for p in sb.get('props', [])}
     ids = set(); narrated = 0; beats = []
     for i, s in enumerate(sb['scenes']):
