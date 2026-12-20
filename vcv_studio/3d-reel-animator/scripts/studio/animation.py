@@ -187,7 +187,7 @@ class Actor:
             f += self.rng.choice((4, 5, 5, 6, 7))
         self._sk('open', 0.02, f1)
 
-    def lipsync(self, LS, line, offset_frames=0, gain=1.0):
+    def lipsync(self, LS, line, offset_frames=0, gain=1.0, body=True):
         """Mouth from lipsync.json. With 'visemes' (scripts/lipsync_visemes.py, Rhubarb) real mouth shapes are keyed:
         lips close on M/B/P, round on O/U, teeth on lip for F/V...; otherwise the jaw follows loudness."""
         d = LS['lines'][line] if isinstance(LS, dict) and 'lines' in LS else LS[line]
@@ -207,10 +207,34 @@ class Actor:
                     for k, v in w.items(): self._sk(k, v, nxt - 2)
             if cues[-1][1] != 'X':
                 for k, v in VZ.weights('X').items(): self._sk(k, v, cues[-1][0] + 4)
+            if body:
+                self.talk_body(cues)
             return
         for i, v in enumerate(d['open']):
             if i % 2 == 0:
                 self._sk('open', 0.03 + 0.6 * v * gain, f0 + i)
+
+    def talk_body(self, cues, amount=1.0):
+        """people move while they talk: small head nods on stressed (open) syllables, brows lift on some of them,
+        the head drifts in a slow tilt, the chest leans in a touch. Accents are at least ~0.45 s apart."""
+        acc, last = [], -99
+        for j, (f, sh) in enumerate(cues):
+            gap = f - (cues[j - 1][0] if j else f - 99)
+            if sh in 'DC' and f - last >= 14 and (gap >= 3):
+                acc.append(f); last = f
+        f0, f1 = cues[0][0], cues[-1][0]
+        rng = self.rng
+        for i, f in enumerate(acc):
+            h = self.rot_now('head', f - 3)
+            nod = rng.uniform(3, 6) * amount
+            self.k('head', f - 3, rot=h)
+            self.k('head', f + 1, rot=(h[0] + nod, h[1] + rng.uniform(-2.5, 2.5), h[2] + rng.uniform(-3, 3)))
+            self.k('head', f + 7, rot=(h[0] + nod * 0.3, h[1], h[2]))
+            if i % 2 == 0:
+                self._sk('brow_up', 0.0, f - 3); self._sk('brow_up', 0.35 * amount, f + 1); self._sk('brow_up', 0.0, f + 10)
+        sp = self.rot_now('spine', f0)
+        self.k('spine', f0, rot=sp); self.k('spine', f0 + 10, rot=(sp[0] + 2.5 * amount, sp[1], sp[2]))
+        sp1 = self.rot_now('spine', f1 + 8); self.k('spine', f1 + 8, rot=(sp1[0] - 2.5 * amount, sp1[1], sp1[2]))
 
     def look(self, f, target=None, yaw=None, pitch=None, dur=8, eyes=True):
         """turn head (and neck a little) toward a world point, or by yaw/pitch degrees (character frame)"""
@@ -222,6 +246,8 @@ class Actor:
             yaw = math.degrees(math.atan2(local.x, -local.y))
             pitch = math.degrees(math.atan2(-local.z, Vector((local.x, local.y)).length))
         yaw = max(-75, min(75, yaw or 0)); pitch = max(-35, min(45, pitch or 0))
+        if abs(yaw) > 25:
+            self.blink(f + 1, dur=4)
         cur = self.rot_now('head', f)
         self.k('head', f, rot=cur); self.k('neck', f, rot=self.rot_now('neck', f))
         self.k('head', f + dur, rot=(pitch * 0.65, 0, yaw * 0.6)); self.k('neck', f + dur, rot=(pitch * 0.35, 0, yaw * 0.4))
@@ -236,9 +262,12 @@ class Actor:
         kit.pose_arm(self.R, side, f, upper, fore, hand)
 
     def arms_rest(self, f, side='LR', relax=1.0):
+        """relaxed hanging arms: upper arm close to the body and a little back, soft elbow, fingers half curled
+        (straight, spread arms are what makes a figure look like a mannequin)"""
         for s in side:
             sg = -1 if s == 'L' else 1
-            self.arm(f, s, (sg * 0.16, 0.02, -1), (sg * 0.03, -0.12 * relax, -1))
+            self.arm(f, s, (sg * 0.1, 0.07, -1), (sg * 0.04, -0.36 * relax, -1))
+            self.fingers(f, s, 0.32, thumb=0.22)
 
     def reach(self, f, side, target, hand=(0, 0, 0), pole=None):
         """2-bone IK: put the wrist of `side` at world point `target` at frame f"""
@@ -277,9 +306,42 @@ class Actor:
                 pb.keyframe_insert('rotation_euler', frame=f)
 
     # ------------------------------------------------------------ idle / breathing
-    def idle(self, f0, f1, energy=1.0, weight_shift=True, head=True):
-        """alive standing: breathing (spine/shoulders), slow weight shift, micro head moves, blinks, eye darts"""
+    def stance(self, f, weight='L', amount=1.0):
+        """contrapposto: weight on one straight leg, the other knee soft and its foot turned out a little; the
+        chest and head counter-tilt. Keys only legs/spine/neck (not the root), so walks and placements stay valid."""
+        free = 'R' if weight == 'L' else 'L'; sg = 1 if weight == 'L' else -1
+        a = amount
+        self.k('knee_' + weight, f, rot=(1.5 * a, 0, 0)); self.k('knee_' + free, f, rot=(11 * a, 0, 0))
+        ad = {'L': -4.5, 'R': 4.5}                       # the rig stands with legs splayed: bring the feet under the hips
+        self.k('hip_' + weight, f, rot=(0, ad[weight], 0)); self.k('hip_' + free, f, rot=(-4 * a, ad[free] * 0.6, -6 * sg * a))
+        self.k('foot_' + weight, f, rot=(0, -ad[weight], 0)); self.k('foot_' + free, f, rot=(-6 * a, -ad[free] * 0.6, -8 * sg * a))
+        sp = self.rot_now('spine', f)
+        self.k('spine', f, rot=(sp[0], 2.5 * sg * a, sp[2]))
+        self.k('neck', f, rot=(0, -1.5 * sg * a, 0))
+
+    def idle(self, f0, f1, energy=1.0, weight_shift=True, head=True, stance=False, arms=False):
+        """alive standing: breathing (spine/shoulders), slow weight shift, micro head moves, blinks, eye darts.
+        stance=True: relaxed contrapposto that changes sides every 5-8 s. arms=True: relaxed arms that sway a
+        little behind the breathing (overlap)."""
         rng = self.rng
+        if stance:
+            f, w = f0, rng.choice('LR')
+            while f <= f1:
+                self.stance(f, w); nxt = f + int(rng.uniform(5, 8) * FPS)
+                if nxt <= f1:
+                    self.stance(nxt - 14, w)                   # hold, then shift over 14 frames
+                    w = 'R' if w == 'L' else 'L'
+                f = nxt
+        if arms:
+            self.arms_rest(f0)
+            f = f0 + int(0.9 * FPS); i = 0                     # arm swing lags the breath by ~0.9 s
+            while f < f1 - 10:
+                r = 1.0 + 0.12 * math.sin(i * 1.7)
+                for sd in 'LR':
+                    sg = -1 if sd == 'L' else 1
+                    self.arm(f + (3 if sd == 'R' else 0), sd, (sg * (0.1 + 0.015 * math.sin(i)), 0.07 + 0.02 * math.cos(i * 1.3), -1),
+                             (sg * 0.04, -0.36 * r, -1))
+                f += int(1.8 * FPS); i += 1
         base_sp = self.rot_now('spine', f0)
         period = int(3.6 * FPS)
         f = f0
@@ -550,10 +612,11 @@ class Actor:
         """talking gestures: explain (open palm), count (raise hand), shrug, wave, facepalm, scratch_head"""
         sg = -1 if side == 'L' else 1
         P = {
-            'explain': [((sg * 0.35, -0.55, -0.75), (sg * 0.25, -1.0, 0.1)), ((sg * 0.45, -0.5, -0.7), (sg * 0.45, -1.0, 0.25))],
+            'explain': [((sg * 0.22, -0.35, -0.9), (sg * 0.18, -1.0, 0.12)), ((sg * 0.3, -0.3, -0.9), (sg * 0.4, -0.95, 0.3)),
+                        ((sg * 0.24, -0.38, -0.9), (sg * 0.25, -1.0, 0.05))],
             'count': [((sg * 0.3, -0.4, -0.6), (sg * 0.05, -0.3, 1.0))],
             'shrug': [((sg * 0.6, -0.2, -0.75), (sg * 0.9, -0.6, 0.3))],
-            'wave': [((sg * 0.6, -0.2, 0.75), (sg * 0.2, -0.1, 1.0)), ((sg * 0.6, -0.2, 0.75), (sg * 0.6, -0.1, 0.9))],
+            'wave': [((sg * 0.85, -0.25, 0.0), (sg * 0.15, -0.25, 1.0))],   # elbow at shoulder height, hand by the head
             'scratch_head': [((sg * 0.7, -0.3, 0.6), (-sg * 0.6, 0.2, 0.75))],
             'facepalm': [((sg * 0.25, -0.8, -0.4), (-sg * 0.25, -0.2, 1.0))],
             'stop': [((sg * 0.25, -0.95, -0.2), (sg * 0.05, -1.0, 0.1))],
@@ -561,9 +624,18 @@ class Actor:
         self.hold(f, ['spine', 'head'])
         for i, (u, fo) in enumerate(P):
             self.arm(f + 6 + i * (dur // max(1, len(P))), side, u, fo, (0, 0, -40 * sg if kind in ('explain', 'shrug', 'stop') else 0))
-        if kind == 'wave':
+        if kind == 'wave':                     # the forearm swings from the elbow, the hand trails it (overlap)
+            u = (sg * 0.85, -0.25, 0.0)
             for i in range(3):
-                self.k('hand_' + side, f + 8 + i * 6, rot=(0, 0, 25 * sg)); self.k('hand_' + side, f + 11 + i * 6, rot=(0, 0, -25 * sg))
+                self.arm(f + 10 + i * 8, side, u, (sg * 0.55, -0.25, 0.85), (0, 0, -12 * sg))
+                self.arm(f + 14 + i * 8, side, u, (-sg * 0.1, -0.25, 1.0), (0, 0, 14 * sg))
+            self.fingers(f + 6, side, 0.05, thumb=0.1)
+            self.k('head', f + 8, rot=(0, -4 * sg, 4 * sg))
+        if kind in ('explain', 'count', 'stop'):
+            self.fingers(f + 6, side, 0.15, thumb=0.1)
+            other = 'L' if side == 'R' else 'R'; so = -sg       # the other hand lifts a little in sympathy
+            self.arm(f + 9, other, (so * 0.07, -0.05, -1), (so * 0.02, -0.55, -0.85), (0, 0, 0))
+            self.arms_rest(f + dur + 12, other)
         if kind == 'shrug':
             other = 'L' if side == 'R' else 'R'; so = -sg
             self.arm(f + 6, other, (so * 0.6, -0.2, -0.75), (so * 0.9, -0.6, 0.3), (0, 0, -40 * so))

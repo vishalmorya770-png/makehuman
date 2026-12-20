@@ -49,7 +49,10 @@ def run(sb_path, quality=None, engine=None, stills=False):
         if 'loc' in c: loc = tuple(c['loc'])
         R = CAST.character(c['id'], name=c.get('name'), loc=loc, facing=fac, seated=c.get('seated', False), colors=c.get('colors'))
         A = Actor(R, seed=len(actors) + 3); actors[c['id']] = A
-        A.idle(1, END, energy=0.8, weight_shift=False); A.blinks(1, END); A.face(1, 'neutral')
+        moves = {a.get('do') for sc in sb.get('scenes', []) for a in sc.get('actions', []) if a.get('actor') == c['id']}
+        still = not moves & {'walk', 'run', 'sit', 'stand_up', 'jump', 'fall', 'lie_flat', 'place', 'turn'}
+        # relaxed stance + arm sway only for actors that stay on their spot (their keys would fight a walk cycle)
+        A.idle(1, END, energy=0.8, weight_shift=False, stance=still, arms=still); A.face(1, 'neutral')   # idle blinks too
     tgt = envd.get('light_target') or list(next(iter(actors.values())).root_at(1)[0] + Vector((0, 0, 0.35)))
     Li.apply(envd.get('lighting') or env.light, tuple(tgt))
 
