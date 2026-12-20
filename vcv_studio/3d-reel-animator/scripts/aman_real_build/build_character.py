@@ -252,6 +252,11 @@ px = mh.load_proxy(os.path.join(mh.DATA, 'eyes', 'high-poly', 'high-poly.mhclo')
 EV, EVT, EF, EFT, EG = mh.load_obj(px['obj'])
 eco = rb.mh2bl(mh.fit_proxy(px, D.co_mh)); eco[:, 2] -= D.foot_y * 0.1
 eyemat = rb.eye_material(P + 'EyeMat')
+EYE = SPEC.get('eyes', {})
+if EYE:   # optional iris grading (stylised looks want a warmer, brighter iris)
+    hsvn = [n for n in eyemat.node_tree.nodes if n.bl_idname == 'ShaderNodeHueSaturation'][0]
+    for k, inp in (('iris_hue', 'Hue'), ('iris_saturation', 'Saturation'), ('iris_value', 'Value')):
+        if k in EYE: hsvn.inputs[inp].default_value = EYE[k]
 eyes = {}
 for side, sgn in (('L', -1), ('R', 1)):        # kit L = screen left = -x
     fi = [k for k, f in enumerate(EF) if np.sign(eco[f[0], 0]) == sgn]

@@ -27,31 +27,31 @@
    ],
    [
     "eyes/l-eye-scale-incr.target",
-    1.0
+    3.2
    ],
    [
     "eyes/r-eye-scale-incr.target",
-    1.0
+    3.2
    ],
    [
     "eyes/l-eye-height2-incr.target",
-    0.5
-   ],
-   [
-    "eyes/r-eye-height2-incr.target",
-    0.5
-   ],
-   [
-    "nose/nose-volume-incr.target",
-    0.9
-   ],
-   [
-    "nose/nose-point-width-incr.target",
     1.0
    ],
    [
+    "eyes/r-eye-height2-incr.target",
+    1.0
+   ],
+   [
+    "nose/nose-volume-incr.target",
+    1.3
+   ],
+   [
+    "nose/nose-point-width-incr.target",
+    1.4
+   ],
+   [
     "nose/nose-scale-horiz-incr.target",
-    0.5
+    0.7
    ],
    [
     "nose/nose-flaring-incr.target",
@@ -63,19 +63,43 @@
    ],
    [
     "mouth/mouth-scale-horiz-incr.target",
-    0.3
+    0.5
    ],
    [
     "mouth/mouth-lowerlip-volume-incr.target",
     0.2
+   ],
+   [
+    "nose/nose-width3-incr.target",
+    0.6
+   ],
+   [
+    "nose/nose-scale-depth-incr.target",
+    0.3
+   ],
+   [
+    "eyes/l-eye-height1-incr.target",
+    0.4
+   ],
+   [
+    "eyes/r-eye-height1-incr.target",
+    0.4
+   ],
+   [
+    "eyes/l-eye-bag-decr.target",
+    1.0
+   ],
+   [
+    "eyes/r-eye-bag-decr.target",
+    1.0
    ]
   ]
  },
  "skin": {
   "tone": [
-   0.42,
-   0.22,
-   0.12
+   0.4,
+   0.2,
+   0.11
   ],
   "lip": [
    0.3,
@@ -106,6 +130,12 @@
  "facial_hair": {
   "mustache": 1.0,
   "goatee": 1.0,
+  "beard": 1.0,
   "count": 6000
+ },
+ "eyes": {
+  "iris_hue": 0.53,
+  "iris_saturation": 1.6,
+  "iris_value": 1.1
  }
 }
