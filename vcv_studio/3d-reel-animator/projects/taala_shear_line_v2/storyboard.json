@@ -1,0 +1,1708 @@
+{
+ "project": {
+  "title": "Taale ko kaise pata chalta hai ki chaabi sahi hai? (shear line) (v2: new Aman)",
+  "mode": "A_educational",
+  "topic": "how a pin-tumbler lock checks the key: pin stacks and the shear line",
+  "fps": 30,
+  "quality": "preview",
+  "engine": "CYCLES",
+  "narrator": "external",
+  "voiceover": {
+   "file": "voiceover.mp3",
+   "db": -34,
+   "min": 0.12,
+   "lead": 0.3
+  },
+  "duration_target": [
+   55,
+   65
+  ],
+  "music": {
+   "mood": "curious",
+   "bpm": 104,
+   "bed_db": -13
+  },
+  "loudness": -14,
+  "grade": {
+   "bloom": 0.25,
+   "contrast": 1.1,
+   "saturation": 1.15,
+   "brightness": 0.0,
+   "gamma": 1.0,
+   "vignette": "PI/5"
+  },
+  "facts": [
+   {
+    "claim": "Wooden pin locks (pins drop into a bolt, a peg key lifts them) were used in ancient Egypt and Mesopotamia about 4,000 years ago",
+    "source": "Encyclopaedia Britannica, \"lock\" (history section); the oldest known example is often cited from the Khorsabad palace ruins near Nineveh",
+    "verified": false
+   },
+   {
+    "claim": "Linus Yale Jr. patented pin-tumbler cylinder locks in the 1860s (US patents 31,278 in 1861 and 48,475 in 1865), the basis of the modern flat-key cylinder",
+    "source": "US Patent Office records; Encyclopaedia Britannica, \"Linus Yale, Jr.\"",
+    "verified": false
+   },
+   {
+    "claim": "Each chamber has a key pin and a driver pin pushed by a spring; the plug turns only when every key pin/driver pin gap sits on the shear line",
+    "source": "standard pin-tumbler mechanism (e.g. Britannica \"lock\"; Tobias, Locks, Safes and Security)",
+    "verified": false
+   }
+  ],
+  "notes": "Narration is the ElevenLabs voiceover (voiceover.mp3), aligned by scripts/import_voiceover.py. Captions are Roman Hinglish. Linus Yale Jr. is shown only as a text card + his invention (no likeness). The cutaway is labelled ILLUSTRATIVE."
+ },
+ "environment": {
+  "name": "living_room",
+  "lighting": "indoor_warm",
+  "light_target": [
+   -2.0,
+   -0.5,
+   1.3
+  ]
+ },
+ "cast": [
+  {
+   "id": "aman",
+   "loc": [
+    -1.95,
+    -0.45,
+    0
+   ],
+   "facing": 90,
+   "character": "aman_toon"
+  }
+ ],
+ "props": [
+  {
+   "id": "door",
+   "make": "door",
+   "loc": [
+    -2.53,
+    -1.2,
+    0
+   ],
+   "rot_z": 90,
+   "params": {
+    "w": 0.9,
+    "mat": "wood_dark"
+   }
+  },
+  {
+   "id": "padlock",
+   "make": "padlock",
+   "loc": [
+    -2.485,
+    -0.95,
+    1.12
+   ],
+   "rot_z": 90
+  },
+  {
+   "id": "padkey",
+   "make": "flat_key",
+   "loc": [
+    -2.4,
+    -0.95,
+    1.1
+   ],
+   "params": {
+    "bitting": [
+     3,
+     1,
+     4,
+     2,
+     5
+    ]
+   }
+  },
+  {
+   "id": "side_table",
+   "make": "table",
+   "loc": [
+    -1.55,
+    -1.45,
+    0
+   ],
+   "params": {
+    "w": 0.55,
+    "d": 0.42,
+    "h": 0.72
+   }
+  },
+  {
+   "id": "key_real",
+   "make": "flat_key",
+   "loc": [
+    -1.5,
+    -1.4,
+    0.7225
+   ],
+   "rot": [
+    90,
+    0,
+    25
+   ],
+   "scale": 0.13
+  },
+  {
+   "id": "stage_cut",
+   "make": "stage",
+   "loc": [
+    40,
+    0,
+    1.0
+   ]
+  },
+  {
+   "id": "cyl",
+   "make": "pin_tumbler",
+   "loc": [
+    40,
+    0,
+    1.0
+   ],
+   "params": {
+    "bitting": [
+     3,
+     1,
+     4,
+     2,
+     5
+    ]
+   }
+  },
+  {
+   "id": "key_ok",
+   "make": "flat_key",
+   "loc": [
+    40,
+    0,
+    1.0
+   ],
+   "params": {
+    "bitting": [
+     3,
+     1,
+     4,
+     2,
+     5
+    ]
+   }
+  },
+  {
+   "id": "key_bad",
+   "make": "flat_key",
+   "loc": [
+    40,
+    0,
+    1.0
+   ],
+   "params": {
+    "bitting": [
+     2,
+     3,
+     4,
+     5,
+     1
+    ]
+   }
+  },
+  {
+   "id": "stage_old",
+   "make": "stage",
+   "loc": [
+    60,
+    0,
+    1.05
+   ],
+   "params": {
+    "color": "#2a1c12",
+    "floor": "#3b2a1c",
+    "key": 45.0,
+    "rim": 25.0,
+    "key_color": "#ffc58a",
+    "rim_color": "#ffdcae",
+    "z_floor": -1.05,
+    "size": 4.0
+   }
+  },
+  {
+   "id": "wood",
+   "make": "wooden_lock",
+   "loc": [
+    60,
+    0.3,
+    0
+   ]
+  },
+  {
+   "id": "stage_yale",
+   "make": "stage",
+   "loc": [
+    80,
+    0,
+    0.8
+   ],
+   "params": {
+    "color": "#1d1a17",
+    "floor": "#3a2e24",
+    "key": 60.0,
+    "rim": 30.0,
+    "key_color": "#ffe2b8",
+    "z_floor": -0.8,
+    "size": 4.0
+   }
+  },
+  {
+   "id": "desk",
+   "make": "table",
+   "loc": [
+    80,
+    0.15,
+    0
+   ],
+   "params": {
+    "w": 1.3,
+    "d": 0.7,
+    "h": 0.76
+   }
+  },
+  {
+   "id": "cyl2",
+   "make": "pin_tumbler",
+   "loc": [
+    80,
+    0.1,
+    0.835
+   ],
+   "rot_z": -30,
+   "params": {
+    "cut": false,
+    "housing": "#b8933e"
+   }
+  },
+  {
+   "id": "key_desk",
+   "make": "flat_key",
+   "loc": [
+    80.33,
+    -0.05,
+    0.765
+   ],
+   "rot": [
+    90,
+    0,
+    15
+   ],
+   "scale": 0.6
+  },
+  {
+   "id": "desk_lamp",
+   "make": "lamp",
+   "loc": [
+    79.55,
+    0.3,
+    0.76
+   ],
+   "params": {
+    "h": 0.45
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "beat": "hook",
+   "narration": "Yaar, roz taala kholte ho —",
+   "captions": [
+    "Yaar,",
+    "roz *taala* kholte ho"
+   ],
+   "camera": {
+    "shot": "medium",
+    "subject": "aman",
+    "az": -28,
+    "dist": 1.9,
+    "lens": 35,
+    "h": 1.5,
+    "move": "push_in"
+   },
+   "actions": [
+    {
+     "actor": "aman",
+     "do": "present",
+     "at": 0,
+     "args": {
+      "line": "0"
+     }
+    },
+    {
+     "actor": "aman",
+     "do": "point",
+     "at": 0.7,
+     "args": {
+      "target": "padlock",
+      "hold": 20
+     }
+    }
+   ],
+   "expressions": [
+    {
+     "actor": "aman",
+     "face": "happy",
+     "at": 0,
+     "amount": 0.6
+    }
+   ],
+   "animation": {
+    "note": "Aman beside the locked door talks to camera, points at the padlock"
+   }
+  },
+  {
+   "id": "s02_socho",
+   "beat": "curiosity_gap",
+   "narration": "par kabhi socha,",
+   "captions": [
+    "par kabhi *socha*,"
+   ],
+   "camera": {
+    "shot": "close_up",
+    "subject": "aman",
+    "az": -12,
+    "move": "push_in_slow"
+   },
+   "actions": [
+    {
+     "actor": "aman",
+     "do": "present",
+     "at": 0,
+     "args": {
+      "line": "1"
+     }
+    },
+    {
+     "actor": "aman",
+     "do": "look",
+     "at": 0.3,
+     "args": {
+      "yaw": -25,
+      "pitch": -5,
+      "dur": 10
+     }
+    }
+   ],
+   "expressions": [
+    {
+     "actor": "aman",
+     "face": "thinking",
+     "at": 0.1,
+     "amount": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s03_padlock",
+   "beat": "curiosity_gap",
+   "narration": "taale ko pata kaise chalta hai ki chaabi sahi hai?",
+   "captions": [
+    "taale ko pata",
+    "kaise chalta hai",
+    "ki *chaabi* sahi hai?"
+   ],
+   "camera": {
+    "shot": "macro",
+    "subject": "padlock",
+    "az": -20,
+    "dist": 0.2,
+    "h": "aim+0.03",
+    "lens": 70,
+    "move": "push_in"
+   },
+   "duration": 1.8,
+   "mechanisms": [
+    {
+     "do": "insert",
+     "lock": "padlock",
+     "at": 0.1,
+     "dur": 0.8,
+     "key": "padkey"
+    },
+    {
+     "do": "turn",
+     "lock": "padlock",
+     "at": 1.05,
+     "dur": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "flick",
+     "at": 0.85,
+     "gain": 0.4
+    },
+    {
+     "kind": "pop",
+     "at": 1.3,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s03b_confused",
+   "beat": "curiosity_gap",
+   "duration": 1.1,
+   "camera": {
+    "shot": "reaction",
+    "subject": "aman",
+    "az": -15
+   },
+   "actions": [
+    {
+     "actor": "aman",
+     "do": "react",
+     "at": 0.0,
+     "args": {
+      "kind": "confused",
+      "intensity": 0.7
+     }
+    }
+   ],
+   "expressions": [
+    {
+     "actor": "aman",
+     "face": "confused",
+     "at": 0.0,
+     "amount": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s04_inside",
+   "beat": "setup",
+   "narration": "Andar ek chhupi si line hoti hai —",
+   "captions": [
+    "Andar ek",
+    "*chhupi* si line",
+    "hoti hai"
+   ],
+   "camera": {
+    "shot": "insert",
+    "subject": "padlock",
+    "az": 0,
+    "dist": 0.22,
+    "h": "aim+0.01",
+    "lens": 60,
+    "move": "push_in_fast"
+   },
+   "duration": 0.9,
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.55,
+     "gain": 0.6
+    }
+   ],
+   "transition": "cut"
+  },
+  {
+   "id": "s04b_reveal",
+   "beat": "setup",
+   "duration": 1.1,
+   "camera": {
+    "shot": "wide",
+    "subject": "cyl",
+    "az": 8,
+    "dist": 0.95,
+    "h": "aim+0.12",
+    "lens": 40,
+    "fstop": 4.0,
+    "move": "push_in"
+   },
+   "transition": "flash",
+   "overlays": [
+    {
+     "kind": "tag",
+     "text": "ILLUSTRATIVE 3D CUTAWAY",
+     "x": 0.05,
+     "y": 0.06,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "id": "s05_shear",
+   "beat": "setup",
+   "narration": "shear line.",
+   "captions": [
+    "*SHEAR LINE*"
+   ],
+   "camera": {
+    "shot": "close_up",
+    "subject": "cyl.shear",
+    "az": 0,
+    "dist": 0.42,
+    "h": "aim+0.01",
+    "aim": "prop",
+    "lens": 55,
+    "fstop": 2.8,
+    "move": "push_in_slow"
+   },
+   "mechanisms": [
+    {
+     "do": "shear_glow",
+     "lock": "cyl",
+     "at": 0.05,
+     "dur": 1.0,
+     "until": 1.2,
+     "strength": 9.0
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "glow",
+     "at": 0.05,
+     "gain": 0.5
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "SHEAR LINE",
+     "anchor_vfx": "cyl.shear",
+     "x": 0.5,
+     "y": 0.33,
+     "color": "#ffd23f",
+     "t0": 0.1
+    }
+   ]
+  },
+  {
+   "id": "s06_tika",
+   "beat": "setup",
+   "narration": "Poora taala bas usi par tika hai.",
+   "captions": [
+    "Poora taala",
+    "bas usi par",
+    "*tika* hai"
+   ],
+   "camera": {
+    "shot": "demonstration",
+    "subject": "cyl",
+    "az": -14,
+    "dist": 0.75,
+    "h": "aim+0.10",
+    "lens": 45,
+    "fstop": 4.0,
+    "orbit": 26
+   },
+   "mechanisms": [
+    {
+     "do": "shear_glow",
+     "lock": "cyl",
+     "at": 0.0,
+     "dur": 1.0,
+     "until": 2.1,
+     "strength": 7.0
+    }
+   ]
+  },
+  {
+   "id": "s07_chalo",
+   "beat": "setup",
+   "narration": "Chalo, 3D mein dekhte hain.",
+   "captions": [
+    "Chalo,",
+    "*3D* mein dekhte hain"
+   ],
+   "camera": {
+    "shot": "medium",
+    "subject": "aman",
+    "az": 18,
+    "dist": 1.6,
+    "lens": 40,
+    "move": "push_in"
+   },
+   "actions": [
+    {
+     "actor": "aman",
+     "do": "present",
+     "at": 0,
+     "args": {
+      "line": "6"
+     }
+    },
+    {
+     "actor": "aman",
+     "do": "mocap",
+     "at": 0.1,
+     "args": {
+      "clip": "talk_explain_a",
+      "dur": 1.6,
+      "amount": 0.9
+     }
+    }
+   ],
+   "expressions": [
+    {
+     "actor": "aman",
+     "face": "happy",
+     "at": 0.0,
+     "amount": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 1.75,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s08_ancient",
+   "beat": "demonstration",
+   "narration": "Hazaaron saal pehle lakdi ke bade taale hote the.",
+   "captions": [
+    "*Hazaaron saal* pehle",
+    "lakdi ke",
+    "bade taale hote the"
+   ],
+   "camera": {
+    "shot": "establishing",
+    "subject": "wood",
+    "az": -22,
+    "dist": 2.6,
+    "h": 1.45,
+    "lens": 30,
+    "fstop": 4.0,
+    "move": "push_in",
+    "aim": "prop"
+   },
+   "transition": "flash",
+   "overlays": [
+    {
+     "kind": "pill",
+     "text": "~4000 saal pehle · Misr",
+     "dot": "#ffb347",
+     "t0": 0.2,
+     "y": 0.075
+    }
+   ]
+  },
+  {
+   "id": "s09_pins_fall",
+   "beat": "demonstration",
+   "narration": "Pins gir ke bolt ko jaam kar dete,",
+   "captions": [
+    "*Pins* gir ke",
+    "bolt ko",
+    "*jaam* kar dete,"
+   ],
+   "camera": {
+    "shot": "close_up",
+    "subject": "wood.pin2",
+    "az": -10,
+    "dist": 0.55,
+    "h": "aim+0.02",
+    "aim": "prop",
+    "lens": 50,
+    "fstop": 2.8,
+    "move": "push_in_slow"
+   },
+   "mechanisms": [
+    {
+     "do": "drop_pins",
+     "lock": "wood",
+     "at": 0.35,
+     "dur": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "knock",
+     "at": 0.55,
+     "gain": 0.45
+    },
+    {
+     "kind": "knock",
+     "at": 0.68,
+     "gain": 0.35
+    },
+    {
+     "kind": "knock",
+     "at": 0.8,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s10_wood_key",
+   "beat": "demonstration",
+   "narration": "chaabi unhe utha deti.",
+   "captions": [
+    "chaabi unhe",
+    "*utha* deti"
+   ],
+   "camera": {
+    "shot": "medium",
+    "subject": "wood.pin2",
+    "az": -25,
+    "dist": 1.15,
+    "h": "aim+0.15",
+    "aim": "prop",
+    "lens": 35,
+    "fstop": 4.0,
+    "move": "static"
+   },
+   "mechanisms": [
+    {
+     "do": "insert",
+     "lock": "wood",
+     "at": 0.0,
+     "dur": 0.45
+    },
+    {
+     "do": "lift",
+     "lock": "wood",
+     "at": 0.5,
+     "dur": 0.3
+    },
+    {
+     "do": "slide",
+     "lock": "wood",
+     "at": 0.85,
+     "dur": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "swish",
+     "at": 0.0,
+     "gain": 0.3
+    },
+    {
+     "kind": "tick",
+     "at": 0.75,
+     "gain": 0.5
+    },
+    {
+     "kind": "swish",
+     "at": 0.9,
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s11_yale",
+   "beat": "explanation",
+   "narration": "Phir Linus Yale Jr. ne ise chhota kar diya —",
+   "captions": [
+    "Phir",
+    "*Linus Yale Jr.* ne",
+    "ise *chhota* kar diya"
+   ],
+   "camera": {
+    "shot": "wide",
+    "subject": "cyl2",
+    "az": -30,
+    "dist": 1.5,
+    "h": "aim+0.45",
+    "lens": 35,
+    "fstop": 2.8,
+    "move": "push_in"
+   },
+   "duration": 1.7,
+   "transition": "flash",
+   "overlays": [
+    {
+     "kind": "pill",
+     "text": "Linus Yale Jr. · USA · 1861–1865",
+     "dot": "#7fc8ff",
+     "t0": 0.15,
+     "y": 0.075
+    }
+   ]
+  },
+  {
+   "id": "s11b_model",
+   "beat": "explanation",
+   "duration": 1.45,
+   "camera": {
+    "shot": "insert",
+    "subject": "cyl2",
+    "az": -55,
+    "dist": 0.6,
+    "h": "aim+0.12",
+    "lens": 55,
+    "move": "push_in"
+   }
+  },
+  {
+   "id": "s12_cylinder",
+   "beat": "explanation",
+   "narration": "gol cylinder,",
+   "captions": [
+    "gol *cylinder*,"
+   ],
+   "camera": {
+    "shot": "extreme_close_up",
+    "subject": "cyl2.face",
+    "az": -90,
+    "dist": 0.32,
+    "h": "aim+0.0",
+    "aim": "prop",
+    "lens": 70,
+    "fstop": 2.8,
+    "move": "rotate_slow"
+   }
+  },
+  {
+   "id": "s13_flat_key",
+   "beat": "explanation",
+   "narration": "aur wahi flat chaabi jo aaj bhi tumhari jeb mein hai.",
+   "captions": [
+    "aur wahi",
+    "*flat chaabi*",
+    "jo aaj bhi",
+    "tumhari jeb mein hai"
+   ],
+   "camera": {
+    "shot": "macro",
+    "subject": "key_real",
+    "az": -30,
+    "dist": 0.2,
+    "h": "aim+0.1",
+    "lens": 70,
+    "fstop": 2.0,
+    "move": "drift_up"
+   },
+   "duration": 1.7
+  },
+  {
+   "id": "s13b_jeb",
+   "beat": "explanation",
+   "duration": 1.45,
+   "camera": {
+    "shot": "medium",
+    "subject": "aman",
+    "az": 22,
+    "dist": 1.5,
+    "lens": 40,
+    "move": "push_in_slow"
+   },
+   "actions": [
+    {
+     "actor": "aman",
+     "do": "look",
+     "at": 0.0,
+     "args": {
+      "target": "key_real",
+      "dur": 8
+     }
+    }
+   ],
+   "expressions": [
+    {
+     "actor": "aman",
+     "face": "smile",
+     "at": 0.1,
+     "amount": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s14_maze",
+   "beat": "twist",
+   "narration": "Maze ki baat —",
+   "captions": [
+    "*Maze* ki baat"
+   ],
+   "camera": {
+    "shot": "reaction",
+    "subject": "aman",
+    "az": 10
+   },
+   "actions": [
+    {
+     "actor": "aman",
+     "do": "present",
+     "at": 0,
+     "args": {
+      "line": "13"
+     }
+    },
+    {
+     "actor": "aman",
+     "do": "react",
+     "at": 0.05,
+     "args": {
+      "kind": "surprised",
+      "intensity": 0.6
+     }
+    }
+   ],
+   "expressions": [
+    {
+     "actor": "aman",
+     "face": "surprised",
+     "at": 0.0,
+     "amount": 0.7
+    }
+   ]
+  },
+  {
+   "id": "s15_code",
+   "beat": "twist",
+   "narration": "uske daant ek code hain!",
+   "captions": [
+    "uske *daant*",
+    "ek *code* hain!"
+   ],
+   "camera": {
+    "shot": "macro",
+    "subject": "key_ok.cut3",
+    "az": -15,
+    "dist": 0.4,
+    "h": "aim+0.06",
+    "aim": "prop",
+    "lens": 50,
+    "fstop": 5.6,
+    "move": "push_in_slow"
+   },
+   "overlays": [
+    {
+     "kind": "big",
+     "text": "3 · 1 · 4 · 2 · 5",
+     "y": 0.25,
+     "size": 110,
+     "color": "#ffd23f",
+     "t0": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.35,
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s16_pins",
+   "beat": "explanation",
+   "narration": "Har chhed mein do pins —",
+   "captions": [
+    "Har chhed mein",
+    "*do pins*"
+   ],
+   "camera": {
+    "shot": "medium",
+    "subject": "cyl",
+    "az": 0,
+    "dist": 0.62,
+    "h": "aim+0.08",
+    "lens": 45,
+    "fstop": 4.0,
+    "move": "push_in"
+   },
+   "overlays": [
+    {
+     "kind": "tag",
+     "text": "ILLUSTRATIVE 3D CUTAWAY",
+     "x": 0.05,
+     "y": 0.06,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "id": "s17_keypin",
+   "beat": "explanation",
+   "narration": "neeche key pin,",
+   "captions": [
+    "neeche *key pin*,"
+   ],
+   "camera": {
+    "shot": "close_up",
+    "subject": "cyl.keypin2",
+    "az": -8,
+    "dist": 0.3,
+    "h": "aim+0.02",
+    "aim": "prop",
+    "lens": 60,
+    "fstop": 3.2,
+    "move": "push_in_slow"
+   },
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "KEY PIN",
+     "anchor_vfx": "cyl.keypin2",
+     "x": 0.72,
+     "y": 0.62,
+     "color": "#ffc44d",
+     "t0": 0.1
+    }
+   ]
+  },
+  {
+   "id": "s18_driver",
+   "beat": "explanation",
+   "narration": "upar driver pin,",
+   "captions": [
+    "upar *driver pin*,"
+   ],
+   "camera": {
+    "shot": "close_up",
+    "subject": "cyl.driver3",
+    "az": 6,
+    "dist": 0.3,
+    "h": "aim+0.02",
+    "aim": "prop",
+    "lens": 60,
+    "fstop": 3.2,
+    "move": "push_in_slow"
+   },
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "DRIVER PIN",
+     "anchor_vfx": "cyl.driver3",
+     "x": 0.72,
+     "y": 0.34,
+     "color": "#bfe3ff",
+     "t0": 0.1
+    }
+   ]
+  },
+  {
+   "id": "s19_spring",
+   "beat": "explanation",
+   "narration": "upar spring.",
+   "captions": [
+    "upar *spring*"
+   ],
+   "camera": {
+    "shot": "close_up",
+    "subject": "cyl.spring4",
+    "az": 10,
+    "dist": 0.3,
+    "h": "aim+0.0",
+    "aim": "prop",
+    "lens": 60,
+    "fstop": 3.2,
+    "move": "drift_up"
+   },
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "SPRING",
+     "anchor_vfx": "cyl.spring4",
+     "x": 0.3,
+     "y": 0.3,
+     "color": "#9dffb0",
+     "t0": 0.1
+    }
+   ]
+  },
+  {
+   "id": "s20_no_key",
+   "beat": "explanation",
+   "narration": "Chaabi nahi, to driver pins cylinder ko ghoomne hi nahi dete.",
+   "captions": [
+    "Chaabi nahi,",
+    "to driver pins",
+    "cylinder ko",
+    "*ghoomne* hi nahi dete"
+   ],
+   "camera": {
+    "shot": "wide",
+    "subject": "cyl",
+    "az": -6,
+    "dist": 0.8,
+    "h": "aim+0.1",
+    "lens": 40,
+    "fstop": 4.0,
+    "move": "static"
+   },
+   "duration": 1.8,
+   "mechanisms": [
+    {
+     "do": "turn",
+     "lock": "cyl",
+     "at": 0.6,
+     "dur": 1.0,
+     "angle": 90
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "knock",
+     "at": 0.7,
+     "gain": 0.5
+    },
+    {
+     "kind": "knock",
+     "at": 1.0,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "s20b_blocked",
+   "beat": "explanation",
+   "duration": 1.6,
+   "camera": {
+    "shot": "close_up",
+    "subject": "cyl.driver3",
+    "az": 0,
+    "dist": 0.26,
+    "h": "aim+0.0",
+    "aim": "prop",
+    "lens": 60,
+    "fstop": 3.2,
+    "move": "static"
+   },
+   "mechanisms": [
+    {
+     "do": "turn",
+     "lock": "cyl",
+     "at": 0.2,
+     "dur": 0.9,
+     "angle": 90
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "knock",
+     "at": 0.3,
+     "gain": 0.5
+    }
+   ],
+   "vfx": [
+    {
+     "type": "ring",
+     "target": [
+      0.0,
+      -0.03,
+      1.05
+     ],
+     "at": 0.2,
+     "until": 1.2,
+     "color": "#ff4040",
+     "r": 0.022,
+     "normal": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s21_insert",
+   "beat": "escalation",
+   "narration": "Ab chaabi andar daalo.",
+   "captions": [
+    "Ab chaabi",
+    "*andar* daalo"
+   ],
+   "camera": {
+    "shot": "medium",
+    "subject": "cyl",
+    "az": -25,
+    "dist": 0.75,
+    "h": "aim+0.12",
+    "lens": 40,
+    "fstop": 4.0,
+    "move": "push_in"
+   },
+   "mechanisms": [
+    {
+     "do": "insert",
+     "lock": "cyl",
+     "at": 0.1,
+     "dur": 3.2,
+     "key": "key_ok"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "swish",
+     "at": 0.15,
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s22_lift",
+   "beat": "escalation",
+   "narration": "Har daant ek pin ko alag unchai tak uthata hai —",
+   "captions": [
+    "Har daant",
+    "ek pin ko",
+    "*alag unchai* tak",
+    "uthata hai"
+   ],
+   "camera": {
+    "shot": "close_up",
+    "subject": "cyl.keypin3",
+    "az": 0,
+    "dist": 0.36,
+    "h": "aim+0.03",
+    "aim": "prop",
+    "lens": 50,
+    "fstop": 3.5,
+    "move": "push_in_slow"
+   },
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.3,
+     "gain": 0.3
+    },
+    {
+     "kind": "tick",
+     "at": 0.8,
+     "gain": 0.3
+    },
+    {
+     "kind": "tick",
+     "at": 1.3,
+     "gain": 0.3
+    },
+    {
+     "kind": "tick",
+     "at": 1.7,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s23_align",
+   "beat": "escalation",
+   "narration": "aur jaise hi sabka gap shear line par aaya,",
+   "captions": [
+    "aur jaise hi",
+    "sabka *gap*",
+    "*shear line* par aaya,"
+   ],
+   "camera": {
+    "shot": "close_up",
+    "subject": "cyl.shear",
+    "az": 0,
+    "dist": 0.4,
+    "h": "aim+0.01",
+    "aim": "prop",
+    "lens": 55,
+    "fstop": 3.2,
+    "move": "push_in_slow"
+   },
+   "mechanisms": [
+    {
+     "do": "shear_glow",
+     "lock": "cyl",
+     "at": 1.0,
+     "dur": 1.0,
+     "until": 2.4,
+     "strength": 10.0
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 1.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s24_turn",
+   "beat": "payoff",
+   "narration": "bas, cylinder ghoom gaya!",
+   "captions": [
+    "bas,",
+    "cylinder *ghoom gaya!*"
+   ],
+   "camera": {
+    "shot": "demonstration",
+    "subject": "cyl",
+    "az": -35,
+    "dist": 0.8,
+    "h": "aim+0.12",
+    "lens": 40,
+    "fstop": 4.0,
+    "orbit": 20
+   },
+   "mechanisms": [
+    {
+     "do": "turn",
+     "lock": "cyl",
+     "at": 0.3,
+     "dur": 0.7,
+     "angle": 90
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "swish",
+     "at": 0.3,
+     "gain": 0.5
+    },
+    {
+     "kind": "win",
+     "at": 0.95,
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "s25_wrong",
+   "beat": "twist",
+   "narration": "Galat chaabi daali?",
+   "captions": [
+    "*Galat* chaabi daali?"
+   ],
+   "camera": {
+    "shot": "medium",
+    "subject": "cyl",
+    "az": -20,
+    "dist": 0.85,
+    "h": "aim+0.1",
+    "lens": 40,
+    "fstop": 4.0,
+    "move": "push_in"
+   },
+   "mechanisms": [
+    {
+     "do": "turn",
+     "lock": "cyl",
+     "at": 0.0,
+     "dur": 0.25,
+     "angle": 0
+    },
+    {
+     "do": "withdraw",
+     "lock": "cyl",
+     "at": 0.27,
+     "dur": 0.3,
+     "key": "key_ok"
+    },
+    {
+     "do": "insert",
+     "lock": "cyl",
+     "at": 0.6,
+     "dur": 0.5,
+     "key": "key_bad"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "pill",
+     "text": "GALAT CHAABI",
+     "dot": "#ff4040",
+     "t0": 0.1,
+     "y": 0.075
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "swish",
+     "at": 0.6,
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s26_mismatch",
+   "beat": "twist",
+   "narration": "Koi pin zyada uthega, koi kam —",
+   "captions": [
+    "Koi pin *zyada* uthega,",
+    "koi *kam*"
+   ],
+   "camera": {
+    "shot": "close_up",
+    "subject": "cyl.keypin2",
+    "az": 0,
+    "dist": 0.42,
+    "h": "aim+0.04",
+    "aim": "prop",
+    "lens": 45,
+    "fstop": 3.5,
+    "move": "push_in_slow"
+   },
+   "vfx": [
+    {
+     "type": "ring",
+     "target": [
+      -0.05,
+      -0.03,
+      1.05
+     ],
+     "at": 0.3,
+     "until": 2.0,
+     "color": "#ff4040",
+     "r": 0.02,
+     "normal": [
+      0,
+      -1,
+      0
+     ]
+    },
+    {
+     "type": "ring",
+     "target": [
+      0.05,
+      -0.03,
+      1.05
+     ],
+     "at": 0.6,
+     "until": 2.0,
+     "color": "#ff4040",
+     "r": 0.02,
+     "normal": [
+      0,
+      -1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s27_jam",
+   "beat": "twist",
+   "narration": "ek bhi line ke paar reh gaya, to taala jaam.",
+   "captions": [
+    "ek bhi line ke",
+    "paar reh gaya,",
+    "to taala *jaam*"
+   ],
+   "camera": {
+    "shot": "wide",
+    "subject": "cyl",
+    "az": 8,
+    "dist": 0.8,
+    "h": "aim+0.1",
+    "lens": 40,
+    "fstop": 4.0,
+    "move": "static"
+   },
+   "duration": 1.7,
+   "mechanisms": [
+    {
+     "do": "turn",
+     "lock": "cyl",
+     "at": 0.5,
+     "dur": 1.0,
+     "angle": 90
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "knock",
+     "at": 0.6,
+     "gain": 0.55
+    },
+    {
+     "kind": "knock",
+     "at": 0.95,
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s27b_jam_close",
+   "beat": "twist",
+   "duration": 1.3,
+   "camera": {
+    "shot": "close_up",
+    "subject": "cyl.driver4",
+    "az": 0,
+    "dist": 0.28,
+    "h": "aim+0.0",
+    "aim": "prop",
+    "lens": 60,
+    "fstop": 3.2,
+    "move": "push_in_fast"
+   },
+   "mechanisms": [
+    {
+     "do": "turn",
+     "lock": "cyl",
+     "at": 0.1,
+     "dur": 0.8,
+     "angle": 90
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "impact",
+     "at": 0.15,
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s28_lesson",
+   "beat": "ending",
+   "narration": "Taala chaabi nahi, daanton ki unchai pehchanta hai.",
+   "captions": [
+    "Taala chaabi nahi,",
+    "*daanton ki unchai*",
+    "pehchanta hai"
+   ],
+   "camera": {
+    "shot": "macro",
+    "subject": "key_ok.cut3",
+    "az": -12,
+    "dist": 0.38,
+    "h": "aim+0.05",
+    "aim": "prop",
+    "lens": 50,
+    "fstop": 5.6,
+    "move": "pull_out"
+   },
+   "duration": 1.6,
+   "overlays": [
+    {
+     "kind": "big",
+     "text": "UNCHAI = CODE",
+     "y": 0.24,
+     "size": 100,
+     "color": "#ffd23f",
+     "t0": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s28b_both",
+   "beat": "ending",
+   "duration": 1.3,
+   "camera": {
+    "shot": "wide",
+    "subject": "cyl",
+    "az": 10,
+    "dist": 1.25,
+    "h": "aim+0.2",
+    "lens": 35,
+    "fstop": 5.6,
+    "move": "pull_out"
+   }
+  },
+  {
+   "id": "s29_like",
+   "beat": "cta",
+   "narration": "Maza aaya to like karo, subscribe karo —",
+   "captions": [
+    "Maza aaya to",
+    "*like* karo,",
+    "*subscribe* karo"
+   ],
+   "camera": {
+    "shot": "medium",
+    "subject": "aman",
+    "az": -20,
+    "dist": 1.7,
+    "lens": 40,
+    "move": "push_in_slow"
+   },
+   "transition": "flash",
+   "actions": [
+    {
+     "actor": "aman",
+     "do": "present",
+     "at": 0,
+     "args": {
+      "line": "28"
+     }
+    },
+    {
+     "actor": "aman",
+     "do": "mocap",
+     "at": 0.15,
+     "args": {
+      "clip": "wave_hello",
+      "amount": 1.0
+     }
+    }
+   ],
+   "expressions": [
+    {
+     "actor": "aman",
+     "face": "laugh",
+     "at": 0.0,
+     "amount": 0.7
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "pill",
+     "text": "LIKE · SUBSCRIBE",
+     "dot": "#ff3b3b",
+     "t0": 0.3,
+     "y": 0.075
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "pop",
+     "at": 0.3,
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s30_comment",
+   "beat": "cta",
+   "narration": "aur comment mein batao, kabhi chaabi taale mein fansi hai?",
+   "captions": [
+    "aur *comment* mein batao,",
+    "kabhi chaabi",
+    "taale mein *fansi* hai?"
+   ],
+   "camera": {
+    "shot": "close_up",
+    "subject": "aman",
+    "az": -8,
+    "move": "push_in_slow"
+   },
+   "actions": [
+    {
+     "actor": "aman",
+     "do": "present",
+     "at": 0,
+     "args": {
+      "line": "29"
+     }
+    },
+    {
+     "actor": "aman",
+     "do": "mocap",
+     "at": 0.3,
+     "args": {
+      "clip": "talk_explain_c",
+      "dur": 2.4,
+      "amount": 0.9
+     }
+    }
+   ],
+   "expressions": [
+    {
+     "actor": "aman",
+     "face": "smile",
+     "at": 0.0,
+     "amount": 1.0
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "pill",
+     "text": "Comment karo 👇",
+     "dot": "#3ddc84",
+     "t0": 0.5,
+     "y": 0.075
+    }
+   ]
+  }
+ ]
+}

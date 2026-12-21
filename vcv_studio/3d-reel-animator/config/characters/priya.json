@@ -1,0 +1,60 @@
+{
+ "id": "priya",
+ "name": "Priya",
+ "role": "supporting / co-lead",
+ "description": "Indian woman ~26, shoulder-length black hair with centre part, warm skin, teal long-sleeve top, indigo jeans, white sneakers",
+ "voice": "ananya",
+ "body": {
+  "gender": 0.0,
+  "age": 26,
+  "races": {
+   "caucasian": 0.42,
+   "asian": 0.25,
+   "african": 0.33
+  },
+  "muscle": 0.45,
+  "weight": 0.42,
+  "height": 0.45,
+  "proportions": 0.75,
+  "tweaks": [
+   [
+    "head/head-oval.target",
+    0.4
+   ],
+   [
+    "mouth/mouth-lowerlip-volume-incr.target",
+    0.3
+   ]
+  ]
+ },
+ "skin": {
+  "tone": [
+   0.4,
+   0.215,
+   0.125
+  ],
+  "lip": [
+   0.32,
+   0.09,
+   0.085
+  ],
+  "beard": 0.0
+ },
+ "hair": {
+  "style": "long",
+  "melanin": 0.99,
+  "count": 70000,
+  "scalp_tint": 0.6,
+  "brow_thickness": 0.0034,
+  "brow_count": 1300,
+  "brow_melanin": 0.99,
+  "brow_redness": 0.05
+ },
+ "outfit": {
+  "top": "#1f7a8c",
+  "sleeves": "long",
+  "pants": "#26324d",
+  "pants_kind": "denim",
+  "shoes": "#ededeb"
+ }
+}

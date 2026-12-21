@@ -1,0 +1,359 @@
+{
+ "fps": 30,
+ "cap_y": 0.7,
+ "cap_size": 88,
+ "cuts": [
+  2.22,
+  3.308,
+  5.108,
+  6.212,
+  7.112,
+  8.183,
+  9.388,
+  11.514,
+  13.389,
+  16.379,
+  18.511,
+  19.883,
+  21.583,
+  23.024,
+  24.248,
+  25.948,
+  27.45,
+  28.423,
+  30.394,
+  31.939,
+  32.854,
+  34.045,
+  35.195,
+  36.995,
+  38.618,
+  40.007,
+  42.821,
+  45.264,
+  47.217,
+  48.388,
+  50.541,
+  52.241,
+  53.538,
+  55.138,
+  56.838,
+  59.116
+ ],
+ "sfx": [
+  {
+   "t": 4.158,
+   "kind": "flick",
+   "gain": 0.4
+  },
+  {
+   "t": 4.608,
+   "kind": "pop",
+   "gain": 0.5
+  },
+  {
+   "t": 6.762,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 8.233,
+   "kind": "glow",
+   "gain": 0.5
+  },
+  {
+   "t": 13.264,
+   "kind": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 16.929,
+   "kind": "knock",
+   "gain": 0.45
+  },
+  {
+   "t": 17.059,
+   "kind": "knock",
+   "gain": 0.35
+  },
+  {
+   "t": 17.179,
+   "kind": "knock",
+   "gain": 0.3
+  },
+  {
+   "t": 18.511,
+   "kind": "swish",
+   "gain": 0.3
+  },
+  {
+   "t": 19.261,
+   "kind": "tick",
+   "gain": 0.5
+  },
+  {
+   "t": 19.411,
+   "kind": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 28.773,
+   "kind": "ding",
+   "gain": 0.4
+  },
+  {
+   "t": 35.895,
+   "kind": "knock",
+   "gain": 0.5
+  },
+  {
+   "t": 36.195,
+   "kind": "knock",
+   "gain": 0.35
+  },
+  {
+   "t": 37.295,
+   "kind": "knock",
+   "gain": 0.5
+  },
+  {
+   "t": 38.768,
+   "kind": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 40.307,
+   "kind": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 40.807,
+   "kind": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 41.307,
+   "kind": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 41.707,
+   "kind": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 43.821,
+   "kind": "ding",
+   "gain": 0.5
+  },
+  {
+   "t": 45.564,
+   "kind": "swish",
+   "gain": 0.5
+  },
+  {
+   "t": 46.214,
+   "kind": "win",
+   "gain": 0.45
+  },
+  {
+   "t": 47.817,
+   "kind": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 51.141,
+   "kind": "knock",
+   "gain": 0.55
+  },
+  {
+   "t": 51.491,
+   "kind": "knock",
+   "gain": 0.4
+  },
+  {
+   "t": 52.391,
+   "kind": "impact",
+   "gain": 0.4
+  },
+  {
+   "t": 57.138,
+   "kind": "pop",
+   "gain": 0.4
+  }
+ ],
+ "overlays": [
+  {
+   "kind": "tag",
+   "text": "ILLUSTRATIVE 3D CUTAWAY",
+   "x": 0.05,
+   "y": 0.06,
+   "size": 26,
+   "t0": 7.112,
+   "t1": 8.183
+  },
+  {
+   "kind": "label",
+   "text": "SHEAR LINE",
+   "anchor_vfx": "cyl.shear",
+   "x": 0.5,
+   "y": 0.33,
+   "color": "#ffd23f",
+   "t0": 8.283,
+   "t1": 9.388,
+   "anchor": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "pill",
+   "text": "~4000 saal pehle · Misr",
+   "dot": "#ffb347",
+   "t0": 13.589,
+   "y": 0.075,
+   "t1": 16.379
+  },
+  {
+   "kind": "pill",
+   "text": "Linus Yale Jr. · USA · 1861–1865",
+   "dot": "#7fc8ff",
+   "t0": 20.033,
+   "y": 0.075,
+   "t1": 21.583
+  },
+  {
+   "kind": "big",
+   "text": "3 · 1 · 4 · 2 · 5",
+   "y": 0.25,
+   "size": 110,
+   "color": "#ffd23f",
+   "t0": 28.773,
+   "t1": 30.394
+  },
+  {
+   "kind": "tag",
+   "text": "ILLUSTRATIVE 3D CUTAWAY",
+   "x": 0.05,
+   "y": 0.06,
+   "size": 26,
+   "t0": 30.394,
+   "t1": 31.939
+  },
+  {
+   "kind": "label",
+   "text": "KEY PIN",
+   "anchor_vfx": "cyl.keypin2",
+   "x": 0.72,
+   "y": 0.62,
+   "color": "#ffc44d",
+   "t0": 32.039,
+   "t1": 32.854,
+   "anchor": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "label",
+   "text": "DRIVER PIN",
+   "anchor_vfx": "cyl.driver3",
+   "x": 0.72,
+   "y": 0.34,
+   "color": "#bfe3ff",
+   "t0": 32.954,
+   "t1": 34.045,
+   "anchor": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "label",
+   "text": "SPRING",
+   "anchor_vfx": "cyl.spring4",
+   "x": 0.3,
+   "y": 0.3,
+   "color": "#9dffb0",
+   "t0": 34.145,
+   "t1": 35.195,
+   "anchor": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "kind": "pill",
+   "text": "GALAT CHAABI",
+   "dot": "#ff4040",
+   "t0": 47.317,
+   "y": 0.075,
+   "t1": 48.388
+  },
+  {
+   "kind": "big",
+   "text": "UNCHAI = CODE",
+   "y": 0.24,
+   "size": 100,
+   "color": "#ffd23f",
+   "t0": 53.738,
+   "t1": 55.138
+  },
+  {
+   "kind": "pill",
+   "text": "LIKE · SUBSCRIBE",
+   "dot": "#ff3b3b",
+   "t0": 57.138,
+   "y": 0.075,
+   "t1": 59.116
+  },
+  {
+   "kind": "pill",
+   "text": "Comment karo 👇",
+   "dot": "#3ddc84",
+   "t0": 59.616,
+   "y": 0.075,
+   "t1": 62.027
+  }
+ ],
+ "flash": [
+  {
+   "t": 7.112,
+   "dur": 0.12,
+   "color": "white",
+   "alpha": 0.5
+  },
+  {
+   "t": 13.389,
+   "dur": 0.12,
+   "color": "white",
+   "alpha": 0.5
+  },
+  {
+   "t": 19.883,
+   "dur": 0.12,
+   "color": "white",
+   "alpha": 0.5
+  },
+  {
+   "t": 56.838,
+   "dur": 0.12,
+   "color": "white",
+   "alpha": 0.5
+  }
+ ],
+ "music": true,
+ "mood": "curious",
+ "bpm": 104,
+ "bed_db": -13,
+ "duck_db": 6,
+ "loudness": -14,
+ "grade": {
+  "bloom": 0.25,
+  "contrast": 1.1,
+  "saturation": 1.15,
+  "brightness": 0.0,
+  "gamma": 1.0,
+  "vignette": "PI/5"
+ }
+}

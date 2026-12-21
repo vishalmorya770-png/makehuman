@@ -1,0 +1,153 @@
+{
+ "shots": [
+  {
+   "name": "s01_hook",
+   "f0": 1,
+   "f1": 45,
+   "kind": "wide",
+   "move": "push_in",
+   "lens": 36,
+   "fstop": 4.0,
+   "camera": "CAM_s01_hook",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    0.25,
+    -0.996,
+    1.7
+   ]
+  },
+  {
+   "name": "s02_drink",
+   "f0": 46,
+   "f1": 92,
+   "kind": "close_up",
+   "move": "push_in_slow",
+   "lens": 50,
+   "fstop": 2.0,
+   "camera": "CAM_s02_drink",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    0.799,
+    0.382,
+    1.68
+   ]
+  },
+  {
+   "name": "s03_glass_down",
+   "f0": 93,
+   "f1": 119,
+   "kind": "insert",
+   "move": "push_in",
+   "lens": 55,
+   "fstop": 2.0,
+   "camera": "CAM_s03_glass_down",
+   "subject": "Glass",
+   "side": null,
+   "cam_loc": [
+    0.312,
+    0.132,
+    1.059
+   ]
+  },
+  {
+   "name": "s04_question",
+   "f0": 120,
+   "f1": 150,
+   "kind": "close_up",
+   "move": "push_in_slow",
+   "lens": 50,
+   "fstop": 1.8,
+   "camera": "CAM_s04_question",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    0.362,
+    0.061,
+    1.707
+   ]
+  },
+  {
+   "name": "s05_xray_stomach",
+   "f0": 151,
+   "f1": 219,
+   "kind": "medium",
+   "move": "push_in_slow",
+   "lens": 45,
+   "fstop": 4.0,
+   "camera": "CAM_s05_xray_stomach",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    0.218,
+    -0.007,
+    1.437
+   ]
+  },
+  {
+   "name": "s06_xray_blood",
+   "f0": 220,
+   "f1": 286,
+   "kind": "demonstration",
+   "move": "orbit_slow",
+   "lens": 45,
+   "fstop": 4.0,
+   "camera": "CAM_s06_xray_blood",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    -0.13,
+    0.012,
+    1.417
+   ]
+  },
+  {
+   "name": "s07_twist",
+   "f0": 287,
+   "f1": 343,
+   "kind": "reaction",
+   "move": "push_in_fast",
+   "lens": 50,
+   "fstop": 1.8,
+   "camera": "CAM_s07_twist",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    0.204,
+    0.212,
+    1.677
+   ]
+  },
+  {
+   "name": "s08_payoff",
+   "f0": 344,
+   "f1": 433,
+   "kind": "medium",
+   "move": "pull_out",
+   "lens": 35,
+   "fstop": 2.2,
+   "camera": "CAM_s08_payoff",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    -0.392,
+    -0.149,
+    1.537
+   ]
+  }
+ ],
+ "shot_seconds": [
+  1.5,
+  1.57,
+  0.9,
+  1.03,
+  2.3,
+  2.23,
+  1.9,
+  3.0
+ ],
+ "mean_shot_s": 1.8,
+ "issues": [],
+ "reference_mean_shot_s": 2.24
+}

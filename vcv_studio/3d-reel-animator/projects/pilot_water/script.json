@@ -1,0 +1,9 @@
+{"voice":"arjun","speed":1.1,"fps":30,"lead":0.3,"gap":0.14,"tail":0.9,
+ "_facts":["Ingested water appears in blood plasma within ~5 min; absorption half-time ~11-13 min for ~300 mL (Peronnet et al. 2012, Eur J Appl Physiol 112:4091). VERIFY before publishing.",
+           "Thirst is relieved within seconds/minutes of drinking, before blood changes: thirst neurons are switched off by signals from mouth/throat (Zimmerman et al. 2016, Nature 537:680). VERIFY before publishing."],
+ "lines":[
+  {"text":"सोचो, तुमने अभी एक गिलास पानी पिया।","caps":["सोचो,","तुमने अभी","एक गिलास *पानी* पिया"]},
+  {"text":"पर ये पानी जाता कहाँ है?","caps":["पर ये पानी","जाता *कहाँ* है?"],"gap":0.2},
+  {"text":"पहले पेट में, और सिर्फ़ पाँच मिनट में, ये खून तक पहुँचने लगता है!","caps":["पहले *पेट* में,","और सिर्फ़ *5 मिनट* में,","ये *खून* तक","पहुँचने लगता है!"]},
+  {"text":"लेकिन मज़े की बात? प्यास तो पहले घूँट पर ही बुझ जाती है!","caps":["लेकिन मज़े की बात?","*प्यास* तो","पहले घूँट पर ही","बुझ जाती है!"]}
+ ]}

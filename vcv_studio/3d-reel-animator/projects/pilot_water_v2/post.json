@@ -1,0 +1,139 @@
+{
+ "fps": 30,
+ "cap_y": 0.7,
+ "cap_size": 88,
+ "cuts": [
+  1.5,
+  3.079,
+  3.979,
+  5.002,
+  7.302,
+  9.545,
+  11.445
+ ],
+ "sfx": [
+  {
+   "t": 0.95,
+   "kind": "clink",
+   "gain": 0.35
+  },
+  {
+   "t": 2.0,
+   "kind": "gulp",
+   "gain": 0.5
+  },
+  {
+   "t": 2.35,
+   "kind": "gulp",
+   "gain": 0.45
+  },
+  {
+   "t": 3.199,
+   "kind": "knock",
+   "gain": 0.55
+  },
+  {
+   "t": 4.229,
+   "kind": "riser",
+   "gain": 0.5
+  },
+  {
+   "t": 5.002,
+   "kind": "glow",
+   "gain": 0.7
+  },
+  {
+   "t": 5.602,
+   "kind": "pop",
+   "gain": 0.5
+  },
+  {
+   "t": 7.602,
+   "kind": "pop",
+   "gain": 0.5
+  },
+  {
+   "t": 9.545,
+   "kind": "impact",
+   "gain": 0.5
+  },
+  {
+   "t": 11.495,
+   "kind": "ding",
+   "gain": 0.55
+  }
+ ],
+ "overlays": [
+  {
+   "kind": "pill",
+   "text": "पानी कहाँ जाता है?",
+   "dot": "#2ee6ff",
+   "t0": 0.25,
+   "t1": 2.9,
+   "y": 0.075
+  },
+  {
+   "kind": "tag",
+   "text": "सरल चित्रण / illustrative",
+   "t0": 5.002,
+   "t1": 9.502,
+   "y": 0.035,
+   "x": 0.05,
+   "size": 28
+  },
+  {
+   "kind": "label",
+   "text": "पेट",
+   "anchor_vfx": "stomach",
+   "x": 0.84,
+   "y": 0.47,
+   "t0": 5.552,
+   "t1": 7.302,
+   "color": "#ffd23f",
+   "anchor": [
+    0.5864,
+    0.5721
+   ]
+  },
+  {
+   "kind": "label",
+   "text": "खून",
+   "anchor_vfx": "heart",
+   "x": 0.18,
+   "y": 0.34,
+   "t0": 7.902,
+   "color": "#ff6b6b",
+   "t1": 9.545,
+   "anchor": [
+    0.5324,
+    0.4319
+   ]
+  },
+  {
+   "kind": "counter",
+   "from": 0,
+   "to": 5,
+   "suffix": " मिनट",
+   "t0": 7.402,
+   "t1": 9.452,
+   "y": 0.17,
+   "size": 130,
+   "final_color": "#ffd23f"
+  }
+ ],
+ "flash": [],
+ "music": true,
+ "mood": "curious",
+ "bpm": 104,
+ "bed_db": -11,
+ "duck_db": 6,
+ "loudness": -14,
+ "grade": {
+  "bloom": 0.25,
+  "contrast": 1.1,
+  "saturation": 1.15,
+  "brightness": 0.0,
+  "gamma": 1.0,
+  "vignette": "PI/5"
+ }
+}

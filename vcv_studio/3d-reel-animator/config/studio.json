@@ -1,0 +1,76 @@
+{
+  "brand": "VishalCartoonVerse",
+  "version": "3.0",
+  "default_workflow": "CINEMATIC",
+  "workflows": [
+    "CINEMATIC",
+    "FAST"
+  ],
+  "engine": "EEVEE",
+  "engine_options": [
+    "EEVEE",
+    "CYCLES"
+  ],
+  "output": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "container": "mp4",
+    "video_codec": "libx264",
+    "crf": 18,
+    "audio_codec": "aac",
+    "audio_bitrate": "192k",
+    "pix_fmt": "yuv420p"
+  },
+  "quality_presets": {
+    "proxy": "25% (270x480), 8 EEVEE / 4 Cycles samples, no motion blur - layout check",
+    "preview": "50% (540x960), 16 EEVEE / 12 Cycles samples - scene approval",
+    "standard": "100% 1080x1920, 32 EEVEE / 48 Cycles samples, motion blur - default final",
+    "high": "100% 1080x1920, 64 EEVEE / 128 Cycles samples - hero shots"
+  },
+  "hardware_profile": {
+    "name": "ASUS ExpertBook P1 (i5 13th gen, Intel UHD integrated)",
+    "assume_cuda": false,
+    "render_per_scene": true,
+    "max_texture_size": 2048,
+    "hair_render_percent": 70,
+    "resume_render": true,
+    "tips": "Render scene by scene (render_scenes.bat). Close the browser while rendering. EEVEE on Intel UHD: about 2-8 s per 1080p frame for a character interior (estimate, not measured on that laptop)."
+  },
+  "duration_target_s": [
+    60,
+    75
+  ],
+  "captions": {
+    "font": "templates/test1/fonts/Mukta-ExtraBold.ttf",
+    "y": 0.7,
+    "size": 92,
+    "keyword_color": "#ffd23f",
+    "outline": 7,
+    "max_words": 4
+  },
+  "graphics_colors": {
+    "danger": "#ff4d4d",
+    "correct": "#3ddc84",
+    "explain": "#2ee6ff",
+    "label": "#ffd23f"
+  },
+  "audio": {
+    "target_lufs": -14,
+    "true_peak": -1.0,
+    "music_bed_db": -11,
+    "duck_db": 6
+  },
+  "default_narrator": "arjun",
+  "grade": {
+    "bloom": 0.25,
+    "contrast": 1.1,
+    "saturation": 1.15,
+    "brightness": 0.0,
+    "gamma": 1.0,
+    "vignette": "PI/5",
+    "_note": "tuned on pilot v2: v1 post chain was too bright/flat; first v2 grade (contrast 1.25, sat 1.45) overshot with the warm set; these values land in the reference ranges"
+  }
+}

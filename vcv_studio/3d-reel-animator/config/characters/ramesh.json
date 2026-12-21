@@ -1,0 +1,54 @@
+{
+ "id": "ramesh",
+ "name": "Ramesh Dada",
+ "role": "elder / grandfather / expert",
+ "description": "Indian man ~66, receding grey hair, grey stubble, deeper skin tone, cream full-sleeve shirt, khaki trousers, brown shoes",
+ "voice": "dada",
+ "body": {
+  "gender": 1.0,
+  "age": 66,
+  "races": {
+   "caucasian": 0.4,
+   "asian": 0.2,
+   "african": 0.4
+  },
+  "muscle": 0.45,
+  "weight": 0.55,
+  "height": 0.45,
+  "proportions": 0.6
+ },
+ "skin": {
+  "tone": [
+   0.27,
+   0.14,
+   0.08
+  ],
+  "lip": [
+   0.24,
+   0.09,
+   0.075
+  ],
+  "beard": 0.5
+ },
+ "hair": {
+  "style": "receding",
+  "melanin": 0.35,
+  "redness": 0.02,
+  "brow_melanin": 0.99,
+  "count": 50000,
+  "scalp_tint": 0.25,
+  "brow_thickness": 0.0048,
+  "brow_count": 1800,
+  "brow_redness": 0.05,
+  "color": "#8e8984",
+  "brow_color": "#6f6a64"
+ },
+ "outfit": {
+  "top": "#e3dccb",
+  "sleeves": "long",
+  "pants": "#8b7b5c",
+  "pants_kind": "plain",
+  "shoes": "#4a2e1c",
+  "soles": "#2b1d14"
+ }
+}

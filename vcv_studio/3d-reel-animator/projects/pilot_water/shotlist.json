@@ -1,0 +1,135 @@
+{
+ "shots": [
+  {
+   "name": "s01_wide",
+   "f0": 1,
+   "f1": 46,
+   "kind": "wide",
+   "move": "push_in",
+   "lens": 28,
+   "fstop": 4.0,
+   "camera": "CAM_s01_wide",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    0.938,
+    -0.636,
+    1.5
+   ]
+  },
+  {
+   "name": "s02_drink",
+   "f0": 47,
+   "f1": 92,
+   "kind": "close_up",
+   "move": "push_in_slow",
+   "lens": 50,
+   "fstop": 2.0,
+   "camera": "CAM_s02_drink",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    -0.729,
+    0.435,
+    1.68
+   ]
+  },
+  {
+   "name": "s03_question",
+   "f0": 93,
+   "f1": 150,
+   "kind": "medium",
+   "move": "push_in",
+   "lens": 40,
+   "fstop": 2.2,
+   "camera": "CAM_s03_question",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    0.473,
+    -0.16,
+    1.511
+   ]
+  },
+  {
+   "name": "s04_xray_body",
+   "f0": 151,
+   "f1": 220,
+   "kind": "close_up",
+   "move": "push_in_slow",
+   "lens": 45,
+   "fstop": 4.0,
+   "camera": "CAM_s04_xray_body",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    0.218,
+    -0.012,
+    1.437
+   ]
+  },
+  {
+   "name": "s05_xray_abdomen",
+   "f0": 221,
+   "f1": 286,
+   "kind": "demonstration",
+   "move": "orbit_slow",
+   "lens": 45,
+   "fstop": 4.0,
+   "camera": "CAM_s05_xray_abdomen",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    -0.13,
+    0.012,
+    1.417
+   ]
+  },
+  {
+   "name": "s06_reaction",
+   "f0": 287,
+   "f1": 344,
+   "kind": "reaction",
+   "move": "push_in_fast",
+   "lens": 50,
+   "fstop": 1.8,
+   "camera": "CAM_s06_reaction",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    0.2,
+    0.212,
+    1.677
+   ]
+  },
+  {
+   "name": "s07_payoff",
+   "f0": 345,
+   "f1": 434,
+   "kind": "medium",
+   "move": "pull_out",
+   "lens": 32,
+   "fstop": 2.2,
+   "camera": "CAM_s07_payoff",
+   "subject": "Aman",
+   "side": null,
+   "cam_loc": [
+    -0.64,
+    -0.353,
+    1.617
+   ]
+  }
+ ],
+ "shot_seconds": [
+  1.53,
+  1.53,
+  1.93,
+  2.33,
+  2.2,
+  1.93,
+  3.0
+ ],
+ "mean_shot_s": 2.07,
+ "issues": [],
+ "reference_mean_shot_s": 2.24
+}

@@ -1,0 +1,15 @@
+{
+  "_doc": "Target ranges derived from the measured reference averages (docs/reference_analysis/reference_summary.json). reference_match.py scores generated frames against these. Numbers are supplementary to human review.",
+  "image": {
+    "brightness": [0.30, 0.48],
+    "contrast": [0.15, 0.23],
+    "colorfulness": [0.18, 0.32],
+    "saturation": [0.38, 0.58],
+    "warmth": [-0.02, 0.20],
+    "edge_density": [0.06, 0.18],
+    "busy_blocks": [0.15, 0.40]
+  },
+  "shot_length_mean_s": [1.2, 2.2],
+  "caption_center": [0.66, 0.74],
+  "audio": {"lufs": [-15.0, -13.0], "true_peak_max": -1.0, "near_silent_share_max": 0.03}
+}

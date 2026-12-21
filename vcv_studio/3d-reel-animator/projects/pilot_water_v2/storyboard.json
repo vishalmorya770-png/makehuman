@@ -1,0 +1,552 @@
+{
+ "project": {
+  "title": "पानी पीने के बाद कहाँ जाता है? (pilot v2)",
+  "mode": "A_educational",
+  "topic": "what happens to water after you drink it",
+  "fps": 30,
+  "quality": "preview",
+  "engine": "CYCLES",
+  "narrator": "arjun",
+  "speed": 1.1,
+  "duration_target": [
+   12,
+   15
+  ],
+  "music": {
+   "mood": "curious",
+   "bpm": 104,
+   "bed_db": -11
+  },
+  "loudness": -14,
+  "facts": [
+   {
+    "claim": "Drunk water appears in blood plasma within about 5 minutes; about half of a 300 mL drink is absorbed in ~11-13 minutes",
+    "source": "Peronnet F. et al. (2012) Eur J Appl Physiol 112:4091-4099, deuterium-labelled water",
+    "verified": false
+   },
+   {
+    "claim": "Thirst is relieved within seconds of drinking, before the blood changes, by signals from the mouth and throat",
+    "source": "Zimmerman C.A. et al. (2016) Nature 537:680-684",
+    "verified": false
+   }
+  ],
+  "grade": {
+   "bloom": 0.25,
+   "contrast": 1.1,
+   "saturation": 1.15,
+   "brightness": 0.0,
+   "gamma": 1.0,
+   "vignette": "PI/5"
+  }
+ },
+ "environment": {
+  "name": "kitchen",
+  "lighting": "indoor_warm",
+  "light_target": [
+   0.05,
+   0.95,
+   1.3
+  ]
+ },
+ "cast": [
+  {
+   "id": "aman",
+   "loc": [
+    0.05,
+    0.98,
+    0
+   ],
+   "facing": 0
+  }
+ ],
+ "props": [
+  {
+   "id": "glass",
+   "use": "Glass",
+   "loc": [
+    0.17,
+    0.57,
+    0.92
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "beat": "hook",
+   "duration": 1.5,
+   "narration": "सोचो, तुमने अभी एक गिलास पानी पिया।",
+   "captions": [
+    "सोचो,",
+    "तुमने अभी",
+    "एक गिलास *पानी* पिया"
+   ],
+   "characters": [
+    "aman"
+   ],
+   "props": [
+    "glass"
+   ],
+   "actions": [
+    {
+     "actor": "aman",
+     "do": "look",
+     "at": 0.25,
+     "args": {
+      "target": "glass",
+      "dur": 10
+     }
+    },
+    {
+     "actor": "aman",
+     "do": "grab",
+     "at": 0.93,
+     "args": {
+      "prop": "glass",
+      "side": "R"
+     }
+    },
+    {
+     "actor": "aman",
+     "do": "drink",
+     "at": 1.15,
+     "args": {
+      "prop": "glass",
+      "side": "R",
+      "dur": 1.65
+     }
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "subject": "aman",
+    "az": 6,
+    "dist": 2.3,
+    "h": 1.7,
+    "aim": "chest",
+    "lens": 36,
+    "move": "push_in"
+   },
+   "sfx": [
+    {
+     "kind": "clink",
+     "at": 0.95,
+     "gain": 0.35
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "pill",
+     "text": "पानी कहाँ जाता है?",
+     "dot": "#2ee6ff",
+     "t0": 0.25,
+     "t1": 2.9,
+     "y": 0.075
+    }
+   ]
+  },
+  {
+   "id": "s02_drink",
+   "beat": "hook",
+   "camera": {
+    "shot": "close_up",
+    "subject": "aman",
+    "az": 58,
+    "dist": 0.95,
+    "h": "aim+0.03",
+    "aim": "head",
+    "lens": 50,
+    "fstop": 2.0,
+    "move": "push_in_slow"
+   },
+   "sfx": [
+    {
+     "kind": "gulp",
+     "at": 0.5,
+     "gain": 0.5
+    },
+    {
+     "kind": "gulp",
+     "at": 0.85,
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "id": "s03_glass_down",
+   "beat": "curiosity_gap",
+   "duration": 0.9,
+   "narration": "पर ये पानी जाता कहाँ है?",
+   "captions": [
+    "पर ये पानी",
+    "जाता *कहाँ* है?"
+   ],
+   "gap": 0.2,
+   "actions": [
+    {
+     "actor": "aman",
+     "do": "release",
+     "at": 0.1,
+     "args": {
+      "prop": "glass",
+      "side": "R",
+      "place_at": "home"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "insert",
+    "subject": "glass",
+    "az": 18,
+    "dist": 0.55,
+    "h": "aim+0.08",
+    "lens": 55,
+    "fstop": 2.0,
+    "move": "push_in"
+   },
+   "sfx": [
+    {
+     "kind": "knock",
+     "at": 0.12,
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "s04_question",
+   "beat": "curiosity_gap",
+   "expressions": [
+    {
+     "actor": "aman",
+     "face": "confused",
+     "at": 0.0,
+     "amount": 0.9
+    }
+   ],
+   "actions": [
+    {
+     "actor": "aman",
+     "do": "look",
+     "at": 0.0,
+     "args": {
+      "pitch": 45,
+      "yaw": -6,
+      "dur": 10
+     }
+    },
+    {
+     "actor": "aman",
+     "do": "pose",
+     "at": 0.33,
+     "args": {
+      "pivot": "spine",
+      "rot": [
+       12,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "shot": "close_up",
+    "subject": "aman",
+    "az": 22,
+    "dist": 0.9,
+    "h": "aim+0.06",
+    "lens": 50,
+    "move": "push_in_slow"
+   },
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.25,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s05_xray_stomach",
+   "beat": "demonstration",
+   "duration": 2.3,
+   "narration": "पहले पेट में, और सिर्फ़ पाँच मिनट में, ये खून तक पहुँचने लगता है!",
+   "captions": [
+    "पहले *पेट* में,",
+    "और सिर्फ़",
+    "*5 मिनट* में,",
+    "ये *खून* तक",
+    "पहुँचने लगता है!"
+   ],
+   "appearance": {
+    "aman": "xray"
+   },
+   "actions": [
+    {
+     "actor": "aman",
+     "do": "look",
+     "at": -0.2,
+     "args": {
+      "pitch": 0,
+      "yaw": 0,
+      "dur": 6
+     }
+    },
+    {
+     "actor": "aman",
+     "do": "pose",
+     "at": -0.05,
+     "args": {
+      "pivot": "spine",
+      "rot": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "expressions": [
+    {
+     "actor": "aman",
+     "face": "neutral",
+     "at": -0.2
+    }
+   ],
+   "vfx": [
+    {
+     "type": "xray",
+     "actor": "aman"
+    },
+    {
+     "type": "organs",
+     "actor": "aman"
+    },
+    {
+     "type": "flow",
+     "path": "esophagus",
+     "at": 0.05,
+     "until": 1.35,
+     "count": 26,
+     "size": 0.0065,
+     "travel": 0.55,
+     "stagger": 0.55
+    },
+    {
+     "type": "fill",
+     "target": "stomach_water",
+     "at": 0.6,
+     "until": 1.75,
+     "to": 0.032
+    }
+   ],
+   "lighting": {
+    "dim": 0.1
+   },
+   "camera": {
+    "shot": "medium",
+    "subject": "aman",
+    "az": 10,
+    "dist": 1.05,
+    "h": "aim+0.12",
+    "aim": "chest",
+    "lens": 45,
+    "fstop": 4.0,
+    "move": "push_in_slow"
+   },
+   "sfx": [
+    {
+     "kind": "glow",
+     "at": 0.0,
+     "gain": 0.7
+    },
+    {
+     "kind": "pop",
+     "at": 0.6,
+     "gain": 0.5
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "tag",
+     "text": "सरल चित्रण / illustrative",
+     "t0": 0.0,
+     "t1": 4.5,
+     "y": 0.035,
+     "x": 0.05,
+     "size": 28
+    },
+    {
+     "kind": "label",
+     "text": "पेट",
+     "anchor_vfx": "stomach",
+     "x": 0.84,
+     "y": 0.47,
+     "t0": 0.55,
+     "t1": 2.3,
+     "color": "#ffd23f"
+    }
+   ]
+  },
+  {
+   "id": "s06_xray_blood",
+   "beat": "explanation",
+   "appearance": {
+    "aman": "xray"
+   },
+   "vfx": [
+    {
+     "type": "xray",
+     "actor": "aman"
+    },
+    {
+     "type": "organs",
+     "actor": "aman"
+    },
+    {
+     "type": "flow",
+     "path": "intestine",
+     "at": 0.0,
+     "until": 1.9,
+     "count": 30,
+     "travel": 1.1,
+     "stagger": 0.5
+    },
+    {
+     "type": "flow",
+     "path": "vessels",
+     "at": 0.6,
+     "count": 14,
+     "size": 0.005,
+     "travel": 0.55,
+     "stagger": 0.6,
+     "color": "#bff6ff"
+    }
+   ],
+   "lighting": {
+    "dim": 0.1
+   },
+   "camera": {
+    "shot": "demonstration",
+    "subject": "aman",
+    "az": -18,
+    "dist": 0.95,
+    "h": "aim+0.1",
+    "aim": "chest",
+    "lens": 45,
+    "fstop": 4.0,
+    "move": "orbit_slow",
+    "orbit": 14,
+    "keys": 8
+   },
+   "sfx": [
+    {
+     "kind": "pop",
+     "at": 0.3,
+     "gain": 0.5
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "खून",
+     "anchor_vfx": "heart",
+     "x": 0.18,
+     "y": 0.34,
+     "t0": 0.6,
+     "color": "#ff6b6b"
+    },
+    {
+     "kind": "counter",
+     "from": 0,
+     "to": 5,
+     "suffix": " मिनट",
+     "t0": 0.1,
+     "t1": 2.15,
+     "y": 0.17,
+     "size": 130,
+     "final_color": "#ffd23f"
+    }
+   ]
+  },
+  {
+   "id": "s07_twist",
+   "beat": "twist",
+   "duration": 1.9,
+   "narration": "लेकिन मज़े की बात? प्यास तो पहले घूँट पर ही बुझ जाती है!",
+   "captions": [
+    "लेकिन मज़े की बात?",
+    "*प्यास* तो",
+    "पहले घूँट पर ही",
+    "बुझ जाती है!"
+   ],
+   "actions": [
+    {
+     "actor": "aman",
+     "do": "react",
+     "at": 0.05,
+     "args": {
+      "kind": "surprised",
+      "intensity": 0.8,
+      "settle": 22
+     }
+    }
+   ],
+   "camera": {
+    "shot": "reaction",
+    "subject": "aman",
+    "az": 14,
+    "dist": 0.85,
+    "lens": 50,
+    "move": "push_in_fast",
+    "keys": 6
+   },
+   "sfx": [
+    {
+     "kind": "impact",
+     "at": 0.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s08_payoff",
+   "beat": "payoff",
+   "actions": [
+    {
+     "actor": "aman",
+     "do": "react",
+     "at": 0.05,
+     "args": {
+      "kind": "laugh",
+      "intensity": 0.7
+     }
+    }
+   ],
+   "expressions": [
+    {
+     "actor": "aman",
+     "face": "happy",
+     "at": 2.3,
+     "amount": 0.8
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "subject": "aman",
+    "az": -22,
+    "dist": 1.0,
+    "h": "aim+0.22",
+    "aim": "chest",
+    "lens": 35,
+    "move": "pull_out"
+   },
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.05,
+     "gain": 0.55
+    }
+   ]
+  }
+ ]
+}

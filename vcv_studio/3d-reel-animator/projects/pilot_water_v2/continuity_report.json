@@ -1,0 +1,28 @@
+{
+ "characters": {
+  "aman": {
+   "asset": "aman",
+   "outfit_override": "{}"
+  }
+ },
+ "props": {
+  "glass": {
+   "teleports": []
+  }
+ },
+ "feet": {
+  "aman": {
+   "slide_frames": 0,
+   "float_frames": 0,
+   "sink_frames": 0,
+   "examples": {
+    "slide": [],
+    "float": [],
+    "sink": []
+   }
+  }
+ },
+ "camera": [],
+ "issues": [],
+ "summary": "OK"
+}

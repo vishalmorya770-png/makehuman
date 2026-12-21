@@ -1,0 +1,49 @@
+{
+ "id": "kabir",
+ "name": "Kabir",
+ "role": "child (~10)",
+ "description": "Indian boy ~10, short black hair, red tee, blue jeans, white sneakers",
+ "voice": "kabir",
+ "body": {
+  "gender": 1.0,
+  "age": 10,
+  "races": {
+   "caucasian": 0.45,
+   "asian": 0.22,
+   "african": 0.33
+  },
+  "muscle": 0.5,
+  "weight": 0.45,
+  "height": 0.5,
+  "proportions": 0.6
+ },
+ "skin": {
+  "tone": [
+   0.35,
+   0.19,
+   0.11
+  ],
+  "lip": [
+   0.3,
+   0.11,
+   0.09
+  ],
+  "beard": 0.0
+ },
+ "hair": {
+  "style": "short_side",
+  "melanin": 0.99,
+  "count": 70000,
+  "brow_thickness": 0.0036,
+  "brow_count": 1300,
+  "brow_melanin": 0.99,
+  "brow_redness": 0.05
+ },
+ "outfit": {
+  "top": "#c8322b",
+  "sleeves": "short",
+  "pants": "#2d4a78",
+  "pants_kind": "denim",
+  "shoes": "#ededeb"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "s05_shear:cyl.shear": [
+  0.5,
+  0.5
+ ],
+ "s17_keypin:cyl.keypin2": [
+  0.5,
+  0.5
+ ],
+ "s18_driver:cyl.driver3": [
+  0.5,
+  0.5
+ ],
+ "s19_spring:cyl.spring4": [
+  0.5,
+  0.5
+ ]
+}
