@@ -243,6 +243,9 @@ def run(sb_path, quality=None, engine=None, stills=False):
         D.shot(sc['id'], t['f0'], max(t['f0'] + 1, t['f1']), shot, subject=sj, **c)
     rep = D.report(os.path.join(d, 'shotlist.json'))
     core.smooth_all()
+    if P.get('alive', True):           # Blender F-curve Noise/Generator modifiers: moving holds, eye micro-moves, breathing
+        for A in actors.values():
+            A.alive(1, END, P.get('alive_amount', 1.0))
 
     # --- 2D anchors for post labels
     anchors = {}

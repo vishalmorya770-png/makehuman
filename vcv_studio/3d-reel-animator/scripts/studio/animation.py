@@ -100,6 +100,8 @@ class Actor:
         self.carry = {'L': None, 'R': None}
         self.events = []        # (frame, action) log for the continuity checker / storyboard report
         self.mouth_local = self._measure_mouth()
+        self.sh_rest = {sd: getattr(R, 'sh_' + sd).location.copy() for sd in 'LR'}
+        self.clav = self._clavicle_axes()
         R.root.rotation_mode = 'XYZ'
         for p in ('spine', 'neck', 'head', 'hip_L', 'hip_R', 'knee_L', 'knee_R', 'foot_L', 'foot_R', 'hand_L', 'hand_R', 'eye_L', 'eye_R'):
             getattr(R, p).rotation_mode = 'XYZ'
@@ -287,9 +289,69 @@ class Actor:
                 self.k('eye_' + s, f + max(2, dur // 3), rot=(pitch * 0.25, 0, yaw * 0.25))
 
     # ------------------------------------------------------------ arms
-    def arm(self, f, side, upper, fore, hand=(0, 0, 0)):
+    def arm(self, f, side, upper, fore, hand=(0, 0, 0), shrug=0.0):
+        """pose an arm by directions (torso frame). The shoulder girdle follows on its own: when the upper arm
+        rises above ~45 deg the shoulder lifts (up to ~3 cm) and comes forward a little, as a real clavicle does.
+        shrug adds extra lift (metres)."""
         import kit
         kit.pose_arm(self.R, side, f, upper, fore, hand)
+        u = Vector(upper).normalized()
+        t = min(1.0, max(0.0, (u.z + 0.45) / 1.05)); e = t * t * (3 - 2 * t)
+        self.shoulder(f, side, 0.03 * e + shrug, 0.012 * e * max(0.0, -u.y))
+
+    def _clavicle_axes(self):
+        """per side: (pose bone, local rotation axis that lifts the bone tip, bone length) for the MakeHuman clavicle"""
+        out = {}
+        if not self.rig:
+            return out
+        for sd in 'LR':
+            pb = self.rig.pose.bones.get('clavicle.' + self.side_mh[sd])
+            if not pb:
+                continue
+            b = pb.bone; d = (b.tail_local - b.head_local)
+            ax = d.normalized().cross(Vector((0, 0, 1)))
+            if ax.length < 1e-6:
+                continue
+            ax_local = (b.matrix_local.to_3x3().inverted() @ ax).normalized()
+            out[sd] = (pb, ax_local, d.length)
+        return out
+
+    def shoulder(self, f, side, up=0.0, fwd=0.0):
+        """lift / bring forward the shoulder: moves the arm pivot and rotates the clavicle so the trapezius rises
+        with it (no stretched seam at the shoulder)"""
+        ob = getattr(self.R, 'sh_' + side)
+        ob.location = self.sh_rest[side] + Vector((0, -fwd, up)); ob.keyframe_insert('location', frame=f)
+        c = self.clav.get(side)
+        if c:
+            pb, ax, ln = c
+            pb.rotation_mode = 'QUATERNION'
+            pb.rotation_quaternion = Quaternion(ax, math.atan2(up, ln)); pb.keyframe_insert('rotation_quaternion', frame=f)
+
+    def alive(self, f0, f1, amount=1.0):
+        """Blender F-curve modifiers for a body that is never frozen: Noise on the chest, neck and head rotation
+        (a 'moving hold': ~0.5-1 deg slow drift), fine fast Noise on the eyes (micro-saccades), and a Generator-style
+        sine on the shoulders for breathing (2-3 mm rise every ~3.6 s). Modifiers add on top of the keys, so every
+        action stays as keyed. Restricted to [f0, f1] with soft blend in/out."""
+        rng = self.rng
+        def noise(ob, path, idx, strength_deg, scale, depth=0):
+            fc = core.ensure_fcurve(ob, path, idx)
+            if fc is None:
+                return
+            m = fc.modifiers.new('NOISE'); m.strength = strength_deg * D2R * amount; m.scale = scale
+            m.phase = rng.uniform(0, 100); m.depth = depth
+            m.use_restricted_range = True; m.frame_start = f0; m.frame_end = f1; m.blend_in = 10; m.blend_out = 10
+        for pv, st, sc in (('spine', 0.9, 70), ('neck', 0.8, 55), ('head', 1.4, 40)):
+            ob = getattr(self.R, pv)
+            for i in range(3):
+                noise(ob, 'rotation_euler', i, st * (0.5 if i == 1 else 1.0), sc * rng.uniform(0.8, 1.25), 1)
+        for sd in 'LR':
+            noise(getattr(self.R, 'eye_' + sd), 'rotation_euler', 2, 1.2, 9, 0)
+            noise(getattr(self.R, 'eye_' + sd), 'rotation_euler', 0, 0.6, 11, 0)
+            fc = core.ensure_fcurve(getattr(self.R, 'sh_' + sd), 'location', 2)
+            if fc is not None:                                  # breathing: shoulders rise a little on the in-breath
+                m = fc.modifiers.new('FNGENERATOR'); m.function_type = 'SIN'; m.use_additive = True
+                m.amplitude = 0.0025 * amount; m.phase_multiplier = 2 * math.pi / (3.6 * FPS); m.phase_offset = 0.0
+                m.use_restricted_range = True; m.frame_start = f0; m.frame_end = f1; m.blend_in = 10; m.blend_out = 10
 
     def arms_rest(self, f, side='LR', relax=1.0):
         """relaxed hanging arms: upper arm close to the body and a little back, soft elbow, fingers half curled
@@ -711,6 +773,8 @@ class Actor:
             other = 'L' if side == 'R' else 'R'; so = -sg
             self.arm(f + 6, other, (so * 0.6, -0.2, -0.75), (so * 0.9, -0.6, 0.3), (0, 0, -40 * so))
             self.k('head', f + 6, rot=(0, 12, 0)); self.k('head', f + dur, rot=(0, 0, 0))
+            for sd in 'LR':                    # the shrug is in the shoulders: both rise, hold, drop
+                self.shoulder(f + 9, sd, 0.05, 0.01); self.shoulder(f + dur - 2, sd, 0.042, 0.008)
             self.arms_rest(f + dur + 8, other)
         if kind == 'scratch_head':
             self.k('head', f + 8, rot=(-8, 10, 8))

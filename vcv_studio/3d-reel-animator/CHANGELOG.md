@@ -92,3 +92,15 @@ Changed:
   Head moves come every 1.6–3.2 s instead of 1.2–2.6 s, which is calmer.
 - Natural hands: the finger curl cascades from the index (least) to the pinky (most).
 - `projects/taala_shear_line_v2/storyboard.json` uses `present` (scene rebuilt, frames not re-rendered).
+
+## v3.4: Blender animation tools: shoulders, moving holds, breathing (21 Dec 2026)
+- **Auto shoulder (clavicle)**: `Actor.arm` lifts the shoulder up to ~3 cm and brings it forward a little when the upper
+  arm rises above ~45°. It moves the arm pivot and rotates the MakeHuman `clavicle` bone together, so the trapezius rises
+  with it and there is no seam. `Actor.shoulder(f, side, up, fwd)` does this by hand. The `shrug` gesture now really shrugs:
+  both shoulders rise about 5 cm.
+- **Moving holds** (`Actor.alive`, run by the executor for every actor): Blender F-curve **Noise** modifiers on the
+  chest, neck and head (0.5–1.4°, slow), fine fast noise on the eyes (micro-saccades), and a **Generator** sine on the
+  shoulders for breathing (2.5 mm every 3.6 s). Modifiers add on top of the keys, so all actions stay exactly as keyed.
+  The character is never frozen like a statue. Storyboard `project.alive: false` turns it off; `alive_amount` scales it.
+- `core.ensure_fcurve(ob, path, idx)`.
+- Motion blur: already on in `standard` and `high` quality (shutter 0.4); `preview` and `proxy` stay sharp so they render fast.

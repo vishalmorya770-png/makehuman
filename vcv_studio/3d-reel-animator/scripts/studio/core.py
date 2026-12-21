@@ -151,6 +151,21 @@ def set_interp(ob, interp='BEZIER', paths=None):
             kp.interpolation = interp
 
 
+def ensure_fcurve(ob, path, idx):
+    """the fcurve for ob.path[idx]; keys the current value at frame 1 first when the channel is not animated yet"""
+    for fc in fcurves(ob):
+        if fc.data_path == path and fc.array_index == idx:
+            return fc
+    try:
+        ob.keyframe_insert(path, index=idx, frame=1)
+    except Exception:
+        return None
+    for fc in fcurves(ob):
+        if fc.data_path == path and fc.array_index == idx:
+            return fc
+    return None
+
+
 def smooth_all():
     """auto-clamped bezier everywhere except visibility (constant)."""
     for o in list(bpy.data.objects) + [m for m in bpy.data.shape_keys]:
