@@ -82,7 +82,6 @@ def main():
                               '--db', str(vo.get('db', -38)), '--min', str(vo.get('min', 0.18)), '--lead', str(vo.get('lead', 0.3))], 'import_voiceover')
             else:
                 run(P, step, [PY, os.path.join(HERE, 'voice2.py'), P], 'voice2', cwd=HERE)
-            run(P, step, [PY, os.path.join(HERE, 'lipsync_visemes.py'), P], 'lipsync_visemes')   # mouth shapes (Rhubarb)
             run(P, step, [PY, os.path.join(st, 'storyboard.py'), 'timeline', SB], 'timeline')
             need(P, step, 'script.json', 'narration.wav', 'timing.json', 'lipsync.json', 'timeline.json')
         elif step == 'build':

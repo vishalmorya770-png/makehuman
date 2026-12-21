@@ -90,6 +90,7 @@ def load(name='Aman', loc=(0, 0, 0), facing_deg=0, seated=False, scale=1.0, blen
     colsrc = dst.collections[0]
     col = bpy.data.collections.new(name)
     bpy.context.scene.collection.children.link(col)
+    name = col.name          # 'Aman.001' when two characters share a display name (e.g. aman + aman_toon)
     for o in list(colsrc.objects):
         colsrc.objects.unlink(o); col.objects.link(o)
         o.name = name + '_' + o.name[3:] if o.name.startswith('AR_') else name + '_' + o.name

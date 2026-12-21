@@ -17,6 +17,10 @@
     "id": "aman",
     "hip": 0.942
    },
+   "aman_toon": {
+    "id": "aman_toon",
+    "hip": 0.942
+   },
    "kabir": {
     "id": "kabir",
     "hip": 0.695
@@ -46,9 +50,9 @@
   "info": {
    "characters": [
     "aman",
+    "aman_toon",
     "kabir",
-    "meera",
-    "priya"
+    "meera"
    ]
   }
  },
@@ -110,10 +114,10 @@
  },
  {
   "id": "C1",
-  "name": "facial animation: expressions, blink, lipsync drive real shape keys",
+  "name": "facial animation: expressions and blink drive real shape keys; present keeps the mouth closed",
   "result": "PASS",
   "info": {
-   "expressions": 17,
+   "expressions": 23,
    "shape_keys": 13
   }
  },
@@ -239,9 +243,9 @@
     [
      "pov",
      [
-      -0.92,
+      -1.31,
       0.5,
-      0.14
+      0.11
      ]
     ]
    ],

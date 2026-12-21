@@ -1,18 +1,18 @@
-# Automated test results (2026-12-19 12:13)
+# Automated test results (2026-12-21 02:58)
 
 {'PASS': 20, 'FAIL': 0, 'ERROR': 0, 'SKIP': 1}
 
 | id | test | result | details |
 |---|---|---|---|
 | A1 | existing Aman asset (v1 kit API, assets/aman_real.blend) still loads | **PASS** | {"objects": 50, "hip_height": 0.942} |
-| A2 | all character assets load through the cast system (identity stored on the root) | **PASS** | {"aman": {"id": "aman", "hip": 0.942}, "kabir": {"id": "kabir", "hip": 0.695}, "meera": {"id": "meera", "hip": 0.798}, "priya": {"id": "priya", "hip": 0.817}, "ramesh": {"id": "ramesh", "hip": 0.908}, "vikram": {"id": "vikram", "hip": 0.986}} |
-| A3 | multiple characters in one scene | **PASS** | {"characters": ["aman", "kabir", "meera", "priya"]} |
+| A2 | all character assets load through the cast system (identity stored on the root) | **PASS** | {"aman": {"id": "aman", "hip": 0.942}, "aman_toon": {"id": "aman_toon", "hip": 0.942}, "kabir": {"id": "kabir", "hip": 0.695}, "meera": {"id": "meera", "hip": 0.798}, "priya": {"id": "priya", "hip": 0.817}, "ramesh": {"id": "ramesh", "hip": 0.908}, "vikram": {"id": "vikram", "hip": 0.986}} |
+| A3 | multiple characters in one scene | **PASS** | {"characters": ["aman", "aman_toon", "kabir", "meera"]} |
 | B1 | walk: feet on the floor, no float, no sliding while planted, root moves | **PASS** | {"frames": 66, "travel_m": 2.0, "min_ankle": 0.073, "max_lowest_ankle": 0.114, "continuity": {"slide_frames": 34, "float_frames": 0, "sink_frames": 0, "examples": {"slide": [[2, "L", 0.024], [2, "R", 0.029], [3, "L", 0.016], [3, "R", 0.034], [4, "R", 0.038]], "float": [], "sink": []}}} |
 | B2 | action library runs (run, turn, sit, stand_up, jump, fall, point, gestures, reactions) | **PASS** | {"frames": 827, "events": 33} |
-| C1 | facial animation: expressions, blink, lipsync drive real shape keys | **PASS** | {"expressions": 17, "shape_keys": 13} |
+| C1 | facial animation: expressions and blink drive real shape keys; present keeps the mouth closed | **PASS** | {"expressions": 23, "shape_keys": 13} |
 | D1 | every environment builds (geometry, materials, spots, camera bounds) | **PASS** | {"bathroom": {"objects": 45, "materials": 13, "spots": 3, "light": "indoor_cool"}, "bedroom": {"objects": 160, "materials": 27, "spots": 4, "light": "indoor_warm"}, "car_interior": {"objects": 15, "materials": 9, "spots": 2, "light": "daylight"}, "desert": {"objects": 70, "materials": 11, "spots": 4 |
 | E1 | object interaction: grab -> carried glass follows the hand -> drink -> release on the table | **PASS** | {"glass_to_hand_m": 0.088, "rest_z": 0.92} |
-| F1 | camera director: every shot type keeps the subject in frame, cameras inside the room | **PASS** | {"shot_types": 17, "outside": [["pov", [-0.92, 0.5, 0.14]]], "issues": []} |
+| F1 | camera director: every shot type keeps the subject in frame, cameras inside the room | **PASS** | {"shot_types": 17, "outside": [["pov", [-1.31, 0.5, 0.11]]], "issues": []} |
 | G1 | lighting presets and PBR material library | **PASS** | {"presets": ["daylight", "desert", "sunset", "sunrise", "indoor_warm", "indoor_cool", "hospital", "night", "dramatic", "emergency", "diagram"], "materials": 38} |
 | H1 | educational VFX: x-ray swap, illustrative organs, flow, fill, ring, arrow, cutaway, exploded, puff | **PASS** | {"organs": 10, "flow_particles": 10} |
 | I1 | Hindi narration: Kokoro voice bank produces speech (48 kHz, not silent) - voices.json presets | **PASS** | {"seconds": 1.88, "rms": 0.175, "presets": ["ananya", "meera", "kavya", "sunita", "arjun", "rohan", "kabir", "dada", "bhairav"]} |

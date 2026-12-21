@@ -1,6 +1,6 @@
 """Outdoor / true-story kit (adds to kit.py): sky + sun, displaced rock cliffs, valley with trees, ropes,
-HUD graphics inside the 3D scene (dashed measuring lines, labels, rings), hologram cutaway set, camera shake,
-lip sync from lipsync.json. The character is kit.aman() (the skill has only one).
+HUD graphics inside the 3D scene (dashed measuring lines, labels, rings), hologram cutaway set, camera shake.
+The character is kit.aman() (the skill has only one).
 Use:  from kit import *; from kit_outdoor import *"""
 import bpy, math, random
 from mathutils import Vector
@@ -230,16 +230,6 @@ def shake(cam, f0, f1, strength=0.08, scale=2.5):
         if fc.data_path != 'location': continue
         n = fc.modifiers.new('NOISE'); n.strength = strength; n.scale = scale; n.phase = fc.array_index * 7.3 + f0
         n.use_restricted_range = True; n.frame_start = f0; n.frame_end = f1; n.blend_in = 3; n.blend_out = 8
-
-
-# ---------- lip sync ----------
-def lipsync(R, LS, line_index, gain=1.0):
-    """mouth follows the voice: shows the open mouth while the line plays and scales it with loudness"""
-    import aman_real
-    L = LS[str(line_index)]; f0 = L['start_frame']; vals = L['open']
-    for i in range(0, len(vals), 2):
-        aman_real.mouth_amount(R, f0 + i, min(1.0, vals[i] * gain))
-    aman_real.mouth_amount(R, f0 + len(vals) + 1, 0.0)
 
 
 # ---------- hologram cutaway ----------

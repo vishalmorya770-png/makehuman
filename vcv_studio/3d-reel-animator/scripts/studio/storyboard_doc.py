@@ -23,7 +23,7 @@ def visual(sc, kinds={}):
     if a: out.append(a)
     for x in sc.get('actions', []):
         g = x.get('args', {})
-        if x['do'] == 'lipsync': out.append('Aman speaks (lip-sync)')
+        if x['do'] in ('present', 'lipsync', 'talk'): out.append('Aman presents while the narrator speaks')
         elif x['do'] in ('point', 'look'): out.append(f"Aman {x['do']}s at {g.get('target', 'off-screen')}")
         elif x['do'] == 'gesture': out.append(f"Aman gestures ({g.get('kind')})")
         elif x['do'] == 'react': out.append(f"Aman reacts ({g.get('kind')})")

@@ -35,7 +35,7 @@ so cuts never drift from the narration.
 
 Pipeline (`scripts/pipeline.py`, or the Windows .bat launchers, or `dashboard.bat`):
 `new` (10-part skeleton) -> write the script (script-making skill, verified facts) -> `validate` -> `voice` (Kokoro
-voice bank or Vishal's clone, `timing.json`, `lipsync.json`, `timeline.json`) -> `build` (Blender: executor) -> `stills`
+voice bank or Vishal's clone, `timing.json`, `lipsync.json` (loudness envelope only), `timeline.json`) -> `build` (Blender: executor) -> `stills`
 (two frames per shot -> `stills_sheet.jpg`: LOOK at it and fix before rendering) -> `render` (resumable, real ETA)
 -> `post` (captions at 70 %, overlays, SFX, music, -14 LUFS) -> `finish` (final.mp4, checked with ffprobe for 1080x1920,
 30 fps, H.264+AAC) -> `qa` (reference_match: side-by-side pairs + metrics + EMPTY human-review column).
@@ -44,7 +44,7 @@ Studio modules (`scripts/studio/`):
 | module | gives |
 |---|---|
 | `cast.character(id, loc, facing)` | aman, priya, ramesh (66, grey), kabir (boy 10), meera (45), vikram (35, uniform); identity in `config/characters/*.json`, prebuilt .blend in `assets/characters/`. New character = new json + `build_characters.bat` (MakeHuman CC0 data, age 8-90) |
-| `animation.Actor(R)` | idle, walk/run (stride from leg length, no sliding), turn, sit/stand_up, jump, fall, lie_flat, point, gestures (explain, count, shrug, wave, scratch_head, facepalm, stop), grab/attach/release, drink (rim solved to the real lips), eat, open_door, press, react (surprised, shock, fear, angry, confused, sad, laugh, happy, thinking) with settle, 17 face presets, blinks, talk, lipsync, look, reach (2-bone IK), fingers |
+| `animation.Actor(R)` | idle, walk/run (stride from leg length, no sliding), turn, sit/stand_up, jump, fall, lie_flat, point, present (narrator-driven body language: nods, brows, hand beats, closed mouth), beat, gestures (explain, present, emphasis, count, shrug, wave, thumbs_up, think_chin, scratch_head, facepalm, stop) with anticipation/overshoot/wrist drag, grab/attach/release, drink (rim solved to the real lips), eat, open_door, press, react (surprised, shock, fear, angry, confused, sad, laugh, happy, thinking) with settle, 23 face presets (pop + settle), blinks, look (eyes lead the head), reach (2-bone IK), fingers |
 | `environments.build(name)` | bedroom, bathroom, kitchen, restaurant, elevator, prison, desert, street, hospital, laboratory, office, living_room, landscape, road, car_interior, diagram_void; each with spots, props, bounds, camera anchors, default light |
 | `props.make(kind, ...)` | about 50 props with interaction points (`.grip`, `.rim`, door hinge ...); `import_asset` for .blend/.glb/.fbx/.obj |
 | `materials.get(name)` | procedural PBR: skin-safe paints, wood, tiles, concrete, metal, glass, water, plastic, ceramic, fabric, leather, sand, asphalt, grass, rubber, food, organic, screens |
@@ -450,7 +450,8 @@ You can't hear them: the person picks by ear. Measured median pitch is given so 
 - Narrator for Mode C: bhairav at `speed` ~1.1-1.15 (the references are fast). Characters: speed 1.0-1.05.
 - `script.json` lines take `"voice"`, `"text"` (Devanagari, for the voice), `"caps"` (any script, for the screen),
   optional `"speed"`, `"gap"`, `"vol"`. `voice2.py <proj>` writes `narration.wav` (48 kHz), `timing.json` and
-  `lipsync.json` (per-frame mouth openness for every line; `lipsync(R, LS, line_index)` keys a character's mouth).
+  `lipsync.json` (per-frame loudness for every line; used only to time `present` body language. **No lip-sync:** the
+  narrator speaks the whole video and characters keep their mouths closed).
 - New voice: add an entry to voices.json (blend 1-3 Kokoro voices, pitch -6..+4 st), run `voicebank.py OUT NAME "text"`,
   measure F0, and let the person listen before using it. Heavier narrator: pitch -6.5, speed 0.9. Their own recording
   always beats these: replace narration.wav and keep the caption timing, or use his cloned voice (1f).
@@ -546,7 +547,7 @@ The skill has **one** character, made so he fits any video. Sheet: `/mnt/project
   `'xray_red'` (the problem), `'xray_green'` (the fix). Other outfits: `colors={'shirt': '#1f3a5f', 'pants': '#222'}`.
 - Face: shape keys (blink, eye_wide, eye_slit, brow_up, brow_down, brow_inner, smile, open, sad, press, sneer, lift).
   `expression(R, kind, frame)` with neutral | happy | talk | surprised | worried | angry | eyes_closed;
-  `blink(R, frame)`, `mouth(R, frame, 'smile'|'open')`, `lipsync(...)` from kit_outdoor (drives `open`).
+  `blink(R, frame)`, `mouth(R, frame, 'smile'|'open')` (no lip-sync: the narrator speaks).
 - Hair, brows and lashes are curves bound to the head (Deform Curves on Surface), so they follow every head turn.
 - Costs: a scene build takes ~75 s here; hair adds render time. For crowds, re-colour Aman; don't add new characters
   unless Vishal asks.
@@ -627,7 +628,7 @@ The skill has **one** character, made so he fits any video. Sheet: `/mnt/project
   `draw_on(curve, f0, f1)` (bevel factor draw-on).
 - HUD: `face_cam(ob, cam)`, `label(name, text, loc, size, cam, color)`, `dashed_line(name, p0, p1, dash, gap, ...)`,
   `ring(name, loc, r, cam, color)`, `pulse(ob, f0, f1)`, `pop_in(ob, f)`, `visible_between(ob, f0, f1)`.
-- Motion: `shake(cam, f0, f1, strength, scale)` (noise modifier with a frame range), `lipsync(R, LS, line_index, gain)`.
+- Motion: `shake(cam, f0, f1, strength, scale)` (noise modifier with a frame range).
 - Hologram: `holo_figure(name, loc, material)` (the character is `kit.aman`).
 - `make_post.py` Mode C extras: `overlays` pill (text, dot colour, t0, t1, y, size) and big (counter text, colour),
   `flash` (colour, alpha, duration), `music: "tense"` with `music_lift`, `loudness` -13 LUFS default.

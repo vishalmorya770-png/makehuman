@@ -103,8 +103,20 @@ def run(sb_path, quality=None, engine=None, stills=False):
         elif do == 'lie_flat': A.lie_flat(f, dur=g.get('dur', 30))
         elif do == 'open_door': A.open_door(f, props[g['prop']], g.get('side', 'R'), g.get('angle', 85))
         elif do == 'press': A.press(f, point_of(g['target'], f), g.get('side', 'R'))
-        elif do == 'talk': A.talk(f, f + int(g.get('dur', 2.0) * fps), g.get('energy', 0.8))
-        elif do == 'lipsync': A.lipsync(json.load(open(os.path.join(d, 'lipsync.json'))), str(g['line']), g.get('offset', 0))
+        elif do in ('present', 'lipsync', 'talk'):
+            # The narrator does all the talking: characters never lip-sync. 'present' = body language that follows
+            # the narration (nods, brows, hand beats, closed mouth). 'lipsync'/'talk' in old storyboards mean the same.
+            busy = {'gesture', 'mocap', 'point', 'grab', 'drink', 'eat', 'press', 'open_door', 'react'}
+            own = [b for b in sc.get('actions', []) if b.get('actor') == a['actor'] and b['do'] in busy]
+            hands = g.get('hands', not own)
+            env, f0, f1 = None, f, f + int(g.get('dur', 2.0) * fps)
+            if g.get('line') is not None and os.path.exists(os.path.join(d, 'lipsync.json')):
+                LS = json.load(open(os.path.join(d, 'lipsync.json'))); LS = LS.get('lines', LS)
+                ln = LS.get(str(g['line']))
+                if ln:
+                    f0 = ln.get('start_frame', f) + g.get('offset', 0); env = ln.get('open')
+                    f1 = ln.get('end_frame', f0 + len(env or []))
+            A.present(f0, f1, env, g.get('energy', 1.0), hands, g.get('face', 'explaining'))
         elif do == 'pose': A.k(g['pivot'], f, rot=tuple(g['rot']))
         elif do == 'arms_rest': A.arms_rest(f, g.get('side', 'LR'))
         elif do == 'mocap': A.mocap(f, g['clip'], g.get('amount', 1.0), int(g['dur'] * fps) if g.get('dur') else None,

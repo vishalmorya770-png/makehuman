@@ -85,7 +85,7 @@ def _():
     return {'frames': f, 'events': len(A.events)}
 
 
-@test('C1', 'facial animation: expressions, blink, lipsync drive real shape keys')
+@test('C1', 'facial animation: expressions and blink drive real shape keys; present keeps the mouth closed')
 def _():
     fresh(); Rg = cast.character('aman'); A = Actor(Rg, 3)
     from studio.animation import FACES, FACE_KEYS
@@ -95,10 +95,15 @@ def _():
     miss = [k for k in FACE_KEYS if k not in keys]
     assert not miss, f'missing face shape keys {miss}'
     for i, k in enumerate(FACES): A.face(1 + i * 6, k)
-    A.blink(200); A.lipsync({'0': {'start_frame': 220, 'open': [0, .5, 1, .3, 0, .8]}}, '0')
+    A.blink(200); A.present(220, 300, [0, .5, 1, .3, 0, .8] * 12)
     bpy.context.scene.frame_set(203)
     v = [ob.data.shape_keys.key_blocks['blink'].value for ob in Rg.face_objs if ob.data.shape_keys and 'blink' in ob.data.shape_keys.key_blocks]
     assert v and max(v) > 0.5, f'blink value {v}'
+    op = []
+    for fr in range(228, 300, 4):
+        bpy.context.scene.frame_set(fr)
+        op += [ob.data.shape_keys.key_blocks['open'].value for ob in Rg.face_objs if ob.data.shape_keys and 'open' in ob.data.shape_keys.key_blocks]
+    assert op and max(op) < 0.05, f'mouth moved while presenting {max(op)}'
     return {'expressions': len(FACES), 'shape_keys': len(keys)}
 
 

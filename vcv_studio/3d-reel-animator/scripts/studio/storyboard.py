@@ -17,7 +17,7 @@ ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 CONFIG = os.path.join(ROOT, 'config')
 
 ACTIONS = {'idle', 'walk', 'run', 'turn', 'sit', 'stand_up', 'jump', 'fall', 'lie_flat', 'point', 'gesture', 'grab', 'release',
-           'drink', 'eat', 'open_door', 'press', 'react', 'look', 'blink', 'talk', 'lipsync', 'place', 'arms_rest', 'pose', 'mocap'}
+           'drink', 'eat', 'open_door', 'press', 'react', 'look', 'blink', 'present', 'place', 'arms_rest', 'pose', 'mocap'}
 FACES = {'neutral', 'happy', 'smile', 'laugh', 'talk', 'surprised', 'shock', 'fear', 'worried', 'sad', 'angry', 'confused',
          'disgust', 'determined', 'thinking', 'eyes_closed', 'drink'}
 ENVIRONMENTS = {'bedroom', 'bathroom', 'kitchen', 'restaurant', 'elevator', 'prison', 'desert', 'street', 'hospital', 'laboratory',
@@ -82,7 +82,9 @@ def validate(sb, strict_beats=False):
             E.append(f'{sid}: the first scene must carry narration (the hook)')
         for a in s.get('actions', []):
             if a['actor'] not in cast: E.append(f'{sid}: action actor "{a["actor"]}" not in cast')
-            if a['do'] not in ACTIONS: E.append(f'{sid}: unknown action "{a["do"]}" (have: {sorted(ACTIONS)})')
+            if a['do'] in ('lipsync', 'talk'):
+                W.append(f'{sid}: "{a["do"]}" is gone (the narrator speaks, no lip-sync): played as "present"')
+            elif a['do'] not in ACTIONS: E.append(f'{sid}: unknown action "{a["do"]}" (have: {sorted(ACTIONS)})')
             pr = a.get('args', {}).get('prop')
             if pr and pr not in props: E.append(f'{sid}: action uses prop "{pr}" not declared in props')
         for x in s.get('expressions', []):

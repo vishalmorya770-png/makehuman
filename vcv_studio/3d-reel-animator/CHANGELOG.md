@@ -65,3 +65,30 @@ See `VISHALCARTOONVERSE_CHANGELOG.md` (the original changelog, kept as it was).
   surprised, point) from the free CMU database (credit in `assets/mocap/CREDITS.txt`).
 - `scripts/render_range.py`: render chosen frame ranges of a scene (re-render only the shots that changed).
 - `projects/taala_shear_line_v2`: the lock video with the new Aman (mocap explain/wave in s07, s29, s30).
+
+## v3.3: narrator-only, better gestures and expressions (21 Dec 2026)
+Removed:
+- **Lip-sync is gone.** The narrator speaks for the whole video, so characters never move their lips. Deleted
+  `studio/visemes.py`, `scripts/lipsync_visemes.py`, `scripts/get_rhubarb.py` (Rhubarb), `Actor.talk`, `Actor.lipsync`,
+  `kit_outdoor.lipsync` and the Rhubarb step of the voice stage. `lipsync.json` is still written by the voice tools, but
+  it is now only a loudness envelope used to time body language. In old storyboards, `lipsync` / `talk` actions
+  play as `present`, and the validator warns about them.
+Added:
+- **`present` action** (`Actor.present`): body language while the narrator speaks. The head nods on loud words (a small
+  lift first), the brows lift on every other accent, the chest leans in, and hand beats alternate left and right. The
+  mouth stays closed with a soft `explaining` face. `args`: `line` (to follow that narration line) or `dur`, `energy`,
+  `hands` (default: off when the scene already has a gesture, mocap, point, grab and so on), `face`.
+- `Actor.beat`: one conversational hand beat. It has an anticipation dip, then the palm opens and lands on the accent
+  with an overshoot, the wrist trails, the chest turns with the hand and the other hand lifts in sympathy.
+- Gestures `present` (offer toward a thing), `emphasis` (two beats), `thumbs_up`, `think_chin`.
+- Faces `interested`, `curious`, `proud`, `excited`, `impressed`, `smirk`, `explaining`. The talking-mouth `talk` preset
+  is removed.
+Changed:
+- Every gesture now has an anticipation, an overshoot-and-settle, a trailing wrist (fingers up, no drooping hand) and a
+  chest turn into the gesture.
+- `face()` now pops into an expression: it holds the old face, then overshoots about 10 % and settles. It no longer
+  drifts over seconds.
+- Idle: the eyes move first, then the head turns and the eyes re-centre. Bigger head turns sometimes come with a blink.
+  Head moves come every 1.6–3.2 s instead of 1.2–2.6 s, which is calmer.
+- Natural hands: the finger curl cascades from the index (least) to the pinky (most).
+- `projects/taala_shear_line_v2/storyboard.json` uses `present` (scene rebuilt, frames not re-rendered).

@@ -56,10 +56,16 @@ def world_at(ob, f):
 FACE_KEYS = ['blink', 'eye_wide', 'eye_slit', 'brow_up', 'brow_down', 'brow_inner', 'smile', 'open', 'sad', 'press', 'sneer', 'lift']
 FACES = {
     'neutral': {},
-    'happy': {'smile': 1.1, 'eye_slit': 0.35, 'brow_up': 0.2, 'lift': 0.15, 'open': 0.08},
+    'happy': {'smile': 1.1, 'eye_slit': 0.2, 'brow_up': 0.2, 'lift': 0.15, 'open': 0.08},
     'smile': {'smile': 0.7, 'eye_slit': 0.15, 'lift': 0.1},
     'laugh': {'smile': 1.35, 'open': 0.55, 'eye_slit': 0.65, 'lift': 0.35, 'brow_up': 0.25},
-    'talk': {'open': 0.45, 'smile': 0.15},
+    'interested': {'brow_up': 0.35, 'eye_wide': 0.15, 'smile': 0.25, 'lift': 0.08},
+    'curious': {'brow_up': 0.55, 'brow_inner': 0.35, 'eye_wide': 0.3, 'press': 0.15},
+    'proud': {'smile': 0.7, 'eye_slit': 0.08, 'lift': 0.2, 'press': 0.15, 'brow_up': 0.1},
+    'excited': {'smile': 1.0, 'brow_up': 0.65, 'eye_wide': 0.4, 'open': 0.12, 'lift': 0.2},
+    'impressed': {'brow_up': 0.85, 'press': 0.5, 'lift': 0.25, 'eye_wide': 0.2},
+    'smirk': {'smile': 0.45, 'sneer': 0.15, 'eye_slit': 0.2, 'brow_up': 0.1},
+    'explaining': {'smile': 0.3, 'brow_up': 0.2, 'eye_wide': 0.05},
     'surprised': {'brow_up': 1.3, 'eye_wide': 1.0, 'open': 0.7},
     'shock': {'brow_up': 1.5, 'eye_wide': 1.3, 'open': 1.0, 'brow_inner': 0.3},
     'fear': {'brow_inner': 1.4, 'brow_up': 0.7, 'eye_wide': 0.9, 'open': 0.35, 'sad': 0.45},
@@ -157,12 +163,26 @@ class Actor:
 
     # ------------------------------------------------------------ face
     def face(self, f, kind='neutral', amount=1.0, ease=4):
+        """change expression at f: the old face is held until f-ease, the new one arrives with a ~10% overshoot and
+        settles (a face 'pops' into an expression, it does not drift there over seconds). The mouth stays closed
+        unless the preset opens it: the narrator does the talking."""
         vals = FACES.get(kind, {})
+        ease = max(2, int(ease))
         for k in FACE_KEYS:
             if k == 'blink':
                 continue
-            self._sk(k, vals.get(k, 0.0) * amount, f)
+            v0, v1 = self._sk_now(k, f - ease), vals.get(k, 0.0) * amount
+            self._sk(k, v0, f - ease)
+            self._sk(k, v1 + 0.1 * (v1 - v0), f)
+            self._sk(k, v1, f + ease + 2)
         self.events.append((f, 'face:' + kind))
+
+    def _sk_now(self, key, f):
+        for ob in self.R.face_objs:
+            sk = ob.data.shape_keys
+            if sk and key in sk.key_blocks:
+                return _eval(sk, f'key_blocks["{key}"].value', 0, f, sk.key_blocks[key].value)
+        return 0.0
 
     def _sk(self, key, v, f):
         for ob in self.R.face_objs:
@@ -178,63 +198,73 @@ class Actor:
         while f < f1 - 6:
             self.blink(f); f += int(self.rng.uniform(*every) * FPS)
 
-    def talk(self, f0, f1, energy=0.8):
-        """procedural speech mouth (when no lipsync.json): syllable-rate jaw with variation"""
-        f = f0
-        while f < f1:
-            v = self.rng.uniform(0.2, 0.6) * energy
-            self._sk('open', v, f); self._sk('open', v * 0.25, f + 3)
-            f += self.rng.choice((4, 5, 5, 6, 7))
-        self._sk('open', 0.02, f1)
-
-    def lipsync(self, LS, line, offset_frames=0, gain=1.0, body=True):
-        """Mouth from lipsync.json. With 'visemes' (scripts/lipsync_visemes.py, Rhubarb) real mouth shapes are keyed:
-        lips close on M/B/P, round on O/U, teeth on lip for F/V...; otherwise the jaw follows loudness."""
-        d = LS['lines'][line] if isinstance(LS, dict) and 'lines' in LS else LS[line]
-        f0 = d.get('start_frame', 1) + offset_frames
-        if d.get('visemes'):
-            try:
-                from . import visemes as VZ
-            except ImportError:
-                import visemes as VZ
-            cues = [(f + offset_frames, sh) for f, sh in d['visemes']]
-            for k, v in VZ.weights('X').items(): self._sk(k, v, cues[0][0] - 2)
-            for j, (f, sh) in enumerate(cues):
-                nxt = cues[j + 1][0] if j + 1 < len(cues) else f + 6
-                w = VZ.weights(sh, gain)
-                for k, v in w.items(): self._sk(k, v, f)
-                if nxt - f >= 5:                       # long sound: hold the shape instead of drifting to the next
-                    for k, v in w.items(): self._sk(k, v, nxt - 2)
-            if cues[-1][1] != 'X':
-                for k, v in VZ.weights('X').items(): self._sk(k, v, cues[-1][0] + 4)
-            if body:
-                self.talk_body(cues)
-            return
-        for i, v in enumerate(d['open']):
-            if i % 2 == 0:
-                self._sk('open', 0.03 + 0.6 * v * gain, f0 + i)
-
-    def talk_body(self, cues, amount=1.0):
-        """people move while they talk: small head nods on stressed (open) syllables, brows lift on some of them,
-        the head drifts in a slow tilt, the chest leans in a touch. Accents are at least ~0.45 s apart."""
-        acc, last = [], -99
-        for j, (f, sh) in enumerate(cues):
-            gap = f - (cues[j - 1][0] if j else f - 99)
-            if sh in 'DC' and f - last >= 14 and (gap >= 3):
-                acc.append(f); last = f
-        f0, f1 = cues[0][0], cues[-1][0]
+    def present(self, f0, f1, env=None, energy=1.0, hands=True, face='explaining'):
+        """The narrator speaks, the character presents: no lip movement (mouth closed, soft expression), but the
+        body follows the voice. Accents come from the voice loudness (env: per-frame 0..1 starting at f0, e.g. a
+        line's 'open' list in lipsync.json, which is only a loudness envelope now) or, without it, every ~1.2 s.
+        On an accent the head nods, the brows lift on some of them and, with hands=True, a hand makes a beat
+        (alternating hands, the other hand following a little). The chest leans in while presenting."""
         rng = self.rng
-        for i, f in enumerate(acc):
-            h = self.rot_now('head', f - 3)
-            nod = rng.uniform(3, 6) * amount
-            self.k('head', f - 3, rot=h)
-            self.k('head', f + 1, rot=(h[0] + nod, h[1] + rng.uniform(-2.5, 2.5), h[2] + rng.uniform(-3, 3)))
-            self.k('head', f + 7, rot=(h[0] + nod * 0.3, h[1], h[2]))
-            if i % 2 == 0:
-                self._sk('brow_up', 0.0, f - 3); self._sk('brow_up', 0.35 * amount, f + 1); self._sk('brow_up', 0.0, f + 10)
+        acc = []
+        if env:
+            mx = max(env) or 1.0
+            last = -99
+            for i in range(1, len(env) - 1):
+                v = env[i] / mx
+                if v >= 0.55 and env[i] >= env[i - 1] and env[i] >= env[i + 1] and i - last >= 18:
+                    acc.append(f0 + i); last = i
+        if not acc:
+            f = f0 + rng.randint(4, 10)
+            while f < f1 - 8:
+                acc.append(f); f += int(rng.uniform(1.0, 1.5) * FPS)
+        acc = [f for f in acc if f0 <= f <= f1 - 6]
+        self._sk('open', self._sk_now('open', f0), f0); self._sk('open', 0.0, f0 + 3)
+        if face:
+            self.face(f0 + 2, face, 0.9)
         sp = self.rot_now('spine', f0)
-        self.k('spine', f0, rot=sp); self.k('spine', f0 + 10, rot=(sp[0] + 2.5 * amount, sp[1], sp[2]))
-        sp1 = self.rot_now('spine', f1 + 8); self.k('spine', f1 + 8, rot=(sp1[0] - 2.5 * amount, sp1[1], sp1[2]))
+        self.k('spine', f0, rot=sp); self.k('spine', f0 + 12, rot=(sp[0] + 3 * energy, sp[1], sp[2]))
+        side = rng.choice('LR'); lastb = -99
+        for i, f in enumerate(acc):
+            h = self.rot_now('head', f - 4)
+            nod = rng.uniform(3.5, 6.5) * energy
+            tilt = rng.uniform(-4, 4)
+            self.k('head', f - 4, rot=h)
+            self.k('head', f - 1, rot=(h[0] - 1.2 * energy, h[1], h[2]))               # tiny lift before the nod
+            self.k('head', f + 2, rot=(h[0] + nod, h[1] + tilt * 0.5, h[2] + rng.uniform(-3, 3)))
+            self.k('head', f + 9, rot=(h[0] + nod * 0.25, h[1] + tilt, h[2]))
+            if i % 2 == 0:
+                self._sk('brow_up', self._sk_now('brow_up', f - 3), f - 3)
+                self._sk('brow_up', 0.45 * energy, f + 1); self._sk('brow_up', 0.15, f + 12)
+            if hands and f - lastb >= 26 and f + 22 < f1 + 10:
+                self.beat(f - 5, side, energy)
+                lastb = f; side = 'R' if side == 'L' else 'L'
+        e = max(f1, (acc[-1] + 12) if acc else f1)
+        sp1 = self.rot_now('spine', e)
+        self.k('spine', e + 10, rot=(sp1[0] - 3 * energy, sp1[1], sp1[2]))
+        if hands:
+            self.arms_rest(e + 12)
+        self.events.append((f0, 'present'))
+        return e + 12
+
+    def beat(self, f, side='R', energy=1.0):
+        """one conversational hand beat: the forearm lifts (anticipation dip first), the palm opens and turns up,
+        the hand 'lands' on the accent at f+5 with a small overshoot, the wrist trails, then it drifts back down.
+        The shoulders/chest turn a few degrees with the gesture, the other hand lifts in sympathy."""
+        rng = self.rng; sg = -1 if side == 'L' else 1; e = energy
+        ox = rng.uniform(0.12, 0.3); up = rng.uniform(0.0, 0.25)
+        self.arm(f, side, (sg * 0.11, 0.09, -1), (sg * 0.04, -0.3, -1), (8, 0, 0))                          # dip
+        self.arm(f + 5, side, (sg * ox, -0.3, -0.92), (sg * (ox + 0.05), -1.0, up * e), (-26, 0, -35 * sg))  # land (hand x<0 lifts the fingers, x>0 droops)
+        self.arm(f + 8, side, (sg * ox, -0.3, -0.92), (sg * (ox + 0.05), -0.96, up * e - 0.08), (-18, 0, -42 * sg))
+        self.arm(f + 16, side, (sg * (ox - 0.02), -0.26, -0.94), (sg * ox, -0.9, max(up * e - 0.12, -0.05)), (-10, 0, -30 * sg))
+        self.fingers(f, side, 0.35, thumb=0.25); self.fingers(f + 5, side, 0.1, thumb=0.05, spread=0.35)
+        self.fingers(f + 13, side, 0.28, thumb=0.2, spread=0.1)
+        other = 'L' if side == 'R' else 'R'; so = -sg
+        self.arm(f + 8, other, (so * 0.09, 0.0, -1), (so * 0.03, -0.5, -0.9))
+        sp = self.rot_now('spine', f)
+        self.k('spine', f, rot=sp); self.k('spine', f + 6, rot=(sp[0] + 1.5 * e, sp[1], sp[2] + 4 * sg * e))
+        self.k('spine', f + 18, rot=(sp[0], sp[1], sp[2] + 1 * sg))
+        self.events.append((f, 'beat'))
+        return f + 18
 
     def look(self, f, target=None, yaw=None, pitch=None, dur=8, eyes=True):
         """turn head (and neck a little) toward a world point, or by yaw/pitch degrees (character frame)"""
@@ -300,7 +330,8 @@ class Actor:
                 pb = self.rig.pose.bones.get(f'finger{n}-{j}.{ms}')
                 if not pb:
                     continue
-                amt = (thumb if n == 1 else curl) * (55 if j == 1 else 70) * D2R
+                casc = (1.0, 0.78, 0.92, 1.04, 1.15)[n - 1]          # index curls least, pinky most (a real relaxed hand)
+                amt = (thumb if n == 1 else curl * casc) * (55 if j == 1 else 70 - 8 * (j == 3)) * D2R
                 pb.rotation_mode = 'XYZ'
                 pb.rotation_euler = (amt, 0, (spread * (n - 3) * 6 * D2R) if j == 1 else 0)
                 pb.keyframe_insert('rotation_euler', frame=f)
@@ -362,10 +393,17 @@ class Actor:
         if head:
             f = f0 + rng.randint(10, 30)
             while f < f1 - 10:
-                self.k('head', f, rot=(rng.uniform(-3, 4), rng.uniform(-2, 2), rng.uniform(-8, 8)))
-                for s in 'LR':
-                    self.k('eye_' + s, f, rot=(rng.uniform(-3, 3), 0, rng.uniform(-6, 6)))
-                f += int(rng.uniform(1.2, 2.6) * FPS)
+                hx, hz = rng.uniform(-3, 4), rng.uniform(-8, 8)
+                h0 = self.rot_now('head', f - 6)
+                self.k('head', f - 6, rot=h0)
+                self.k('head', f + 4, rot=(hx, rng.uniform(-2, 2), hz))
+                for s in 'LR':                     # eyes get there first, then settle as the head catches up
+                    self.k('eye_' + s, f - 6, rot=(0, 0, 0))
+                    self.k('eye_' + s, f - 3, rot=((hx - h0[0]) * 0.6, 0, (hz - h0[2]) * 0.7))
+                    self.k('eye_' + s, f + 6, rot=(rng.uniform(-1.5, 1.5), 0, rng.uniform(-2, 2)))
+                if abs(hz - h0[2]) > 10 and rng.random() < 0.6:
+                    self.blink(f - 4)              # people blink on bigger head turns
+                f += int(rng.uniform(1.6, 3.2) * FPS)
         self.blinks(f0, f1)
 
     # ------------------------------------------------------------ locomotion
@@ -609,7 +647,9 @@ class Actor:
                 pb.rotation_euler = (0, 0, 0); pb.keyframe_insert('rotation_euler', frame=f)
 
     def gesture(self, f, kind='explain', side='R', dur=20):
-        """talking gestures: explain (open palm), count (raise hand), shrug, wave, facepalm, scratch_head"""
+        """presenter gestures (the narrator talks, the character acts): explain (open palm), present (offer toward a
+        thing), emphasis (two beats), count, shrug, wave, thumbs_up, think_chin, facepalm, scratch_head, stop.
+        Every gesture has an anticipation dip, an overshoot-and-settle, a trailing wrist and a chest turn."""
         sg = -1 if side == 'L' else 1
         P = {
             'explain': [((sg * 0.22, -0.35, -0.9), (sg * 0.18, -1.0, 0.12)), ((sg * 0.3, -0.3, -0.9), (sg * 0.4, -0.95, 0.3)),
@@ -620,10 +660,41 @@ class Actor:
             'scratch_head': [((sg * 0.55, -0.35, 0.75), (-sg * 0.85, 0.3, 0.3))],   # elbow out-up, hand back at the side of the head   # elbow forward-up, hand at the side of the head
             'facepalm': [((sg * 0.25, -0.8, -0.4), (-sg * 0.25, -0.2, 1.0))],
             'stop': [((sg * 0.25, -0.95, -0.2), (sg * 0.05, -1.0, 0.1))],
+            'present': [((sg * 0.3, -0.35, -0.88), (sg * 0.55, -0.85, 0.15))],      # open palm toward the thing
+            'thumbs_up': [((sg * 0.15, -0.3, -0.95), (sg * 0.05, -0.85, 0.5))],          # fist in front of the chest
+            'think_chin': [((sg * 0.12, -0.7, -0.7), (-sg * 0.35, -0.3, 0.9))],
+            'emphasis': [((sg * 0.25, -0.4, -0.85), (sg * 0.15, -0.95, 0.35)), ((sg * 0.25, -0.38, -0.88), (sg * 0.18, -1.0, -0.05))],
         }[kind]
         self.hold(f, ['spine', 'head'])
+        palm_up = kind in ('explain', 'shrug', 'stop', 'present', 'emphasis')
+        rng = self.rng
+        # anticipation: the arm drops/draws back a little before it moves (reads as intent, not a robot)
+        self.arm(f + 2, side, (sg * 0.12, 0.12, -1), (sg * 0.05, -0.25, -1), (10, 0, 0))
+        step = dur // max(1, len(P))
         for i, (u, fo) in enumerate(P):
-            self.arm(f + 6 + i * (dur // max(1, len(P))), side, u, fo, (0, 0, -40 * sg if kind in ('explain', 'shrug', 'stop') else 0))
+            t = f + 6 + i * step + (rng.randint(-1, 1) if i else 0)
+            hand = (-14, 0, -40 * sg) if palm_up else (0, 0, 0)
+            U, FO = Vector(u), Vector(fo)
+            # overshoot past the pose, then settle: the hand arrives with weight; the wrist trails by a few frames
+            self.arm(t, side, tuple(U), tuple(FO + (FO - Vector((sg * 0.04, -0.36, -1))) * 0.08), (hand[0] - 14, hand[1], hand[2] * 0.6))
+            self.arm(t + 4, side, u, fo, hand)
+        # the chest turns into the gesture and the head follows a beat later
+        sp = self.rot_now('spine', f)
+        if kind not in ('scratch_head', 'facepalm'):
+            self.k('spine', f + 8, rot=(sp[0] + 1.5, sp[1], sp[2] + 5 * sg)); self.k('spine', f + dur + 10, rot=sp)
+        if kind == 'present':
+            self.fingers(f + 6, side, 0.05, thumb=0.0, spread=0.7)
+            self.k('head', f + 10, rot=(2, 0, 10 * sg)); self.k('head', f + dur + 6, rot=(0, 0, 0))
+        if kind == 'thumbs_up':
+            self.fingers(f + 6, side, 1.0, thumb=0.0)
+            self.k('head', f + 9, rot=(4, -4 * sg, 0)); self.k('head', f + dur + 6, rot=(0, 0, 0))
+            self.face(f + 6, 'proud', 0.9)
+        if kind == 'think_chin':
+            self.fingers(f + 6, side, 0.6, thumb=0.3)
+            self.k('head', f + 10, rot=(-6, 8 * sg, -6 * sg)); self.k('head', f + dur + 6, rot=(0, 0, 0))
+            self.face(f + 6, 'thinking', 1.0)
+        if kind == 'emphasis':
+            self.k('head', f + 6 + step, rot=(6, 0, 0)); self.k('head', f + 12 + step, rot=(1, 0, 0))
         if kind == 'wave':                     # the forearm swings from the elbow, the hand trails it (overlap)
             u = (sg * 0.85, -0.25, 0.0)
             for i in range(3):
@@ -631,8 +702,8 @@ class Actor:
                 self.arm(f + 14 + i * 8, side, u, (-sg * 0.1, -0.25, 1.0), (0, 0, 14 * sg))
             self.fingers(f + 6, side, 0.05, thumb=0.1)
             self.k('head', f + 8, rot=(0, -4 * sg, 4 * sg))
-        if kind in ('explain', 'count', 'stop'):
-            self.fingers(f + 6, side, 0.15, thumb=0.1)
+        if kind in ('explain', 'count', 'stop', 'present', 'emphasis'):
+            if kind != 'present': self.fingers(f + 6, side, 0.12, thumb=0.08, spread=0.4)
             other = 'L' if side == 'R' else 'R'; so = -sg       # the other hand lifts a little in sympathy
             self.arm(f + 9, other, (so * 0.07, -0.05, -1), (so * 0.02, -0.55, -0.85), (0, 0, 0))
             self.arms_rest(f + dur + 12, other)

@@ -329,7 +329,7 @@
    "actions": [
     {
      "actor": "aman",
-     "do": "lipsync",
+     "do": "present",
      "at": 0,
      "args": {
       "line": "0"
@@ -373,7 +373,7 @@
    "actions": [
     {
      "actor": "aman",
-     "do": "lipsync",
+     "do": "present",
      "at": 0,
      "args": {
       "line": "1"
@@ -624,7 +624,7 @@
    "actions": [
     {
      "actor": "aman",
-     "do": "lipsync",
+     "do": "present",
      "at": 0,
      "args": {
       "line": "6"
@@ -924,7 +924,7 @@
    "actions": [
     {
      "actor": "aman",
-     "do": "lipsync",
+     "do": "present",
      "at": 0,
      "args": {
       "line": "13"
@@ -1610,7 +1610,7 @@
    "actions": [
     {
      "actor": "aman",
-     "do": "lipsync",
+     "do": "present",
      "at": 0,
      "args": {
       "line": "28"
@@ -1669,7 +1669,7 @@
    "actions": [
     {
      "actor": "aman",
-     "do": "lipsync",
+     "do": "present",
      "at": 0,
      "args": {
       "line": "29"

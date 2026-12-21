@@ -7,7 +7,7 @@
    "objects": 50,
    "hip_height": 0.942
   },
-  "sec": 0.9
+  "sec": 0.1
  },
  {
   "id": "A2",
@@ -16,6 +16,10 @@
   "info": {
    "aman": {
     "id": "aman",
+    "hip": 0.942
+   },
+   "aman_toon": {
+    "id": "aman_toon",
     "hip": 0.942
    },
    "kabir": {
@@ -39,7 +43,7 @@
     "hip": 0.986
    }
   },
-  "sec": 5.7
+  "sec": 2.3
  },
  {
   "id": "A3",
@@ -48,9 +52,9 @@
   "info": {
    "characters": [
     "aman",
+    "aman_toon",
     "kabir",
-    "meera",
-    "priya"
+    "meera"
    ]
   },
   "sec": 0.6
@@ -101,7 +105,7 @@
     }
    }
   },
-  "sec": 1.3
+  "sec": 1.2
  },
  {
   "id": "B2",
@@ -111,17 +115,17 @@
    "frames": 827,
    "events": 33
   },
-  "sec": 0.7
+  "sec": 0.5
  },
  {
   "id": "C1",
-  "name": "facial animation: expressions, blink, lipsync drive real shape keys",
+  "name": "facial animation: expressions and blink drive real shape keys; present keeps the mouth closed",
   "result": "PASS",
   "info": {
-   "expressions": 17,
+   "expressions": 23,
    "shape_keys": 13
   },
-  "sec": 0.7
+  "sec": 2.3
  },
  {
   "id": "D1",
@@ -225,7 +229,7 @@
     "light": "daylight"
    }
   },
-  "sec": 2.6
+  "sec": 2.2
  },
  {
   "id": "E1",
@@ -235,7 +239,7 @@
    "glass_to_hand_m": 0.088,
    "rest_z": 0.92
   },
-  "sec": 0.9
+  "sec": 0.7
  },
  {
   "id": "F1",
@@ -247,15 +251,15 @@
     [
      "pov",
      [
-      -0.92,
+      -1.31,
       0.5,
-      0.14
+      0.11
      ]
     ]
    ],
    "issues": []
   },
-  "sec": 3.6
+  "sec": 2.8
  },
  {
   "id": "G1",
@@ -277,7 +281,7 @@
    ],
    "materials": 38
   },
-  "sec": 0.2
+  "sec": 0.1
  },
  {
   "id": "H1",
@@ -287,7 +291,7 @@
    "organs": 10,
    "flow_particles": 10
   },
-  "sec": 0.8
+  "sec": 0.5
  },
  {
   "id": "M1",
@@ -301,6 +305,6 @@
    ],
    "percent": 25
   },
-  "sec": 4.2
+  "sec": 2.5
  }
 ]
