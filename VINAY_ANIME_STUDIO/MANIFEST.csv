@@ -1305,11 +1305,12 @@ path,size_bytes,sha256,type,what,original_project_path,copied_how
 07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/sound.py,9333,ffb0a013e16983cc3e508f48420eb4913d46f44c0ee4d6cb3de9249dc2e10dea,Animation code,Three Golden Lines film ka hissa,film01-three-golden-lines/source/sound.py,identical copy
 07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/voice.py,2358,aeb827b84a710ea5c6295380cf553a2f938d760fdb788d7c1babf683d3b722c6,Animation code,Three Golden Lines film ka hissa,film01-three-golden-lines/source/voice.py,identical copy
 07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/voice_lines.py,1232,9ac682837aee846a9051b327fbe82460b6ab413f61b636c3b0e4419e6f22bf68,Animation code,Three Golden Lines film ka hissa,film01-three-golden-lines/source/voice_lines.py,identical copy
-ASSET_INDEX.md,77201,773453d2b1f2489c3c305329c4c34b432457af585ce47a02bab752b114100383,Guide,Har file ki list,,naya
+08_VIDEO_SKILL/kaala-chashma-film.zip,29438143,f82d153a45ea75d9fcbcab524e537a1482d65973b9f25032b85b0ea6753021c3,Skill,"Kaala Chashma format mein video banane ka poora skill. ZIP hi rakhni hai, kholkar nahi",VINAY_ANIME_STUDIO/99_STUDIO_RESOURCES/KAALA_CHASHMA_FORMAT_KIT/kaala-chashma-film.zip,identical copy
+ASSET_INDEX.md,77428,0da986313dd7e72e8e475ad2f634a3c9e426598573fbdd9821d4736c56baeb63,Guide,Har file ki list,,naya
 CHECK_LIBRARY.py,820,22e1dca2864cddd0bfdd94ac54692a6b9cb7d460474729e9c6fb1232d17dad72,Tool,Files ki jaanch,,naya
 COPYRIGHT.md,554,fa72236c9d15343a62f35766bcfe2258059d4c9724719c7f8c5a6149ebe2624f,Guide,Copyright,,naya
 NOT_INCLUDED.md,1535,bd6a446710e1a98a7cc63a2af9e24764142ed976f465adf06115b98b4e718b3f,Guide,Kya yahan nahi hai aur kyun,,naya
-README.md,4817,3f083c3677da735ec9e4ffe8957ed27ffbc83b941b84aa89dc6e57f1074d4544,Guide,Yahan se shuru karein,,naya
+README.md,4918,7dae58249859d4ef3a75054bbcc62de39820de650cd177ad873accade3372ad3,Guide,Yahan se shuru karein,,naya
 _PREVIEW/aarav.jpg,90866,581b29ad93f5cc719ad311e1ed7f1bbfa0c6e30bf1eb566581daa82a205fda74,Preview,README ki chhoti tasveer,,naya
 _PREVIEW/aryan.jpg,72451,44abe42cac71419675db8c7b161f2e79a39a458f85ec15797fdbacfa752e61f5,Preview,README ki chhoti tasveer,,naya
 _PREVIEW/businessman.jpg,34398,deb73174291dfe405ae5e833d1d736aa2e0e39bdd7adf42e51e7cf6a2bf23ec0,Preview,README ki chhoti tasveer,,naya

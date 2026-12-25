@@ -68,6 +68,7 @@ Kaala Chashma की 12 जगहें [4 गुना बड़ी](02_BACKGRO
 | तस्वीर बनाने के prompts | [04_PROMPTS](04_PROMPTS) |
 | Script, storyboard, shots, thumbnail | [05_STORY_AND_STORYBOARD](05_STORY_AND_STORYBOARD) |
 | Guides और animation का code | [07_PRODUCTION_WORKFLOW](07_PRODUCTION_WORKFLOW) |
+| Kaala Chashma जैसी video बनाने का skill | [08_VIDEO_SKILL](08_VIDEO_SKILL) |
 | हर file की list | [ASSET_INDEX.md](ASSET_INDEX.md) |
 | क्या यहाँ नहीं है | [NOT_INCLUDED.md](NOT_INCLUDED.md) |
 

@@ -1,6 +1,6 @@
 # Har file ki list
 
-Kul 1325 files, 829 MB. Checksum aur project mein asli jagah `MANIFEST.csv` mein hai.
+Kul 1326 files, 858 MB. Checksum aur project mein asli jagah `MANIFEST.csv` mein hai.
 
 Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likhe hain.
 
@@ -843,6 +843,12 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [sound.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/sound.py) | Three Golden Lines film ka hissa | 9 KB |
 | [voice.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/voice.py) | Three Golden Lines film ka hissa | 2 KB |
 | [voice_lines.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/voice_lines.py) | Three Golden Lines film ka hissa | 1 KB |
+
+## 08_VIDEO_SKILL
+
+| File | Kya hai | Size |
+|---|---|---|
+| [kaala-chashma-film.zip](08_VIDEO_SKILL/kaala-chashma-film.zip) | Kaala Chashma format mein video banane ka poora skill. ZIP hi rakhni hai, kholkar nahi | 29.4 MB |
 
 ## (sabse upar)
 
