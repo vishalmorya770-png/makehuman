@@ -19,7 +19,7 @@ Studio के सारे characters, जगहें, सामान, आव�
 ### आर्यन (The Camera That Photographed Tomorrow)
 ![Aryan](_PREVIEW/aryan.jpg)
 
-[सारी files](01_CHARACTERS/08_Aryan) · [असली master तस्वीर](01_CHARACTERS/08_Aryan/1_Front_Side_Back/aryan_front_MASTER.png) · [Character guide](01_CHARACTERS/08_Aryan/ARYAN_CHARACTER_GUIDE.md)
+[सारी files](01_CHARACTERS/08_Aryan) · [असली master तस्वीर](01_CHARACTERS/08_Aryan/1_Front_Side_Back/aryan_front_MASTER.png) · [कटी हुई बड़ी तस्वीरें](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts) · [Character guide](01_CHARACTERS/08_Aryan/ARYAN_CHARACTER_GUIDE.md)
 
 ## बाकी characters
 
@@ -36,7 +36,7 @@ Studio के सारे characters, जगहें, सामान, आव�
 [काला चश्मा, टूटा चश्मा, पैसे, car](03_PROPS)
 ![Props](_PREVIEW/props.jpg)
 
-[Silver Camera](03_PROPS/3_Silver_Camera)
+[Silver Camera](03_PROPS/3_Silver_Camera) · [कटी हुई बड़ी तस्वीरें](03_PROPS/3_Silver_Camera/Large_4x_Cutouts)
 ![Silver Camera](_PREVIEW/silver_camera.jpg)
 
 ## जगहें

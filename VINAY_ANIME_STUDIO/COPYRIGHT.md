@@ -6,4 +6,4 @@ The characters (Aarav, Tavish, Aryan and the supporting cast), pictures, stories
 
 This folder is separate from the MakeHuman project hosted in the same repository. MakeHuman's licences do not apply to it.
 
-Fonts keep their own licence: Mukta and Rakkas, SIL Open Font License.
+Fonts keep their own licence: Mukta, Rakkas and Kalam, SIL Open Font License.
