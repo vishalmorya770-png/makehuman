@@ -1,7 +1,9 @@
 """paiband.txt ki har range dobara render karke hisse mein jodna. do kaam: render | jodo"""
 import sys,math,subprocess,os
-S=1155;R=[tuple(map(float,l.split())) for l in open('paiband.txt') if l.strip()];J=[]
-for a,b in R:f0=int(math.floor(a*24))-1;f1=int(math.ceil(b*24))+8;assert f0//S==(f1-1)//S,(a,b);J.append((f0,f1,f'seg/p_{f0}_{f1}.mp4'))
+S=1155;R=[tuple(map(float,l.split())) for l in open(sys.argv[2] if len(sys.argv)>2 else 'paiband.txt') if l.strip()];J=[]
+for a,b in R:
+    f0=int(math.floor(a*24))-1;f1=int(math.ceil(b*24))+8
+    while f0<f1:e=min(f1,(f0//S+1)*S);J.append((f0,e,f'seg/p_{f0}_{e}.mp4'));f0=e
 if sys.argv[1]=='render':
     for f0,f1,o in J:
         if not os.path.exists(o):subprocess.run(['python3','kc.py','seg','seg/ptmp.mp4',str(f0),str(f1)],check=True);os.rename('seg/ptmp.mp4',o)

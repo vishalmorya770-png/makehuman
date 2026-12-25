@@ -1,6 +1,6 @@
 # Har file ki list
 
-Kul 1449 files, 1087 MB. Checksum aur project mein asli jagah `MANIFEST.csv` mein hai.
+Kul 1452 files, 1087 MB. Checksum aur project mein asli jagah `MANIFEST.csv` mein hai.
 
 Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likhe hain.
 
@@ -170,11 +170,11 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 |---|---|---|
 | [shopkeeper_YOUNG_old_photo_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_YOUNG_old_photo_4x.png) | Purani tasveer wala jawan aadmi, dukaandar jaisi naak aur aankhein, transparent background (Camera film v3, Vishal ka review baaki) | 4.0 MB |
 | [shopkeeper_calm_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_calm_4x.png) | Dukaandar shaant, transparent background, 4 guna bada | 3.2 MB |
-| [shopkeeper_camera_film_hand_on_wall_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_camera_film_hand_on_wall_4x.png) | Dukaandar ka boodha haath, deewar chhune ke liye, transparent background (Camera film v3, Vishal ka review baaki) | 2.4 MB |
-| [shopkeeper_camera_film_looking_side_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_camera_film_looking_side_4x.png) | Dukaandar tirchha dekhta hua. Roop Kaala Chashma wale dukaandar se thoda alag hai: sweater, pant, halka rang, transparent background (Camera film v3, Vishal ka review baaki) | 3.7 MB |
-| [shopkeeper_camera_film_open_hands_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_camera_film_open_hands_4x.png) | Dukaandar khaali haath dikhata hua. Roop Kaala Chashma wale dukaandar se thoda alag hai: sweater, pant, halka rang, transparent background (Camera film v3, Vishal ka review baaki) | 3.6 MB |
-| [shopkeeper_camera_film_standing_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_camera_film_standing_4x.png) | Dukaandar, camera film mein. Roop Kaala Chashma wale dukaandar se thoda alag hai: sweater, pant, halka rang, transparent background (Camera film v3, Vishal ka review baaki) | 3.7 MB |
-| [shopkeeper_camera_film_warning_finger_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_camera_film_warning_finger_4x.png) | Dukaandar ungli uthakar chetavani deta hua. Roop Kaala Chashma wale dukaandar se thoda alag hai: sweater, pant, halka rang, transparent background (Camera film v3, Vishal ka review baaki) | 5.3 MB |
+| [shopkeeper_camera_film_hand_on_wall_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_camera_film_hand_on_wall_4x.png) | Dukaandar ka boodha haath, deewar chhune ke liye. Rang Kaala Chashma wale se halka hai, transparent background (Camera film v3, Vishal ka review baaki) | 2.4 MB |
+| [shopkeeper_camera_film_looking_side_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_camera_film_looking_side_4x.png) | Dukaandar tirchha dekhta hua. Chehra aur topi Kaala Chashma jaise, kapde alag: sweater aur pant. Neeche wale haath abhi halke rang ke hain, transparent background (Camera film v3, Vishal ka review baaki) | 3.7 MB |
+| [shopkeeper_camera_film_open_hands_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_camera_film_open_hands_4x.png) | Dukaandar khaali haath dikhata hua. Chehra aur topi Kaala Chashma jaise, kapde alag: sweater aur pant, transparent background (Camera film v3, Vishal ka review baaki) | 3.6 MB |
+| [shopkeeper_camera_film_standing_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_camera_film_standing_4x.png) | Dukaandar khada. Chehra aur topi Kaala Chashma jaise, kapde alag: sweater aur pant. Neeche wale haath abhi halke rang ke hain, transparent background (Camera film v3, Vishal ka review baaki) | 3.7 MB |
+| [shopkeeper_camera_film_warning_finger_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_camera_film_warning_finger_4x.png) | Dukaandar ungli uthakar chetavani deta hua. Chehra aur topi Kaala Chashma jaise, kapde alag: sweater aur pant, transparent background (Camera film v3, Vishal ka review baaki) | 5.3 MB |
 | [shopkeeper_eyes_closed_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_eyes_closed_4x.png) | Dukaandar, aankhein band, transparent background, 4 guna bada | 3.1 MB |
 | [shopkeeper_offering_glasses_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_offering_glasses_4x.png) | Dukaandar chashma deta hua, transparent background, 4 guna bada | 3.4 MB |
 
@@ -183,8 +183,8 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | File | Kya hai | Size |
 |---|---|---|
 | [shopkeeper_calm_offering_glasses_eyes_closed.png](01_CHARACTERS/03_Shopkeeper/shopkeeper_calm_offering_glasses_eyes_closed.png) | Boodha dukaandar: shaant, chashma dete hue, aankhein band | 1.1 MB |
-| [shopkeeper_camera_film_standing_open_hands_side.jpg](01_CHARACTERS/03_Shopkeeper/shopkeeper_camera_film_standing_open_hands_side.jpg) | Dukaandar ke 3 pose (Camera film v3, Vishal ka review baaki) | 0.2 MB |
-| [shopkeeper_camera_film_warning_and_hand.jpg](01_CHARACTERS/03_Shopkeeper/shopkeeper_camera_film_warning_and_hand.jpg) | Dukaandar ki chetavani aur uska haath (Camera film v3, Vishal ka review baaki) | 0.2 MB |
+| [shopkeeper_camera_film_standing_open_hands_side_RAW_PURANA_RANG.jpg](01_CHARACTERS/03_Shopkeeper/shopkeeper_camera_film_standing_open_hands_side_RAW_PURANA_RANG.jpg) | Dukaandar ke 3 pose. KACHCHI sheet, purana halka rang. Iski jagah Large_4x_Cutouts wale cut-out lein (Camera film v3, Vishal ka review baaki) | 0.2 MB |
+| [shopkeeper_camera_film_warning_and_hand_RAW_PURANA_RANG.jpg](01_CHARACTERS/03_Shopkeeper/shopkeeper_camera_film_warning_and_hand_RAW_PURANA_RANG.jpg) | Dukaandar ki chetavani aur uska haath. KACHCHI sheet, purana halka rang. Iski jagah Large_4x_Cutouts wale cut-out lein (Camera film v3, Vishal ka review baaki) | 0.2 MB |
 
 ## 01_CHARACTERS/04_Mother/Large_4x_Cutouts
 
@@ -761,7 +761,7 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 
 ## 07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v3_full
 
-45 files, 0.4 MB. Poori camera film v3 ka code (Camera film v3, Vishal ka review baaki). [Folder kholein](07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v3_full)
+48 files, 0.4 MB. Poori camera film v3 ka code (Camera film v3, Vishal ka review baaki). [Folder kholein](07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v3_full)
 
 ## 07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v3_sample
 
