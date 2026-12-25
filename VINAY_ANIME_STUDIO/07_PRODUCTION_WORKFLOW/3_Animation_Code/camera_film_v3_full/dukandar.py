@@ -5,7 +5,7 @@ def rang(n):
     s=cv2.imread(f'sp_purana/{n}.png',-1);A=s[...,3].astype(np.float32)/255;P=s[...,:3].astype(np.float32);q=np.clip(P/np.maximum(A[...,None],1/255),0,255);H,W=A.shape
     lab=cv2.cvtColor((q/255).astype(np.float32),cv2.COLOR_BGR2LAB);hsv=cv2.cvtColor((q/255).astype(np.float32),cv2.COLOR_BGR2HSV);h=hsv[...,0].copy();h[h>180]-=360;S=hsv[...,1]*255
     a,b=lab[...,1],lab[...,2];ang=np.degrees(np.arctan2(b,a))
-    k=sm(6,11,a)*sm(12,18,b)*sm(38,46,ang)*sm(58,80,S)*(np.arange(H)[:,None]<H*.60)
+    k=sm(6,11,a)*sm(12,18,b)*sm(38,46,ang)*sm(58,80,S)
     k=cv2.GaussianBlur(k.astype(np.float32),(0,0),1.6)
     # rekhaon (gehri lines) ke kinare bhi halke se
     o=lab.copy();L=lab[...,0];o[...,0]=L+k*(L*.80-L)*sm(8,45,L);o[...,1]=a+k*2.5;o[...,2]=b+k*2.5
