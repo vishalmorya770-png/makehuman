@@ -1,0 +1,766 @@
+# Har file ki list
+
+Kul 1254 files, 690 MB. Checksum aur project mein asli jagah `MANIFEST.csv` mein hai.
+
+Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likhe hain.
+
+## 00_UNIVERSE_BIBLE
+
+| File | Kya hai | Size |
+|---|---|---|
+| [AARAV_KAALA_CHASHMA.md](00_UNIVERSE_BIBLE/AARAV_KAALA_CHASHMA.md) | Characters aur unki duniya ke pakke niyam | 1 KB |
+| [ARYAN_THE_CAMERA.md](00_UNIVERSE_BIBLE/ARYAN_THE_CAMERA.md) | Characters aur unki duniya ke pakke niyam | 1 KB |
+| [CONTINUITY_CAMERA_AND_SUNGLASSES.md](00_UNIVERSE_BIBLE/CONTINUITY_CAMERA_AND_SUNGLASSES.md) | Characters aur unki duniya ke pakke niyam | 6 KB |
+| [CORRECTIONS_2026-12-24.md](00_UNIVERSE_BIBLE/CORRECTIONS_2026-12-24.md) | Characters aur unki duniya ke pakke niyam | 2 KB |
+| [README.md](00_UNIVERSE_BIBLE/README.md) | Characters aur unki duniya ke pakke niyam | 2 KB |
+| [TAVISH_THE_THREE_GOLDEN_LINES.md](00_UNIVERSE_BIBLE/TAVISH_THE_THREE_GOLDEN_LINES.md) | Characters aur unki duniya ke pakke niyam | 2 KB |
+| [THREE_GOLDEN_LINES_STORYBOARD_VS_FILM.md](00_UNIVERSE_BIBLE/THREE_GOLDEN_LINES_STORYBOARD_VS_FILM.md) | Storyboard aur film ka milaan | 2 KB |
+| [VISHAL_INSTRUCTIONS_PROJECT_RECORDS_EXACT.md](00_UNIVERSE_BIBLE/VISHAL_INSTRUCTIONS_PROJECT_RECORDS_EXACT.md) | Characters aur unki duniya ke pakke niyam | 8 KB |
+
+## 01_CHARACTERS/01_Tavish/1_Front_Side_Back
+
+| File | Kya hai | Size |
+|---|---|---|
+| [tavish_back_MASTER.png](01_CHARACTERS/01_Tavish/1_Front_Side_Back/tavish_back_MASTER.png) | Tavish, peeche se | 0.9 MB |
+| [tavish_front_MASTER.png](01_CHARACTERS/01_Tavish/1_Front_Side_Back/tavish_front_MASTER.png) | Tavish, saamne se. Har nayi tasveer ke liye yahi reference | 0.9 MB |
+| [tavish_side_MASTER.png](01_CHARACTERS/01_Tavish/1_Front_Side_Back/tavish_side_MASTER.png) | Tavish, side se | 1.2 MB |
+| [tavish_turnaround_sheet.png](01_CHARACTERS/01_Tavish/1_Front_Side_Back/tavish_turnaround_sheet.png) | Teeno views ek saath, barabar height | 0.8 MB |
+
+## 01_CHARACTERS/01_Tavish/2_Expressions/lip_sync_faces
+
+| File | Kya hai | Size |
+|---|---|---|
+| [tavish_eyes_closed.png](01_CHARACTERS/01_Tavish/2_Expressions/lip_sync_faces/tavish_eyes_closed.png) | Aankhein band | 0.2 MB |
+| [tavish_eyes_half.png](01_CHARACTERS/01_Tavish/2_Expressions/lip_sync_faces/tavish_eyes_half.png) | Aankhein aadhi band | 0.2 MB |
+| [tavish_mouth_aa.png](01_CHARACTERS/01_Tavish/2_Expressions/lip_sync_faces/tavish_mouth_aa.png) | "aa" bolte hue | 0.2 MB |
+| [tavish_mouth_ee.png](01_CHARACTERS/01_Tavish/2_Expressions/lip_sync_faces/tavish_mouth_ee.png) | "ee" bolte hue | 0.2 MB |
+| [tavish_mouth_oh.png](01_CHARACTERS/01_Tavish/2_Expressions/lip_sync_faces/tavish_mouth_oh.png) | "oh" bolte hue | 0.2 MB |
+| [tavish_mouth_oo.png](01_CHARACTERS/01_Tavish/2_Expressions/lip_sync_faces/tavish_mouth_oo.png) | "oo" bolte hue | 0.2 MB |
+| [tavish_neutral.png](01_CHARACTERS/01_Tavish/2_Expressions/lip_sync_faces/tavish_neutral.png) | Shaant chehra | 0.2 MB |
+
+## 01_CHARACTERS/01_Tavish/2_Expressions
+
+| File | Kya hai | Size |
+|---|---|---|
+| [tavish_6_expressions_MASTER.png](01_CHARACTERS/01_Tavish/2_Expressions/tavish_6_expressions_MASTER.png) | Shaant, khush, dukhi, gussa, hairaan, determined | 1.7 MB |
+| [tavish_blink_and_mouth_sheet.png](01_CHARACTERS/01_Tavish/2_Expressions/tavish_blink_and_mouth_sheet.png) | Palak aur bolne ke 4 mouth shapes, naam ke saath | 0.8 MB |
+
+## 01_CHARACTERS/01_Tavish/3_Poses
+
+| File | Kya hai | Size |
+|---|---|---|
+| [tavish_3_hand_poses_sheet.png](01_CHARACTERS/01_Tavish/3_Poses/tavish_3_hand_poses_sheet.png) | Gardan chhoona, collar pakadna, mutthi band | 1.6 MB |
+
+## 01_CHARACTERS/01_Tavish/4_Editable_Layers
+
+| File | Kya hai | Size |
+|---|---|---|
+| [00_back_hair.png](01_CHARACTERS/01_Tavish/4_Editable_Layers/00_back_hair.png) | Alag layer: back hair | 0.3 MB |
+| [01_trousers.png](01_CHARACTERS/01_Tavish/4_Editable_Layers/01_trousers.png) | Alag layer: trousers | 0.4 MB |
+| [02_sash.png](01_CHARACTERS/01_Tavish/4_Editable_Layers/02_sash.png) | Alag layer: sash | 0.4 MB |
+| [03_arm_right.png](01_CHARACTERS/01_Tavish/4_Editable_Layers/03_arm_right.png) | Alag layer: arm right | 0.4 MB |
+| [04_arm_left.png](01_CHARACTERS/01_Tavish/4_Editable_Layers/04_arm_left.png) | Alag layer: arm left | 0.4 MB |
+| [05_jacket_shirt.png](01_CHARACTERS/01_Tavish/4_Editable_Layers/05_jacket_shirt.png) | Alag layer: jacket shirt | 0.8 MB |
+| [06_neck.png](01_CHARACTERS/01_Tavish/4_Editable_Layers/06_neck.png) | Alag layer: neck | 0.1 MB |
+| [07_ears.png](01_CHARACTERS/01_Tavish/4_Editable_Layers/07_ears.png) | Alag layer: ears | 53 KB |
+| [08_face.png](01_CHARACTERS/01_Tavish/4_Editable_Layers/08_face.png) | Alag layer: face | 0.2 MB |
+| [09_front_hair.png](01_CHARACTERS/01_Tavish/4_Editable_Layers/09_front_hair.png) | Alag layer: front hair | 0.2 MB |
+| [layers.json](01_CHARACTERS/01_Tavish/4_Editable_Layers/layers.json) | Har layer ki jagah (3520x3520 canvas) | 1 KB |
+| [layers_preview.png](01_CHARACTERS/01_Tavish/4_Editable_Layers/layers_preview.png) | Saari layers ek nazar mein | 0.5 MB |
+| [tavish_layers_raw.psd](01_CHARACTERS/01_Tavish/4_Editable_Layers/tavish_layers_raw.psd) | 22 raw layers (aankh, palak, bhauh alag). Krita ya Photoshop mein kholein | 8.5 MB |
+
+## 01_CHARACTERS/01_Tavish/5_Large_4x
+
+| File | Kya hai | Size |
+|---|---|---|
+| [tavish_3_hand_poses_4x.png](01_CHARACTERS/01_Tavish/5_Large_4x/tavish_3_hand_poses_4x.png) | Tavish haath ke 3 pose, 4 guna bada, animation ke liye | 7.3 MB |
+| [tavish_back_4x.png](01_CHARACTERS/01_Tavish/5_Large_4x/tavish_back_4x.png) | Tavish peeche se, 4 guna bada, animation ke liye | 2.2 MB |
+| [tavish_determined_4x.png](01_CHARACTERS/01_Tavish/5_Large_4x/tavish_determined_4x.png) | Tavish ka chehra, determined, 4 guna bada | 0.6 MB |
+| [tavish_eyes_closed_4x.png](01_CHARACTERS/01_Tavish/5_Large_4x/tavish_eyes_closed_4x.png) | Tavish ka chehra, eyes_closed, 4 guna bada | 0.5 MB |
+| [tavish_eyes_half_4x.png](01_CHARACTERS/01_Tavish/5_Large_4x/tavish_eyes_half_4x.png) | Tavish ka chehra, eyes_half, 4 guna bada | 0.5 MB |
+| [tavish_face_angry_4x.png](01_CHARACTERS/01_Tavish/5_Large_4x/tavish_face_angry_4x.png) | Tavish gussa, 4 guna bada, animation ke liye | 1.3 MB |
+| [tavish_face_shocked_4x.png](01_CHARACTERS/01_Tavish/5_Large_4x/tavish_face_shocked_4x.png) | Tavish hairaan, 4 guna bada, animation ke liye | 1.4 MB |
+| [tavish_face_worried_4x.png](01_CHARACTERS/01_Tavish/5_Large_4x/tavish_face_worried_4x.png) | Tavish pareshaan, 4 guna bada, animation ke liye | 1.3 MB |
+| [tavish_front_waist_up_4x.png](01_CHARACTERS/01_Tavish/5_Large_4x/tavish_front_waist_up_4x.png) | Tavish saamne se kamar tak, 4 guna bada | 3.1 MB |
+| [tavish_mouth_aa_4x.png](01_CHARACTERS/01_Tavish/5_Large_4x/tavish_mouth_aa_4x.png) | Tavish ka chehra, honth "aa", 4 guna bada | 0.6 MB |
+| [tavish_mouth_ee_4x.png](01_CHARACTERS/01_Tavish/5_Large_4x/tavish_mouth_ee_4x.png) | Tavish ka chehra, honth "ee", 4 guna bada | 0.6 MB |
+| [tavish_mouth_oh_4x.png](01_CHARACTERS/01_Tavish/5_Large_4x/tavish_mouth_oh_4x.png) | Tavish ka chehra, honth "oh", 4 guna bada | 0.6 MB |
+| [tavish_mouth_oo_4x.png](01_CHARACTERS/01_Tavish/5_Large_4x/tavish_mouth_oo_4x.png) | Tavish ka chehra, honth "oo", 4 guna bada | 0.6 MB |
+| [tavish_neutral_4x.png](01_CHARACTERS/01_Tavish/5_Large_4x/tavish_neutral_4x.png) | Tavish ka chehra, neutral, 4 guna bada | 0.6 MB |
+| [tavish_side_4x.png](01_CHARACTERS/01_Tavish/5_Large_4x/tavish_side_4x.png) | Tavish side se, 4 guna bada, animation ke liye | 1.7 MB |
+
+## 01_CHARACTERS/02_Aarav/1_Front_Reference
+
+| File | Kya hai | Size |
+|---|---|---|
+| [aarav_front_MASTER.png](01_CHARACTERS/02_Aarav/1_Front_Reference/aarav_front_MASTER.png) | Aarav, saamne se. Har nayi tasveer ke liye yahi reference | 0.9 MB |
+
+## 01_CHARACTERS/02_Aarav/2_Poses_and_Expressions
+
+| File | Kya hai | Size |
+|---|---|---|
+| [aarav_angry_phone_lying.png](01_CHARACTERS/02_Aarav/2_Poses_and_Expressions/aarav_angry_phone_lying.png) | Gussa, phone par pareshan, zameen par leta | 1.0 MB |
+| [aarav_burnt_on_floor.png](01_CHARACTERS/02_Aarav/2_Poses_and_Expressions/aarav_burnt_on_floor.png) | Phati jacket, zameen par, haath aage | 0.8 MB |
+| [aarav_glasses_calm_amazed_shocked.png](01_CHARACTERS/02_Aarav/2_Poses_and_Expressions/aarav_glasses_calm_amazed_shocked.png) | Chashme mein: shaant, hairaan, darr se haath dekhta | 1.4 MB |
+| [aarav_laughing_BACKVIEW_sitting_sad.png](01_CHARACTERS/02_Aarav/2_Poses_and_Expressions/aarav_laughing_BACKVIEW_sitting_sad.png) | Hansta, PEECHE SE (back view), udaas baitha | 1.1 MB |
+| [aarav_running_lookback_shouting.png](01_CHARACTERS/02_Aarav/2_Poses_and_Expressions/aarav_running_lookback_shouting.png) | Side se bhaagta, peeche dekhta, chillata | 1.2 MB |
+
+## 01_CHARACTERS/02_Aarav/3_Rich_Outfit
+
+| File | Kya hai | Size |
+|---|---|---|
+| [aarav_rich_proud_money_SIDEVIEW_driving.png](01_CHARACTERS/02_Aarav/3_Rich_Outfit/aarav_rich_proud_money_SIDEVIEW_driving.png) | Black blazer: proud, paise ke saath, SIDE SE gaadi chalata | 1.0 MB |
+
+## 01_CHARACTERS/02_Aarav/4_Editable_Cutouts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [aarav_back_cutout.png](01_CHARACTERS/02_Aarav/4_Editable_Cutouts/aarav_back_cutout.png) | Aarav peeche se, bina background | 2.0 MB |
+| [aarav_front_cutout.png](01_CHARACTERS/02_Aarav/4_Editable_Cutouts/aarav_front_cutout.png) | Aarav saamne se, bina background | 5.2 MB |
+
+## 01_CHARACTERS/02_Aarav/4_Editable_Cutouts/run_joints
+
+| File | Kya hai | Size |
+|---|---|---|
+| [aarav_run_body_and_head.png](01_CHARACTERS/02_Aarav/4_Editable_Cutouts/run_joints/aarav_run_body_and_head.png) | Bhaagta Aarav ka hissa: body aur sir. Sab ek hi canvas size par, upar rakho to jud jaate hain | 1.1 MB |
+| [aarav_run_far_arm.png](01_CHARACTERS/02_Aarav/4_Editable_Cutouts/run_joints/aarav_run_far_arm.png) | Bhaagta Aarav ka hissa: door wali baanh. Sab ek hi canvas size par, upar rakho to jud jaate hain | 0.2 MB |
+| [aarav_run_foot.png](01_CHARACTERS/02_Aarav/4_Editable_Cutouts/run_joints/aarav_run_foot.png) | Bhaagta Aarav ka hissa: joota. Sab ek hi canvas size par, upar rakho to jud jaate hain | 0.2 MB |
+| [aarav_run_hips.png](01_CHARACTERS/02_Aarav/4_Editable_Cutouts/run_joints/aarav_run_hips.png) | Bhaagta Aarav ka hissa: kamar. Sab ek hi canvas size par, upar rakho to jud jaate hain | 0.2 MB |
+| [aarav_run_near_forearm.png](01_CHARACTERS/02_Aarav/4_Editable_Cutouts/run_joints/aarav_run_near_forearm.png) | Bhaagta Aarav ka hissa: paas wali baanh, neeche. Sab ek hi canvas size par, upar rakho to jud jaate hain | 0.2 MB |
+| [aarav_run_near_upper_arm.png](01_CHARACTERS/02_Aarav/4_Editable_Cutouts/run_joints/aarav_run_near_upper_arm.png) | Bhaagta Aarav ka hissa: paas wali baanh, upar. Sab ek hi canvas size par, upar rakho to jud jaate hain | 0.2 MB |
+| [aarav_run_shin.png](01_CHARACTERS/02_Aarav/4_Editable_Cutouts/run_joints/aarav_run_shin.png) | Bhaagta Aarav ka hissa: pindli. Sab ek hi canvas size par, upar rakho to jud jaate hain | 0.2 MB |
+| [aarav_run_thigh.png](01_CHARACTERS/02_Aarav/4_Editable_Cutouts/run_joints/aarav_run_thigh.png) | Bhaagta Aarav ka hissa: jaangh. Sab ek hi canvas size par, upar rakho to jud jaate hain | 0.3 MB |
+
+## 01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [aarav_angry_pointing_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_angry_pointing_4x.png) | Aarav gusse mein ungli dikhata, transparent background, 4 guna bada | 3.7 MB |
+| [aarav_burnt_on_floor_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_burnt_on_floor_4x.png) | Aarav zameen par, jale kapde, transparent background, 4 guna bada | 11.2 MB |
+| [aarav_glasses_amazed_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_glasses_amazed_4x.png) | Aarav, chashma pehne, khush aur hairaan, transparent background, 4 guna bada | 4.1 MB |
+| [aarav_glasses_calm_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_glasses_calm_4x.png) | Aarav, chashma pehne, shaant, transparent background, 4 guna bada | 4.1 MB |
+| [aarav_glasses_shocked_hands_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_glasses_shocked_hands_4x.png) | Aarav, chashma pehne, apne haath dekhta hua, transparent background, 4 guna bada | 3.9 MB |
+| [aarav_laughing_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_laughing_4x.png) | Aarav hansta hua, transparent background, 4 guna bada | 4.0 MB |
+| [aarav_lying_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_lying_4x.png) | Aarav leta hua, transparent background, 4 guna bada | 1.5 MB |
+| [aarav_on_phone_scared_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_on_phone_scared_4x.png) | Aarav phone par, dara hua, transparent background, 4 guna bada | 3.6 MB |
+| [aarav_rich_SIDEVIEW_driving_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_rich_SIDEVIEW_driving_4x.png) | Ameer Aarav side se, gaadi chalata, transparent background, 4 guna bada | 3.0 MB |
+| [aarav_rich_money_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_rich_money_4x.png) | Ameer Aarav, paise haath mein, transparent background, 4 guna bada | 3.5 MB |
+| [aarav_rich_proud_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_rich_proud_4x.png) | Ameer Aarav, haath baandhe, transparent background, 4 guna bada | 3.2 MB |
+| [aarav_rich_scared_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_rich_scared_4x.png) | Ameer Aarav dara hua, transparent background, 4 guna bada | 2.8 MB |
+| [aarav_rich_walking_BACKVIEW_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_rich_walking_BACKVIEW_4x.png) | Ameer Aarav peeche se, transparent background, 4 guna bada | 1.6 MB |
+| [aarav_sitting_sad_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_sitting_sad_4x.png) | Aarav udaas baitha, transparent background, 4 guna bada | 2.7 MB |
+| [aarav_under_hospital_sheet_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_under_hospital_sheet_4x.png) | Aarav hospital ki chaadar mein, transparent background, 4 guna bada | 1.2 MB |
+| [aarav_walking_BACKVIEW_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_walking_BACKVIEW_4x.png) | Aarav peeche se, transparent background, 4 guna bada | 2.1 MB |
+
+## 01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [shopkeeper_calm_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_calm_4x.png) | Dukaandar shaant, transparent background, 4 guna bada | 3.2 MB |
+| [shopkeeper_eyes_closed_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_eyes_closed_4x.png) | Dukaandar, aankhein band, transparent background, 4 guna bada | 3.1 MB |
+| [shopkeeper_offering_glasses_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_offering_glasses_4x.png) | Dukaandar chashma deta hua, transparent background, 4 guna bada | 3.4 MB |
+
+## 01_CHARACTERS/03_Shopkeeper
+
+| File | Kya hai | Size |
+|---|---|---|
+| [shopkeeper_calm_offering_glasses_eyes_closed.png](01_CHARACTERS/03_Shopkeeper/shopkeeper_calm_offering_glasses_eyes_closed.png) | Boodha dukaandar: shaant, chashma dete hue, aankhein band | 1.1 MB |
+
+## 01_CHARACTERS/04_Mother/Large_4x_Cutouts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [mother_coughing_4x.png](01_CHARACTERS/04_Mother/Large_4x_Cutouts/mother_coughing_4x.png) | Maa khaansti hui, transparent background, 4 guna bada | 4.4 MB |
+| [mother_on_phone_4x.png](01_CHARACTERS/04_Mother/Large_4x_Cutouts/mother_on_phone_4x.png) | Maa phone par, transparent background, 4 guna bada | 4.3 MB |
+| [mother_praying_4x.png](01_CHARACTERS/04_Mother/Large_4x_Cutouts/mother_praying_4x.png) | Maa haath jode, transparent background, 4 guna bada | 4.3 MB |
+
+## 01_CHARACTERS/04_Mother
+
+| File | Kya hai | Size |
+|---|---|---|
+| [mother_phone_coughing_praying.png](01_CHARACTERS/04_Mother/mother_phone_coughing_praying.png) | Aarav ki maa: phone par, khaansti, haath jode | 1.4 MB |
+
+## 01_CHARACTERS/05_Businessman/Large_4x_Cutouts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [businessman_BACKVIEW_4x.png](01_CHARACTERS/05_Businessman/Large_4x_Cutouts/businessman_BACKVIEW_4x.png) | Businessman peeche se, transparent background, 4 guna bada | 3.5 MB |
+| [businessman_standing_4x.png](01_CHARACTERS/05_Businessman/Large_4x_Cutouts/businessman_standing_4x.png) | Businessman khada, transparent background, 4 guna bada | 3.5 MB |
+| [businessman_talking_4x.png](01_CHARACTERS/05_Businessman/Large_4x_Cutouts/businessman_talking_4x.png) | Businessman bolta hua, transparent background, 4 guna bada | 3.8 MB |
+
+## 01_CHARACTERS/05_Businessman
+
+| File | Kya hai | Size |
+|---|---|---|
+| [businessman_front_talking_BACKVIEW.png](01_CHARACTERS/05_Businessman/businessman_front_talking_BACKVIEW.png) | Businessman: saamne, bolte hue, PEECHE SE | 1.0 MB |
+
+## 01_CHARACTERS/06_Doctor_and_Schoolgirl/Large_4x_Cutouts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [doctor_crying_4x.png](01_CHARACTERS/06_Doctor_and_Schoolgirl/Large_4x_Cutouts/doctor_crying_4x.png) | Doctor roti hui, transparent background, 4 guna bada | 3.4 MB |
+| [doctor_happy_4x.png](01_CHARACTERS/06_Doctor_and_Schoolgirl/Large_4x_Cutouts/doctor_happy_4x.png) | Doctor khush, transparent background, 4 guna bada | 3.4 MB |
+| [mother_and_schoolgirl_walking_4x.png](01_CHARACTERS/06_Doctor_and_Schoolgirl/Large_4x_Cutouts/mother_and_schoolgirl_walking_4x.png) | Maa aur school wali bachchi chalte hue, transparent background, 4 guna bada | 2.7 MB |
+
+## 01_CHARACTERS/06_Doctor_and_Schoolgirl
+
+| File | Kya hai | Size |
+|---|---|---|
+| [mother_daughter_walking_doctor_happy_crying.png](01_CHARACTERS/06_Doctor_and_Schoolgirl/mother_daughter_walking_doctor_happy_crying.png) | Bachchi aur uski maa (side), doctor khush, doctor roti hui | 1.2 MB |
+
+## 01_CHARACTERS/07_Passerby_Biker_Boy/Large_4x_Cutouts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [biker_on_motorcycle_4x.png](01_CHARACTERS/07_Passerby_Biker_Boy/Large_4x_Cutouts/biker_on_motorcycle_4x.png) | Bike wala, transparent background, 4 guna bada | 3.1 MB |
+| [boy_with_glasses_4x.png](01_CHARACTERS/07_Passerby_Biker_Boy/Large_4x_Cutouts/boy_with_glasses_4x.png) | Chashme wala bachcha, transparent background, 4 guna bada | 1.4 MB |
+| [passerby_shocked_4x.png](01_CHARACTERS/07_Passerby_Biker_Boy/Large_4x_Cutouts/passerby_shocked_4x.png) | Raahgeer hairaan, transparent background, 4 guna bada | 2.2 MB |
+| [passerby_walking_4x.png](01_CHARACTERS/07_Passerby_Biker_Boy/Large_4x_Cutouts/passerby_walking_4x.png) | Raahgeer chalta hua, transparent background, 4 guna bada | 1.5 MB |
+
+## 01_CHARACTERS/07_Passerby_Biker_Boy
+
+| File | Kya hai | Size |
+|---|---|---|
+| [passerby_walking_biker_shocked_boy_with_glasses.png](01_CHARACTERS/07_Passerby_Biker_Boy/passerby_walking_biker_shocked_boy_with_glasses.png) | Raahgeer, bike wala, dara hua raahgeer, chashme wala bachcha | 0.8 MB |
+
+## 01_CHARACTERS/08_Aryan/1_Front_Side_Back
+
+| File | Kya hai | Size |
+|---|---|---|
+| [aryan_back_MASTER.png](01_CHARACTERS/08_Aryan/1_Front_Side_Back/aryan_back_MASTER.png) | Aryan peeche se | 0.9 MB |
+| [aryan_front_MASTER.png](01_CHARACTERS/08_Aryan/1_Front_Side_Back/aryan_front_MASTER.png) | Aryan saamne se. Har nayi tasveer ke liye yahi reference | 0.9 MB |
+| [aryan_left_side_MASTER.png](01_CHARACTERS/08_Aryan/1_Front_Side_Back/aryan_left_side_MASTER.png) | Aryan baayein side se | 0.8 MB |
+| [aryan_right_side_MASTER.png](01_CHARACTERS/08_Aryan/1_Front_Side_Back/aryan_right_side_MASTER.png) | Aryan daayein side se | 0.8 MB |
+| [aryan_turnaround_sheet.png](01_CHARACTERS/08_Aryan/1_Front_Side_Back/aryan_turnaround_sheet.png) | Aryan ke chaaron view ek sheet mein | 2.4 MB |
+
+## 01_CHARACTERS/08_Aryan/2_Expressions
+
+| File | Kya hai | Size |
+|---|---|---|
+| [aryan_8_expressions_APPROVED_MASTER.png](01_CHARACTERS/08_Aryan/2_Expressions/aryan_8_expressions_APPROVED_MASTER.png) | Aryan ke 8 bhaav, Vishal ka approve kiya hua | 2.8 MB |
+| [aryan_confused_corrected_v2.png](01_CHARACTERS/08_Aryan/2_Expressions/aryan_confused_corrected_v2.png) | Aryan: uljha hua, theek kiya hua | 1.3 MB |
+| [aryan_confused_shocked_afraid_v2.png](01_CHARACTERS/08_Aryan/2_Expressions/aryan_confused_shocked_afraid_v2.png) | Aryan: uljha, hairaan, dara hua | 1.3 MB |
+| [aryan_expressions_v1.png](01_CHARACTERS/08_Aryan/2_Expressions/aryan_expressions_v1.png) | Aryan ke bhaav, V1 | 1.2 MB |
+
+## 01_CHARACTERS/08_Aryan/3_Poses
+
+| File | Kya hai | Size |
+|---|---|---|
+| [aryan_body_poses_sheet_v1.png](01_CHARACTERS/08_Aryan/3_Poses/aryan_body_poses_sheet_v1.png) | Aryan ke pose ki sheet | 1.3 MB |
+| [aryan_poses_A_v1.png](01_CHARACTERS/08_Aryan/3_Poses/aryan_poses_A_v1.png) | Aryan ke pose | 1.0 MB |
+
+## 01_CHARACTERS/08_Aryan
+
+| File | Kya hai | Size |
+|---|---|---|
+| [ARYAN_CHARACTER_GUIDE.md](01_CHARACTERS/08_Aryan/ARYAN_CHARACTER_GUIDE.md) | Aryan ke rang, nishan, aur kya kabhi nahi badalna | 3 KB |
+
+## 01_CHARACTERS
+
+| File | Kya hai | Size |
+|---|---|---|
+| [HERO_LINEUP_TAVISH_AARAV_ARYAN.png](01_CHARACTERS/HERO_LINEUP_TAVISH_AARAV_ARYAN.png) | Teeno hero ek saath | 1.4 MB |
+
+## 02_BACKGROUNDS/1_Indoor
+
+| File | Kya hai | Size |
+|---|---|---|
+| [antique_shop_inside.png](02_BACKGROUNDS/1_Indoor/antique_shop_inside.png) | Purani dukaan ke andar | 1.5 MB |
+| [car_inside_driver_view_night.png](02_BACKGROUNDS/1_Indoor/car_inside_driver_view_night.png) | Car ke andar se signal | 1.4 MB |
+| [grand_company_hall_evening.png](02_BACKGROUNDS/1_Indoor/grand_company_hall_evening.png) | Company ka bada hall | 1.8 MB |
+| [hospital_room_day.png](02_BACKGROUNDS/1_Indoor/hospital_room_day.png) | Hospital room, din | 1.3 MB |
+| [luxury_living_room_night.png](02_BACKGROUNDS/1_Indoor/luxury_living_room_night.png) | Ameer ghar ka hall, raat | 1.4 MB |
+| [luxury_living_room_on_fire.png](02_BACKGROUNDS/1_Indoor/luxury_living_room_on_fire.png) | Wahi hall, aag mein | 1.6 MB |
+| [old_mansion_portrait_hall_night.png](02_BACKGROUNDS/1_Indoor/old_mansion_portrait_hall_night.png) | Tasveeron wala purana hall | 1.4 MB |
+| [old_poor_room_evening.png](02_BACKGROUNDS/1_Indoor/old_poor_room_evening.png) | Gareeb kamra, shaam | 1.3 MB |
+| [trading_office_night.png](02_BACKGROUNDS/1_Indoor/trading_office_night.png) | Share market office, raat | 1.3 MB |
+
+## 02_BACKGROUNDS/2_Outdoor
+
+| File | Kya hai | Size |
+|---|---|---|
+| [antique_shop_street_dusk.png](02_BACKGROUNDS/2_Outdoor/antique_shop_street_dusk.png) | Purani gali aur dukaan, shaam | 1.6 MB |
+| [indian_city_street_day.png](02_BACKGROUNDS/2_Outdoor/indian_city_street_day.png) | Shehar ki sadak, din | 1.4 MB |
+| [lottery_shop_street_day.png](02_BACKGROUNDS/2_Outdoor/lottery_shop_street_day.png) | Lottery ki dukaan, din | 1.6 MB |
+| [mountain_town_dusk.png](02_BACKGROUNDS/2_Outdoor/mountain_town_dusk.png) | Tavish ka pahaadi town, shaam | 2.0 MB |
+| [mountain_town_dusk_foreground_mask.png](02_BACKGROUNDS/2_Outdoor/mountain_town_dusk_foreground_mask.png) | Safed = aage ka hissa. Parallax aur mist ke liye | 14 KB |
+| [night_road_moon.png](02_BACKGROUNDS/2_Outdoor/night_road_moon.png) | Sunsaan sadak, raat 2 baje | 1.4 MB |
+
+## 02_BACKGROUNDS/3_Large_4x
+
+| File | Kya hai | Size |
+|---|---|---|
+| [antique_shop_inside_4x.png](02_BACKGROUNDS/3_Large_4x/antique_shop_inside_4x.png) | antique shop inside, 4 guna bada (purane documents mein P3) | 7.7 MB |
+| [antique_shop_street_dusk_4x.png](02_BACKGROUNDS/3_Large_4x/antique_shop_street_dusk_4x.png) | antique shop street dusk, 4 guna bada (purane documents mein P2) | 7.4 MB |
+| [car_inside_driver_view_night_4x.png](02_BACKGROUNDS/3_Large_4x/car_inside_driver_view_night_4x.png) | car inside driver view night, 4 guna bada (purane documents mein P9) | 6.9 MB |
+| [grand_company_hall_evening_4x.png](02_BACKGROUNDS/3_Large_4x/grand_company_hall_evening_4x.png) | grand company hall evening, 4 guna bada (purane documents mein P11) | 8.1 MB |
+| [hospital_room_day_4x.png](02_BACKGROUNDS/3_Large_4x/hospital_room_day_4x.png) | hospital room day, 4 guna bada (purane documents mein P10) | 6.4 MB |
+| [indian_city_street_day_4x.png](02_BACKGROUNDS/3_Large_4x/indian_city_street_day_4x.png) | indian city street day, 4 guna bada (purane documents mein P4) | 7.2 MB |
+| [lottery_shop_street_day_4x.png](02_BACKGROUNDS/3_Large_4x/lottery_shop_street_day_4x.png) | lottery shop street day, 4 guna bada (purane documents mein P5) | 7.9 MB |
+| [luxury_living_room_night_4x.png](02_BACKGROUNDS/3_Large_4x/luxury_living_room_night_4x.png) | luxury living room night, 4 guna bada (purane documents mein P7) | 6.9 MB |
+| [luxury_living_room_on_fire_4x.png](02_BACKGROUNDS/3_Large_4x/luxury_living_room_on_fire_4x.png) | luxury living room on fire, 4 guna bada (purane documents mein P8) | 7.5 MB |
+| [old_mansion_portrait_hall_night_4x.png](02_BACKGROUNDS/3_Large_4x/old_mansion_portrait_hall_night_4x.png) | old mansion portrait hall night, 4 guna bada (purane documents mein P12) | 6.9 MB |
+| [old_poor_room_evening_4x.png](02_BACKGROUNDS/3_Large_4x/old_poor_room_evening_4x.png) | old poor room evening, 4 guna bada (purane documents mein P1) | 6.1 MB |
+| [trading_office_night_4x.png](02_BACKGROUNDS/3_Large_4x/trading_office_night_4x.png) | trading office night, 4 guna bada (purane documents mein P6) | 6.5 MB |
+
+## 02_BACKGROUNDS/4_Camera_Film
+
+| File | Kya hai | Size |
+|---|---|---|
+| [abandoned_shop_empty_shelf.jpg](02_BACKGROUNDS/4_Camera_Film/abandoned_shop_empty_shelf.jpg) | Khaali shelf (shot 128) | 0.3 MB |
+| [abandoned_shop_inside.jpg](02_BACKGROUNDS/4_Camera_Film/abandoned_shop_inside.jpg) | Band padi dukaan andar se (shot 127) | 0.4 MB |
+| [antique_shop_shelf_light_beam.jpg](02_BACKGROUNDS/4_Camera_Film/antique_shop_shelf_light_beam.jpg) | Purani dukaan ki shelf | 0.5 MB |
+| [antique_shop_street_evening.jpg](02_BACKGROUNDS/4_Camera_Film/antique_shop_street_evening.jpg) | Purani dukaan wali gali, shaam (shot 19) | 0.5 MB |
+| [aryan_room_dark.jpg](02_BACKGROUNDS/4_Camera_Film/aryan_room_dark.jpg) | Aryan ka kamra, andhera (shot 247) | 0.2 MB |
+| [aryan_room_wall_night.jpg](02_BACKGROUNDS/4_Camera_Film/aryan_room_wall_night.jpg) | Aryan ke kamre ki deewar aur khidki (shot 66) | 0.3 MB |
+| [aryan_room_window_moon.jpg](02_BACKGROUNDS/4_Camera_Film/aryan_room_window_moon.jpg) | Aryan ke kamre ki khidki, chaandni (shot 248) | 0.4 MB |
+| [city_rooftops_night.jpg](02_BACKGROUNDS/4_Camera_Film/city_rooftops_night.jpg) | Shehar ki chhatein, raat (shot 196) | 0.4 MB |
+| [dark_empty_room.jpg](02_BACKGROUNDS/4_Camera_Film/dark_empty_room.jpg) | Andhera khaali kamra (shot 205) | 79 KB |
+| [railway_station_night_wall_clock.jpg](02_BACKGROUNDS/4_Camera_Film/railway_station_night_wall_clock.jpg) | Railway station ki deewar aur ghadi | 0.5 MB |
+| [railway_station_night_wide.jpg](02_BACKGROUNDS/4_Camera_Film/railway_station_night_wide.jpg) | Railway station raat mein, chaand ke saath | 0.5 MB |
+| [secret_wall_three_symbols.jpg](02_BACKGROUNDS/4_Camera_Film/secret_wall_three_symbols.jpg) | Rahasyamayi deewar, teen nishan (shot 258) | 0.3 MB |
+| [station_outside_night.jpg](02_BACKGROUNDS/4_Camera_Film/station_outside_night.jpg) | Station bahar se, raat (shot 150) | 0.5 MB |
+| [station_platform_night_empty.jpg](02_BACKGROUNDS/4_Camera_Film/station_platform_night_empty.jpg) | Station ka khaali platform (shot 10) | 0.4 MB |
+| [station_tracks_mist_night.jpg](02_BACKGROUNDS/4_Camera_Film/station_tracks_mist_night.jpg) | Patriyan aur kohra (shot 160) | 0.3 MB |
+
+## 03_PROPS/1_Glasses
+
+| File | Kya hai | Size |
+|---|---|---|
+| [black_glasses_front.png](03_PROPS/1_Glasses/black_glasses_front.png) | Kaala chashma, saamne se | 0.8 MB |
+
+## 03_PROPS/2_Car_Money_Broken_Glasses/Large_4x_Cutouts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [car_blue_4x.png](03_PROPS/2_Car_Money_Broken_Glasses/Large_4x_Cutouts/car_blue_4x.png) | Neeli car, transparent background, 4 guna bada | 2.2 MB |
+| [glasses_broken_4x.png](03_PROPS/2_Car_Money_Broken_Glasses/Large_4x_Cutouts/glasses_broken_4x.png) | Toota chashma, transparent background, 4 guna bada | 0.9 MB |
+| [money_stack_4x.png](03_PROPS/2_Car_Money_Broken_Glasses/Large_4x_Cutouts/money_stack_4x.png) | Paise ki gaddi, transparent background, 4 guna bada | 1.1 MB |
+
+## 03_PROPS/2_Car_Money_Broken_Glasses
+
+| File | Kya hai | Size |
+|---|---|---|
+| [broken_glasses_blue_car_money.png](03_PROPS/2_Car_Money_Broken_Glasses/broken_glasses_blue_car_money.png) | Toota chashma, neeli car (side), paise | 0.4 MB |
+
+## 03_PROPS/3_Silver_Camera
+
+| File | Kya hai | Size |
+|---|---|---|
+| [SILVER_CAMERA_GUIDE.md](03_PROPS/3_Silver_Camera/SILVER_CAMERA_GUIDE.md) | Silver Camera ke niyam: kya kabhi nahi badalna | 3 KB |
+| [silver_camera_back_MASTER.png](03_PROPS/3_Silver_Camera/silver_camera_back_MASTER.png) | Silver Camera peeche se, dial | 0.9 MB |
+| [silver_camera_closeups_APPROVED_MASTER.png](03_PROPS/3_Silver_Camera/silver_camera_closeups_APPROVED_MASTER.png) | Silver Camera ke close-up, Vishal ka approve kiya hua | 3.8 MB |
+| [silver_camera_front_MASTER.png](03_PROPS/3_Silver_Camera/silver_camera_front_MASTER.png) | Silver Camera saamne se | 1.0 MB |
+| [silver_camera_reference_sheet_v1.png](03_PROPS/3_Silver_Camera/silver_camera_reference_sheet_v1.png) | Silver Camera ki reference sheet | 3.2 MB |
+| [silver_camera_sides_MASTER.png](03_PROPS/3_Silver_Camera/silver_camera_sides_MASTER.png) | Silver Camera dono side se | 0.8 MB |
+| [silver_camera_threequarter_v2.png](03_PROPS/3_Silver_Camera/silver_camera_threequarter_v2.png) | Silver Camera tirchha view | 1.1 MB |
+
+## 04_PROMPTS/1_Character_Prompts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [kaala_chashma_character_prompts.md](04_PROMPTS/1_Character_Prompts/kaala_chashma_character_prompts.md) | Aarav aur baaki sab characters ke prompts, copy-paste ke liye | 10 KB |
+| [tavish_01_concept_and_front_prompt.md](04_PROMPTS/1_Character_Prompts/tavish_01_concept_and_front_prompt.md) | Tavish ka concept aur front prompt | 2 KB |
+| [tavish_02_side_and_back_prompts.md](04_PROMPTS/1_Character_Prompts/tavish_02_side_and_back_prompts.md) | Side aur back prompts | 2 KB |
+| [tavish_03_expressions_prompt.md](04_PROMPTS/1_Character_Prompts/tavish_03_expressions_prompt.md) | 6 expressions ka prompt | 1 KB |
+| [tavish_04_blink_and_mouth_prompt.md](04_PROMPTS/1_Character_Prompts/tavish_04_blink_and_mouth_prompt.md) | Palak aur mouth prompt | 1 KB |
+| [tavish_05_hand_poses_prompt.md](04_PROMPTS/1_Character_Prompts/tavish_05_hand_poses_prompt.md) | Haathon ke 3 pose ka prompt | 2 KB |
+
+## 04_PROMPTS/2_Background_Prompts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [kaala_chashma_background_prompts.md](04_PROMPTS/2_Background_Prompts/kaala_chashma_background_prompts.md) | Saare 13 painted backgrounds ke prompts | 6 KB |
+| [mountain_town_prompt.md](04_PROMPTS/2_Background_Prompts/mountain_town_prompt.md) | Pahaadi town ka prompt | 1 KB |
+
+## 04_PROMPTS/3_Props_Prompts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [kaala_chashma_props_prompts.md](04_PROMPTS/3_Props_Prompts/kaala_chashma_props_prompts.md) | Chashma, car aur paise ke prompts | 1 KB |
+
+## 04_PROMPTS/4_Animation_Prompts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [IMAGE_TO_VIDEO_PROMPTS_NEW_UNTESTED.md](04_PROMPTS/4_Animation_Prompts/IMAGE_TO_VIDEO_PROMPTS_NEW_UNTESTED.md) | 13 image-to-video prompts. Purane maujood nahi the | 4 KB |
+| [kaala_chashma_scene_and_animation_notes.md](04_PROMPTS/4_Animation_Prompts/kaala_chashma_scene_and_animation_notes.md) | Har scene ka mood, camera aur look | 5 KB |
+
+## 04_PROMPTS/5_Character_Consistency
+
+| File | Kya hai | Size |
+|---|---|---|
+| [CHARACTER_CONSISTENCY_GUIDE.md](04_PROMPTS/5_Character_Consistency/CHARACTER_CONSISTENCY_GUIDE.md) | Har character ke pakke niyam, rang aur checklist | 5 KB |
+
+## 04_PROMPTS/6_Original_Prompt_Files
+
+| File | Kya hai | Size |
+|---|---|---|
+| [kaala_chashma_01_picture_prompts.md](04_PROMPTS/6_Original_Prompt_Files/kaala_chashma_01_picture_prompts.md) | Pehla draft | 4 KB |
+| [kaala_chashma_06_full_film_pictures.md](04_PROMPTS/6_Original_Prompt_Files/kaala_chashma_06_full_film_pictures.md) | Tasveeron ka plan | 5 KB |
+| [kaala_chashma_ALL_24_PICTURES_PROMPTS.md](04_PROMPTS/6_Original_Prompt_Files/kaala_chashma_ALL_24_PICTURES_PROMPTS.md) | Baaki tasveeron ke prompts, jaise save hue the | 9 KB |
+| [kaala_chashma_EXACT_PROMPTS_FIRST_4_PICTURES.md](04_PROMPTS/6_Original_Prompt_Files/kaala_chashma_EXACT_PROMPTS_FIRST_4_PICTURES.md) | Pehli 4 tasveeron ke asli prompts | 3 KB |
+
+## 04_PROMPTS/7_Camera_Film
+
+| File | Kya hai | Size |
+|---|---|---|
+| [camera_film_ALL_PROMPTS_EXACT.md](04_PROMPTS/7_Camera_Film/camera_film_ALL_PROMPTS_EXACT.md) | Aryan, Silver Camera aur sheets ke asli prompts | 32 KB |
+| [camera_film_STORYBOARD_PROMPTS_EXACT.md](04_PROMPTS/7_Camera_Film/camera_film_STORYBOARD_PROMPTS_EXACT.md) | Camera film ke storyboard ke asli prompts | 0.1 MB |
+| [flow_reference_1_ARYAN.png](04_PROMPTS/7_Camera_Film/flow_reference_1_ARYAN.png) | Google Flow mein attach karne wali sheet: Aryan | 3.3 MB |
+| [flow_reference_2_SILVER_CAMERA.png](04_PROMPTS/7_Camera_Film/flow_reference_2_SILVER_CAMERA.png) | Google Flow mein attach karne wali sheet: Silver Camera | 3.0 MB |
+| [flow_reference_3_AARAV_AND_SHOPKEEPER.png](04_PROMPTS/7_Camera_Film/flow_reference_3_AARAV_AND_SHOPKEEPER.png) | Google Flow mein attach karne wali sheet: Aarav aur dukaandar | 2.4 MB |
+
+## 05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Scene_Descriptions
+
+| File | Kya hai | Size |
+|---|---|---|
+| [line_by_line_pictures.md](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Scene_Descriptions/line_by_line_pictures.md) | Har line par kaun si tasveer | 33 KB |
+| [picture_ids_C1_P1_ka_matlab.md](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Scene_Descriptions/picture_ids_C1_P1_ka_matlab.md) | Purane documents ke C1, P1 naam kis file ke hain | 3 KB |
+| [scene_characters_and_backgrounds.md](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Scene_Descriptions/scene_characters_and_backgrounds.md) | Kis scene mein kaun aur kahan | 4 KB |
+| [shot_list_293_shots.csv](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Scene_Descriptions/shot_list_293_shots.csv) | Shot list, samay aur narration ke saath (Excel mein khulegi). Characters aur background wale column purane code-drawn version ke hain | 69 KB |
+
+## 05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Script
+
+| File | Kya hai | Size |
+|---|---|---|
+| [kaala_chashma_final_script.txt](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Script/kaala_chashma_final_script.txt) | Film mein istemaal hui script | 18 KB |
+| [kaala_chashma_script_with_times.md](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Script/kaala_chashma_script_with_times.md) | Har line ka samay | 22 KB |
+| [kaala_chashma_timeline.json](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Script/kaala_chashma_timeline.json) | Lines, captions aur 293 shots ke time (code ke liye) | 57 KB |
+
+## 05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Shot_Stills/ending_final_question
+
+17 files, 0.8 MB. Kaala Chashma, shot293. [Folder kholein](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Shot_Stills/ending_final_question)
+
+## 05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Shot_Stills/scene01_strange_discovery
+
+47 files, 2.6 MB. Kaala Chashma, shot046. [Folder kholein](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Shot_Stills/scene01_strange_discovery)
+
+## 05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Shot_Stills/scene02_power_of_future
+
+36 files, 2.2 MB. Kaala Chashma, shot081. [Folder kholein](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Shot_Stills/scene02_power_of_future)
+
+## 05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Shot_Stills/scene03_terrifying_vision
+
+43 files, 2.3 MB. Kaala Chashma, shot123. [Folder kholein](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Shot_Stills/scene03_terrifying_vision)
+
+## 05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Shot_Stills/scene04_the_secret
+
+30 files, 1.4 MB. Kaala Chashma, shot152. [Folder kholein](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Shot_Stills/scene04_the_secret)
+
+## 05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Shot_Stills/scene05_biggest_mistake
+
+40 files, 2.4 MB. Kaala Chashma, shot191. [Folder kholein](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Shot_Stills/scene05_biggest_mistake)
+
+## 05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Shot_Stills/scene06_loop_closes
+
+87 files, 4.7 MB. Kaala Chashma, shot277. [Folder kholein](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Shot_Stills/scene06_loop_closes)
+
+## 05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Storyboard
+
+| File | Kya hai | Size |
+|---|---|---|
+| [ending_board_1.jpg](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Storyboard/ending_board_1.jpg) | Painted film ke shots, ending board 1 | 0.3 MB |
+| [scene01_board_1.jpg](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Storyboard/scene01_board_1.jpg) | Painted film ke shots, scene01 board 1 | 0.6 MB |
+| [scene01_board_2.jpg](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Storyboard/scene01_board_2.jpg) | Painted film ke shots, scene01 board 2 | 0.4 MB |
+| [scene02_board_1.jpg](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Storyboard/scene02_board_1.jpg) | Painted film ke shots, scene02 board 1 | 0.7 MB |
+| [scene02_board_2.jpg](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Storyboard/scene02_board_2.jpg) | Painted film ke shots, scene02 board 2 | 0.1 MB |
+| [scene03_board_1.jpg](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Storyboard/scene03_board_1.jpg) | Painted film ke shots, scene03 board 1 | 0.6 MB |
+| [scene03_board_2.jpg](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Storyboard/scene03_board_2.jpg) | Painted film ke shots, scene03 board 2 | 0.2 MB |
+| [scene04_board_1.jpg](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Storyboard/scene04_board_1.jpg) | Painted film ke shots, scene04 board 1 | 0.6 MB |
+| [scene05_board_1.jpg](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Storyboard/scene05_board_1.jpg) | Painted film ke shots, scene05 board 1 | 0.7 MB |
+| [scene05_board_2.jpg](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Storyboard/scene05_board_2.jpg) | Painted film ke shots, scene05 board 2 | 0.2 MB |
+| [scene06_board_1.jpg](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Storyboard/scene06_board_1.jpg) | Painted film ke shots, scene06 board 1 | 0.6 MB |
+| [scene06_board_2.jpg](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Storyboard/scene06_board_2.jpg) | Painted film ke shots, scene06 board 2 | 0.7 MB |
+| [scene06_board_3.jpg](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Storyboard/scene06_board_3.jpg) | Painted film ke shots, scene06 board 3 | 0.6 MB |
+
+## 05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Thumbnail
+
+| File | Kya hai | Size |
+|---|---|---|
+| [art_without_title.png](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Thumbnail/art_without_title.png) | Thumbnail ki tasveer bina naam ke | 2.3 MB |
+| [kaala_chashma_thumbnail_FINAL_v3.png](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Thumbnail/kaala_chashma_thumbnail_FINAL_v3.png) | Kaala Chashma ka final thumbnail, bada | 4.3 MB |
+| [kaala_chashma_thumbnail_FINAL_v3_1280x720.jpg](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Thumbnail/kaala_chashma_thumbnail_FINAL_v3_1280x720.jpg) | Kaala Chashma ka final thumbnail, YouTube size | 0.4 MB |
+
+## 05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Thumbnail/tools
+
+| File | Kya hai | Size |
+|---|---|---|
+| [NOTES.md](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Thumbnail/tools/NOTES.md) | Thumbnail banane ka tool | 1 KB |
+| [Rakkas-Regular.ttf](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Thumbnail/tools/Rakkas-Regular.ttf) | Thumbnail banane ka tool | 0.1 MB |
+| [grade2.py](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Thumbnail/tools/grade2.py) | Thumbnail banane ka tool | 6 KB |
+| [title.py](05_STORY_AND_STORYBOARD/1_Kaala_Chashma/Thumbnail/tools/title.py) | Thumbnail banane ka tool | 4 KB |
+
+## 05_STORY_AND_STORYBOARD/2_The_Three_Golden_Lines
+
+| File | Kya hai | Size |
+|---|---|---|
+| [three_golden_lines_narration_hindi.md](05_STORY_AND_STORYBOARD/2_The_Three_Golden_Lines/three_golden_lines_narration_hindi.md) | Tavish film ki Hindi lines aur unka samay | 2 KB |
+| [three_golden_lines_storyboard.png](05_STORY_AND_STORYBOARD/2_The_Three_Golden_Lines/three_golden_lines_storyboard.png) | 6 scene ka storyboard | 2.2 MB |
+
+## 05_STORY_AND_STORYBOARD/3_Aakhri_Ghanti
+
+| File | Kya hai | Size |
+|---|---|---|
+| [aakhri_ghanti_script_hindi.md](05_STORY_AND_STORYBOARD/3_Aakhri_Ghanti/aakhri_ghanti_script_hindi.md) | 4 minute ki script (film abhi nahi bani) | 6 KB |
+| [aakhri_ghanti_script_roman.md](05_STORY_AND_STORYBOARD/3_Aakhri_Ghanti/aakhri_ghanti_script_roman.md) | Wahi script, Roman Hinglish | 3 KB |
+
+## 05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Moving_Clips
+
+224 files, 74.8 MB. Shot 924 ki chalti hui clip, 656x368, bina awaaz. [Folder kholein](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Moving_Clips)
+
+## 05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Script
+
+| File | Kya hai | Size |
+|---|---|---|
+| [01_ORIGINAL_SCREENPLAY_CHATGPT_EXACT.md](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Script/01_ORIGINAL_SCREENPLAY_CHATGPT_EXACT.md) | ChatGPT ka asli screenplay | 23 KB |
+| [02_REWRITE_v1_NARRATION_ONLY.txt](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Script/02_REWRITE_v1_NARRATION_ONLY.txt) | Rewrite 1 ki sirf narration | 28 KB |
+| [02_REWRITE_v1_SCRIPT.md](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Script/02_REWRITE_v1_SCRIPT.md) | Script, rewrite 1 | 40 KB |
+| [03_NARRATION_v2.md](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Script/03_NARRATION_v2.md) | Narration v2, notes ke saath | 27 KB |
+| [03_NARRATION_v2_VOICE_KE_LIYE.txt](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Script/03_NARRATION_v2_VOICE_KE_LIYE.txt) | Narration v2, awaaz ke liye | 25 KB |
+| [04_NARRATION_v3_VOICE_KE_LIYE.txt](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Script/04_NARRATION_v3_VOICE_KE_LIYE.txt) | Narration v3, awaaz ke liye. Aakhri line mein channel ka naam Vishal ke kehne par hai | 26 KB |
+
+## 05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Shots_1080p
+
+261 files, 93.5 MB. Camera film, shot 210 ka doosra view, 1920x1080. [Folder kholein](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Shots_1080p)
+
+## 05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Storyboard
+
+| File | Kya hai | Size |
+|---|---|---|
+| [STORYBOARD_v1.pdf](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Storyboard/STORYBOARD_v1.pdf) | Poora storyboard, 72 page | 13.4 MB |
+
+## 05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Storyboard/Sheets
+
+37 files, 9.3 MB. Storyboard ki asli sheet. [Folder kholein](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Storyboard/Sheets)
+
+## 06_AUDIO/1_Narration
+
+| File | Kya hai | Size |
+|---|---|---|
+| [AWAAZ_LOCK.md](06_AUDIO/1_Narration/AWAAZ_LOCK.md) | Har video ki lock awaaz | 1 KB |
+| [aakhri_ghanti_narration_1_natural.mp3](06_AUDIO/1_Narration/aakhri_ghanti_narration_1_natural.mp3) | Natural awaaz, 3 min 41 s | 3.5 MB |
+| [aakhri_ghanti_narration_2_deep.mp3](06_AUDIO/1_Narration/aakhri_ghanti_narration_2_deep.mp3) | Deep awaaz, 3 min 41 s | 3.5 MB |
+| [kaala_chashma_narration_final.mp3](06_AUDIO/1_Narration/kaala_chashma_narration_final.mp3) | Poori awaaz, 8 min 25 s | 10.1 MB |
+| [kaala_chashma_raw_recording_part1.wav](06_AUDIO/1_Narration/kaala_chashma_raw_recording_part1.wav) | Kaala Chashma ki asli recording, bhag 1 | 10.8 MB |
+| [voice_prompt_notes_25_dec.md](06_AUDIO/1_Narration/voice_prompt_notes_25_dec.md) | AI Studio ke awaaz wale prompts, record ke liye | 1 KB |
+
+## 06_AUDIO/1_Narration/three_golden_lines_voice
+
+| File | Kya hai | Size |
+|---|---|---|
+| [scene1_line1.wav](06_AUDIO/1_Narration/three_golden_lines_voice/scene1_line1.wav) | Tavish ki awaaz, scene 1 line 1 | 0.2 MB |
+| [scene2_line1.wav](06_AUDIO/1_Narration/three_golden_lines_voice/scene2_line1.wav) | Tavish ki awaaz, scene 2 line 1 | 0.1 MB |
+| [scene2_line2.wav](06_AUDIO/1_Narration/three_golden_lines_voice/scene2_line2.wav) | Tavish ki awaaz, scene 2 line 2 | 0.2 MB |
+| [scene3_line1.wav](06_AUDIO/1_Narration/three_golden_lines_voice/scene3_line1.wav) | Tavish ki awaaz, scene 3 line 1 | 84 KB |
+| [scene3_line2.wav](06_AUDIO/1_Narration/three_golden_lines_voice/scene3_line2.wav) | Tavish ki awaaz, scene 3 line 2 | 0.1 MB |
+| [scene3_line3.wav](06_AUDIO/1_Narration/three_golden_lines_voice/scene3_line3.wav) | Tavish ki awaaz, scene 3 line 3 | 0.2 MB |
+| [scene4_line1.wav](06_AUDIO/1_Narration/three_golden_lines_voice/scene4_line1.wav) | Tavish ki awaaz, scene 4 line 1 | 98 KB |
+| [scene4_line2.wav](06_AUDIO/1_Narration/three_golden_lines_voice/scene4_line2.wav) | Tavish ki awaaz, scene 4 line 2 | 0.1 MB |
+| [scene4_line3.wav](06_AUDIO/1_Narration/three_golden_lines_voice/scene4_line3.wav) | Tavish ki awaaz, scene 4 line 3 | 0.2 MB |
+| [scene5_line1.wav](06_AUDIO/1_Narration/three_golden_lines_voice/scene5_line1.wav) | Tavish ki awaaz, scene 5 line 1 | 0.1 MB |
+| [scene5_line2.wav](06_AUDIO/1_Narration/three_golden_lines_voice/scene5_line2.wav) | Tavish ki awaaz, scene 5 line 2 | 89 KB |
+| [scene5_line3.wav](06_AUDIO/1_Narration/three_golden_lines_voice/scene5_line3.wav) | Tavish ki awaaz, scene 5 line 3 | 0.2 MB |
+| [scene6_line1.wav](06_AUDIO/1_Narration/three_golden_lines_voice/scene6_line1.wav) | Tavish ki awaaz, scene 6 line 1 | 0.1 MB |
+
+## 06_AUDIO/2_Music
+
+| File | Kya hai | Size |
+|---|---|---|
+| [camera_film_background_music.mp3](06_AUDIO/2_Music/camera_film_background_music.mp3) | Camera film ka poora music, bina awaaz | 24.6 MB |
+| [kaala_chashma_slow_background_music.mp3](06_AUDIO/2_Music/kaala_chashma_slow_background_music.mp3) | Sirf music, 8 min 25 s, code se bana | 12.1 MB |
+
+## 06_AUDIO/3_Sound_Effects
+
+| File | Kya hai | Size |
+|---|---|---|
+| [camera_film_sound_effects.mp3](06_AUDIO/3_Sound_Effects/camera_film_sound_effects.mp3) | Camera film ke saare sound effects ek track mein | 24.6 MB |
+| [kaala_chashma_sound_effects.flac](06_AUDIO/3_Sound_Effects/kaala_chashma_sound_effects.flac) | Kaala Chashma ke saare sound effects ek track mein, quality poori | 9.0 MB |
+
+## 06_AUDIO
+
+| File | Kya hai | Size |
+|---|---|---|
+| [SANGEET_AUR_AWAAZ_KA_SROT.md](06_AUDIO/SANGEET_AUR_AWAAZ_KA_SROT.md) | Music aur sound kahan se aaye, licence | 1 KB |
+
+## 07_PRODUCTION_WORKFLOW/1_Guides
+
+| File | Kya hai | Size |
+|---|---|---|
+| [CAMERA_LIGHTING_STYLE_GUIDE.md](07_PRODUCTION_WORKFLOW/1_Guides/CAMERA_LIGHTING_STYLE_GUIDE.md) | Camera movement, roshni aur style ke niyam | 2 KB |
+| [PRODUCTION_WORKFLOW_GUIDE.md](07_PRODUCTION_WORKFLOW/1_Guides/PRODUCTION_WORKFLOW_GUIDE.md) | Script se final video tak ke 10 steps | 3 KB |
+| [camera_film_VISUAL_STYLE.md](07_PRODUCTION_WORKFLOW/1_Guides/camera_film_VISUAL_STYLE.md) | Camera film ka look | 1 KB |
+
+## 07_PRODUCTION_WORKFLOW/1_Guides/Production_Rules
+
+| File | Kya hai | Size |
+|---|---|---|
+| [01_VISHAL_PRODUCTION_RULES_EXACT.md](07_PRODUCTION_WORKFLOW/1_Guides/Production_Rules/01_VISHAL_PRODUCTION_RULES_EXACT.md) | Vishal ke production niyam, shabd-ba-shabd | 3 KB |
+| [02_KAALA_CHASHMA_REVIEW.md](07_PRODUCTION_WORKFLOW/1_Guides/Production_Rules/02_KAALA_CHASHMA_REVIEW.md) | Kaala Chashma ki review | 4 KB |
+| [03_PRODUCTION_CHECKLIST.md](07_PRODUCTION_WORKFLOW/1_Guides/Production_Rules/03_PRODUCTION_CHECKLIST.md) | Production checklist | 2 KB |
+| [04_LOCKED_VOICE_AND_PACE.md](07_PRODUCTION_WORKFLOW/1_Guides/Production_Rules/04_LOCKED_VOICE_AND_PACE.md) | 24 December ke awaaz aur raftaar ke niyam | 1 KB |
+
+## 07_PRODUCTION_WORKFLOW/2_Original_Documents
+
+| File | Kya hai | Size |
+|---|---|---|
+| [camera_film_PROJECT_003_ASSET_INVENTORY.md](07_PRODUCTION_WORKFLOW/2_Original_Documents/camera_film_PROJECT_003_ASSET_INVENTORY.md) | Camera film ka record | 19 KB |
+| [camera_film_START_GATE.md](07_PRODUCTION_WORKFLOW/2_Original_Documents/camera_film_START_GATE.md) | Camera film ka record | 1 KB |
+| [kaala_chashma_ANIMATION_WORKFLOW.md](07_PRODUCTION_WORKFLOW/2_Original_Documents/kaala_chashma_ANIMATION_WORKFLOW.md) | Animation workflow | 2 KB |
+| [kaala_chashma_RENDER_SETTINGS_AND_TECHNICAL_INFO.md](07_PRODUCTION_WORKFLOW/2_Original_Documents/kaala_chashma_RENDER_SETTINGS_AND_TECHNICAL_INFO.md) | Render settings and technical info | 3 KB |
+| [kaala_chashma_STATUS_AND_OPEN_ISSUES.md](07_PRODUCTION_WORKFLOW/2_Original_Documents/kaala_chashma_STATUS_AND_OPEN_ISSUES.md) | Status and open issues | 2 KB |
+| [kaala_chashma_TAVISH_STYLE_WORKFLOW_HINGLISH.md](07_PRODUCTION_WORKFLOW/2_Original_Documents/kaala_chashma_TAVISH_STYLE_WORKFLOW_HINGLISH.md) | Tavish style workflow hinglish | 2 KB |
+| [kaala_chashma_sound_reuse_notes.md](07_PRODUCTION_WORKFLOW/2_Original_Documents/kaala_chashma_sound_reuse_notes.md) | Awaaz dobara istemaal karna | 1 KB |
+| [three_golden_lines_README.md](07_PRODUCTION_WORKFLOW/2_Original_Documents/three_golden_lines_README.md) | Tavish film kaise bani | 1 KB |
+
+## 07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v1
+
+63 files, 2.5 MB. Camera film v1 ka code. [Folder kholein](07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v1)
+
+## 07_PRODUCTION_WORKFLOW/3_Animation_Code/caption_font
+
+| File | Kya hai | Size |
+|---|---|---|
+| [OFL.txt](07_PRODUCTION_WORKFLOW/3_Animation_Code/caption_font/OFL.txt) | Font ka free licence | 4 KB |
+| [mukta.ttf](07_PRODUCTION_WORKFLOW/3_Animation_Code/caption_font/mukta.ttf) | Captions ka Hindi font | 0.4 MB |
+
+## 07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn
+
+| File | Kya hai | Size |
+|---|---|---|
+| [README.md](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/README.md) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 1 KB |
+| [base.js](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/base.js) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 15 KB |
+| [cast.js](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/cast.js) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 29 KB |
+| [chars.js](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/chars.js) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 16 KB |
+| [data.js](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/data.js) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 54 KB |
+| [engine.js](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/engine.js) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 16 KB |
+| [helpers.js](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/helpers.js) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 9 KB |
+| [lib.js](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/lib.js) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 10 KB |
+| [make.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/make.py) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 6 KB |
+| [mix.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/mix.py) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 2 KB |
+| [music.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/music.py) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 14 KB |
+| [page.html](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/page.html) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 1 KB |
+| [places.js](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/places.js) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 31 KB |
+| [preview.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/preview.py) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 1 KB |
+| [render.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/render.py) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 3 KB |
+| [rig.js](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/rig.js) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 18 KB |
+| [rig2.js](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/rig2.js) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 10 KB |
+| [sets.js](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/sets.js) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 20 KB |
+| [sheet.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/sheet.py) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 1 KB |
+| [snap.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/snap.py) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 1 KB |
+| [story1.js](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/story1.js) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 22 KB |
+| [story2.js](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/story2.js) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 26 KB |
+| [story3.js](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/story3.js) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 27 KB |
+| [testpage.html](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn/testpage.html) | Pehla, code se bana version. Vishal ne ye look nahi rakha, sirf record | 1 KB |
+
+## 07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted
+
+| File | Kya hai | Size |
+|---|---|---|
+| [SCENE_LIST.md](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/SCENE_LIST.md) | Kaun sa character aur background kahan | 33 KB |
+| [anim.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/anim.py) | Painted film ka hissa | 27 KB |
+| [art.npz](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/art.npz) | Aarav ke bhaagne wale hisse aur sadak, film ke code ke liye | 33.7 MB |
+| [cut.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/cut.py) | Painted film ka hissa | 2 KB |
+| [cut2.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/cut2.py) | Painted film ka hissa | 1 KB |
+| [cut3.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/cut3.py) | Sheets se cut-out banata hai | 3 KB |
+| [cutall.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/cutall.py) | Painted film ka hissa | 5 KB |
+| [extra_sprites.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/extra_sprites.py) | Painted film ka hissa | 3 KB |
+| [film.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/film.py) | Painted film ka engine: camera, roshni, aag, dhuan | 35 KB |
+| [film_files_map.json](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/film_files_map.json) | Purane aur naye file naam | 4 KB |
+| [mix_sound.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/mix_sound.py) | Painted film ka hissa | 2 KB |
+| [premix.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/premix.py) | Painted film ka hissa | 1 KB |
+| [scene_list.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/scene_list.py) | Painted film ka hissa | 4 KB |
+| [score.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/score.py) | Slow music banata hai | 7 KB |
+| [setup_film_folder.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/setup_film_folder.py) | Library se film ka folder dobara banata hai | 2 KB |
+| [shots.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/shots.py) | Har shot ka camera aur action | 41 KB |
+| [sprite_boxes.json](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/sprite_boxes.json) | Painted film ka hissa | 1 KB |
+| [sprite_burnt.json](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/sprite_burnt.json) | Painted film ka hissa | 1 KB |
+| [st2.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/st2.py) | Kaala Chashma ka code | 1 KB |
+| [up.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/up.py) | Painted film ka hissa | 1 KB |
+| [upP.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/upP.py) | Kaala Chashma ka code | 1 KB |
+| [upall.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/upall.py) | Kaala Chashma ka code | 1 KB |
+
+## 07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_sound_effects
+
+| File | Kya hai | Size |
+|---|---|---|
+| [common.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_sound_effects/common.py) | sfx.py ko chahiye | 1 KB |
+| [project.json](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_sound_effects/project.json) | sfx.py ko chahiye | 1 KB |
+| [sfx.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_sound_effects/sfx.py) | Saare sound effects banata hai | 11 KB |
+
+## 07_PRODUCTION_WORKFLOW/3_Animation_Code/sheet_tools
+
+| File | Kya hai | Size |
+|---|---|---|
+| [README.md](07_PRODUCTION_WORKFLOW/3_Animation_Code/sheet_tools/README.md) | Sheet banane aur 4x bada karne ka tool | 1 KB |
+| [build_sheets.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/sheet_tools/build_sheets.py) | Sheet banane aur 4x bada karne ka tool | 10 KB |
+| [build_sheets_v2.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/sheet_tools/build_sheets_v2.py) | Sheet banane aur 4x bada karne ka tool | 6 KB |
+| [enlarge_4x.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/sheet_tools/enlarge_4x.py) | Sheet banane aur 4x bada karne ka tool | 1 KB |
+
+## 07_PRODUCTION_WORKFLOW/3_Animation_Code/tavish_animation_tests
+
+| File | Kya hai | Size |
+|---|---|---|
+| [test01_anim.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/tavish_animation_tests/test01_anim.py) | Tavish test 1 | 9 KB |
+| [test01_faces.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/tavish_animation_tests/test01_faces.py) | Tavish test 1 | 1 KB |
+| [test01_facetex.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/tavish_animation_tests/test01_facetex.py) | Tavish test 1 | 2 KB |
+| [test01_prep.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/tavish_animation_tests/test01_prep.py) | Tavish test 1 | 6 KB |
+| [test02_scene.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/tavish_animation_tests/test02_scene.py) | Tavish test 2: hawa, mist, chamakti lines | 10 KB |
+| [test02_seg.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/tavish_animation_tests/test02_seg.py) | Tavish test 2: hawa, mist, chamakti lines | 2 KB |
+| [test02_sound.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/tavish_animation_tests/test02_sound.py) | Tavish test 2: hawa, mist, chamakti lines | 3 KB |
+| [test02_tex.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/tavish_animation_tests/test02_tex.py) | Tavish test 2: hawa, mist, chamakti lines | 3 KB |
+
+## 07_PRODUCTION_WORKFLOW/3_Animation_Code/tavish_character_tools
+
+| File | Kya hai | Size |
+|---|---|---|
+| [build_blink_mouth.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/tavish_character_tools/build_blink_mouth.py) | Tavish ke assets banane ka tool | 3 KB |
+| [build_layers.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/tavish_character_tools/build_layers.py) | Tavish ke assets banane ka tool | 4 KB |
+| [fix_front_face.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/tavish_character_tools/fix_front_face.py) | Tavish ke assets banane ka tool | 3 KB |
+| [upscale.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/tavish_character_tools/upscale.py) | Tavish ki tasveer badi karne ka tool | 1 KB |
+
+## 07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines
+
+| File | Kya hai | Size |
+|---|---|---|
+| [art03.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/art03.py) | Three Golden Lines film ka hissa | 3 KB |
+| [engine.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/engine.py) | Three Golden Lines film ka hissa | 17 KB |
+| [film.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/film.py) | Three Golden Lines film ka hissa | 4 KB |
+| [mouths.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/mouths.py) | Three Golden Lines film ka hissa | 1 KB |
+| [poses.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/poses.py) | Three Golden Lines film ka hissa | 4 KB |
+| [scene01.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/scene01.py) | Three Golden Lines film ka hissa | 2 KB |
+| [scene02.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/scene02.py) | Three Golden Lines film ka hissa | 2 KB |
+| [scene03.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/scene03.py) | Three Golden Lines film ka hissa | 8 KB |
+| [scene04.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/scene04.py) | Three Golden Lines film ka hissa | 4 KB |
+| [scene05.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/scene05.py) | Three Golden Lines film ka hissa | 3 KB |
+| [scene06.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/scene06.py) | Three Golden Lines film ka hissa | 1 KB |
+| [sound.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/sound.py) | Three Golden Lines film ka hissa | 9 KB |
+| [voice.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/voice.py) | Three Golden Lines film ka hissa | 2 KB |
+| [voice_lines.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/three_golden_lines/voice_lines.py) | Three Golden Lines film ka hissa | 1 KB |
+
+## (sabse upar)
+
+| File | Kya hai | Size |
+|---|---|---|
+| [CHECK_LIBRARY.py](CHECK_LIBRARY.py) | Files ki jaanch | 1 KB |
+| [COPYRIGHT.md](COPYRIGHT.md) | Copyright | 1 KB |
+| [NOT_INCLUDED.md](NOT_INCLUDED.md) | Kya yahan nahi hai aur kyun | 1 KB |
+| [README.md](README.md) | Yahan se shuru karein | 5 KB |
+
+## _PREVIEW
+
+| File | Kya hai | Size |
+|---|---|---|
+| [aarav.jpg](_PREVIEW/aarav.jpg) | README ki chhoti tasveer | 91 KB |
+| [aryan.jpg](_PREVIEW/aryan.jpg) | README ki chhoti tasveer | 76 KB |
+| [businessman.jpg](_PREVIEW/businessman.jpg) | README ki chhoti tasveer | 34 KB |
+| [doctor_aur_bachchi.jpg](_PREVIEW/doctor_aur_bachchi.jpg) | README ki chhoti tasveer | 55 KB |
+| [dukaandar.jpg](_PREVIEW/dukaandar.jpg) | README ki chhoti tasveer | 48 KB |
+| [jagah_andar.jpg](_PREVIEW/jagah_andar.jpg) | README ki chhoti tasveer | 0.3 MB |
+| [jagah_bahar.jpg](_PREVIEW/jagah_bahar.jpg) | README ki chhoti tasveer | 0.2 MB |
+| [jagah_camera_film.jpg](_PREVIEW/jagah_camera_film.jpg) | README ki chhoti tasveer | 0.3 MB |
+| [maa.jpg](_PREVIEW/maa.jpg) | README ki chhoti tasveer | 56 KB |
+| [props.jpg](_PREVIEW/props.jpg) | README ki chhoti tasveer | 48 KB |
+| [raahgeer_biker_bachcha.jpg](_PREVIEW/raahgeer_biker_bachcha.jpg) | README ki chhoti tasveer | 67 KB |
+| [silver_camera.jpg](_PREVIEW/silver_camera.jpg) | README ki chhoti tasveer | 62 KB |
+| [tavish.jpg](_PREVIEW/tavish.jpg) | README ki chhoti tasveer | 77 KB |

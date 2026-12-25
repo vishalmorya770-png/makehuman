@@ -1,0 +1,82 @@
+# VINAY ANIME STUDIO: Asset Library
+
+Studio के सारे characters, जगहें, सामान, आवाज़, music, कहानियाँ और code एक जगह।
+
+**Characters के नियम:** तीन सुनहरी लकीरें सिर्फ़ तविश की, काला चश्मा सिर्फ़ आरव का, Silver Camera सिर्फ़ आर्यन का। [पूरे नियम](00_UNIVERSE_BIBLE/README.md)
+
+## हीरो
+
+### आरव (Kaala Chashma)
+![Aarav](_PREVIEW/aarav.jpg)
+
+[सारी files](01_CHARACTERS/02_Aarav) · [असली master तस्वीर](01_CHARACTERS/02_Aarav/1_Front_Reference/aarav_front_MASTER.png) · [कटी हुई बड़ी तस्वीरें](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts)
+
+### तविश (The Three Golden Lines)
+![Tavish](_PREVIEW/tavish.jpg)
+
+[सारी files](01_CHARACTERS/01_Tavish) · [असली master तस्वीर](01_CHARACTERS/01_Tavish/1_Front_Side_Back/tavish_front_MASTER.png) · [Layers](01_CHARACTERS/01_Tavish/4_Editable_Layers)
+
+### आर्यन (The Camera That Photographed Tomorrow)
+![Aryan](_PREVIEW/aryan.jpg)
+
+[सारी files](01_CHARACTERS/08_Aryan) · [असली master तस्वीर](01_CHARACTERS/08_Aryan/1_Front_Side_Back/aryan_front_MASTER.png) · [Character guide](01_CHARACTERS/08_Aryan/ARYAN_CHARACTER_GUIDE.md)
+
+## बाकी characters
+
+| कौन | तस्वीर |
+|---|---|
+| [दुकानदार](01_CHARACTERS/03_Shopkeeper) | ![](_PREVIEW/dukaandar.jpg) |
+| [माँ](01_CHARACTERS/04_Mother) | ![](_PREVIEW/maa.jpg) |
+| [Businessman](01_CHARACTERS/05_Businessman) | ![](_PREVIEW/businessman.jpg) |
+| [डॉक्टर, स्कूल वाली बच्ची और उसकी माँ](01_CHARACTERS/06_Doctor_and_Schoolgirl) | ![](_PREVIEW/doctor_aur_bachchi.jpg) |
+| [राहगीर, bike वाला, चश्मे वाला बच्चा](01_CHARACTERS/07_Passerby_Biker_Boy) | ![](_PREVIEW/raahgeer_biker_bachcha.jpg) |
+
+## सामान
+
+[काला चश्मा, टूटा चश्मा, पैसे, car](03_PROPS)
+![Props](_PREVIEW/props.jpg)
+
+[Silver Camera](03_PROPS/3_Silver_Camera)
+![Silver Camera](_PREVIEW/silver_camera.jpg)
+
+## जगहें
+
+[अंदर की 9 जगहें](02_BACKGROUNDS/1_Indoor)
+![](_PREVIEW/jagah_andar.jpg)
+
+[बाहर की 5 जगहें](02_BACKGROUNDS/2_Outdoor)
+![](_PREVIEW/jagah_bahar.jpg)
+
+[Camera film की 15 जगहें](02_BACKGROUNDS/4_Camera_Film)
+![](_PREVIEW/jagah_camera_film.jpg)
+
+इनमें से 12 जगहें [4 गुना बड़ी](02_BACKGROUNDS/3_Large_4x) भी हैं।
+
+## आवाज़ और music
+
+| क्या | कहाँ |
+|---|---|
+| **Lock की हुई आवाज़, हर video इसी में** | [kaala_chashma_narration_final.mp3](06_AUDIO/1_Narration/kaala_chashma_narration_final.mp3) · [नियम](06_AUDIO/1_Narration/AWAAZ_LOCK.md) |
+| Background music | [2_Music](06_AUDIO/2_Music) |
+| Sound effects | [3_Sound_Effects](06_AUDIO/3_Sound_Effects) |
+
+## बाकी सब
+
+| क्या | कहाँ |
+|---|---|
+| Studio और characters के नियम | [00_UNIVERSE_BIBLE](00_UNIVERSE_BIBLE) |
+| तस्वीर बनाने के prompts | [04_PROMPTS](04_PROMPTS) |
+| Script, storyboard, shots, thumbnail | [05_STORY_AND_STORYBOARD](05_STORY_AND_STORYBOARD) |
+| Guides और animation का code | [07_PRODUCTION_WORKFLOW](07_PRODUCTION_WORKFLOW) |
+| हर file की list | [ASSET_INDEX.md](ASSET_INDEX.md) |
+| क्या यहाँ नहीं है | [NOT_INCLUDED.md](NOT_INCLUDED.md) |
+
+## Claude या किसी और helper के लिए
+
+- File ढूँढने के लिए `MANIFEST.csv` पढ़ें: path, क्या है, और project में असली जगह।
+- `MASTER` और `APPROVED` नाम वाली files को कभी न बदलें। नया version `_v2` नाम से बनाएँ।
+- Kaala Chashma की पूरी film का folder दोबारा बनाना हो तो: `python3 07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_painted/setup_film_folder.py NAYA_FOLDER`
+- सारी files सही हैं या नहीं: `python3 CHECK_LIBRARY.py`
+- इस library में किसी दूसरे channel का नाम, logo या character न डालें।
+
+© VINAY ANIME STUDIO. [Copyright](COPYRIGHT.md)
