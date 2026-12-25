@@ -50,7 +50,7 @@ Studio के सारे characters, जगहें, सामान, आव�
 [Camera film की 15 जगहें](02_BACKGROUNDS/4_Camera_Film)
 ![](_PREVIEW/jagah_camera_film.jpg)
 
-इनमें से 12 जगहें [4 गुना बड़ी](02_BACKGROUNDS/3_Large_4x) भी हैं।
+Kaala Chashma की 12 जगहें [4 गुना बड़ी](02_BACKGROUNDS/3_Large_4x) भी हैं।
 
 ## आवाज़ और music
 
