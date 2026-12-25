@@ -1,6 +1,6 @@
 # Har file ki list
 
-Kul 1326 files, 858 MB. Checksum aur project mein asli jagah `MANIFEST.csv` mein hai.
+Kul 1449 files, 1087 MB. Checksum aur project mein asli jagah `MANIFEST.csv` mein hai.
 
 Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likhe hain.
 
@@ -99,12 +99,14 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 
 | File | Kya hai | Size |
 |---|---|---|
+| [aarav_BACKVIEW_and_glasses_front.jpg](01_CHARACTERS/02_Aarav/2_Poses_and_Expressions/aarav_BACKVIEW_and_glasses_front.jpg) | Aarav: peeche se, chashma pakde, chashma pehne (Camera film v3, Vishal ka review baaki) | 0.3 MB |
 | [aarav_angry_phone_lying.png](01_CHARACTERS/02_Aarav/2_Poses_and_Expressions/aarav_angry_phone_lying.png) | Gussa, phone par pareshan, zameen par leta | 1.0 MB |
-| [aarav_black_glasses_front_and_SIDEVIEW.jpg](01_CHARACTERS/02_Aarav/2_Poses_and_Expressions/aarav_black_glasses_front_and_SIDEVIEW.jpg) | Aarav kaale chashme mein: poora, kamar tak, side (camera film sample v3, Vishal ki haan baaki) | 0.3 MB |
+| [aarav_black_glasses_front_and_SIDEVIEW.jpg](01_CHARACTERS/02_Aarav/2_Poses_and_Expressions/aarav_black_glasses_front_and_SIDEVIEW.jpg) | Aarav kaale chashme mein: poora, kamar tak, side (camera film sample v3, sirf look approved) | 0.3 MB |
 | [aarav_burnt_on_floor.png](01_CHARACTERS/02_Aarav/2_Poses_and_Expressions/aarav_burnt_on_floor.png) | Phati jacket, zameen par, haath aage | 0.8 MB |
 | [aarav_glasses_calm_amazed_shocked.png](01_CHARACTERS/02_Aarav/2_Poses_and_Expressions/aarav_glasses_calm_amazed_shocked.png) | Chashme mein: shaant, hairaan, darr se haath dekhta | 1.4 MB |
 | [aarav_laughing_BACKVIEW_sitting_sad.png](01_CHARACTERS/02_Aarav/2_Poses_and_Expressions/aarav_laughing_BACKVIEW_sitting_sad.png) | Hansta, PEECHE SE (back view), udaas baitha | 1.1 MB |
 | [aarav_running_lookback_shouting.png](01_CHARACTERS/02_Aarav/2_Poses_and_Expressions/aarav_running_lookback_shouting.png) | Side se bhaagta, peeche dekhta, chillata | 1.2 MB |
+| [aarav_running_throwing_glasses_hands.jpg](01_CHARACTERS/02_Aarav/2_Poses_and_Expressions/aarav_running_throwing_glasses_hands.jpg) | Aarav: bhaagna, chashma phenkna, haath (Camera film v3, Vishal ka review baaki) | 0.2 MB |
 
 ## 01_CHARACTERS/02_Aarav/3_Rich_Outfit
 
@@ -137,13 +139,16 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | File | Kya hai | Size |
 |---|---|---|
 | [aarav_angry_pointing_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_angry_pointing_4x.png) | Aarav gusse mein ungli dikhata, transparent background, 4 guna bada | 3.7 MB |
-| [aarav_black_glasses_SIDEVIEW_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_black_glasses_SIDEVIEW_4x.png) | Aarav kaale chashme mein, side se, transparent background (camera film sample v3, Vishal ki haan baaki) | 3.6 MB |
-| [aarav_black_glasses_full_body_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_black_glasses_full_body_4x.png) | Aarav kaale chashme mein, poora shareer, transparent background (camera film sample v3, Vishal ki haan baaki) | 2.4 MB |
-| [aarav_black_glasses_waist_up_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_black_glasses_waist_up_4x.png) | Aarav kaale chashme mein, kamar tak, transparent background (camera film sample v3, Vishal ki haan baaki) | 4.5 MB |
+| [aarav_black_glasses_SIDEVIEW_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_black_glasses_SIDEVIEW_4x.png) | Aarav kaale chashme mein, side se, transparent background (camera film sample v3, sirf look approved) | 3.6 MB |
+| [aarav_black_glasses_front_calm_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_black_glasses_front_calm_4x.png) | Aarav kaale chashme mein, saamne se shaant, transparent background (Camera film v3, Vishal ka review baaki) | 4.5 MB |
+| [aarav_black_glasses_full_body_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_black_glasses_full_body_4x.png) | Aarav kaale chashme mein, poora shareer, transparent background (camera film sample v3, sirf look approved) | 2.4 MB |
+| [aarav_black_glasses_waist_up_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_black_glasses_waist_up_4x.png) | Aarav kaale chashme mein, kamar tak, transparent background (camera film sample v3, sirf look approved) | 4.5 MB |
 | [aarav_burnt_on_floor_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_burnt_on_floor_4x.png) | Aarav zameen par, jale kapde, transparent background, 4 guna bada | 11.2 MB |
 | [aarav_glasses_amazed_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_glasses_amazed_4x.png) | Aarav, chashma pehne, khush aur hairaan, transparent background, 4 guna bada | 4.1 MB |
 | [aarav_glasses_calm_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_glasses_calm_4x.png) | Aarav, chashma pehne, shaant, transparent background, 4 guna bada | 4.1 MB |
 | [aarav_glasses_shocked_hands_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_glasses_shocked_hands_4x.png) | Aarav, chashma pehne, apne haath dekhta hua, transparent background, 4 guna bada | 3.9 MB |
+| [aarav_hands_holding_black_glasses_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_hands_holding_black_glasses_4x.png) | Aarav ke haath mein kaala chashma, transparent background (Camera film v3, Vishal ka review baaki) | 1.3 MB |
+| [aarav_holding_glasses_near_face_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_holding_glasses_near_face_4x.png) | Aarav chashma chehre ke paas pakde, transparent background (Camera film v3, Vishal ka review baaki) | 4.4 MB |
 | [aarav_laughing_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_laughing_4x.png) | Aarav hansta hua, transparent background, 4 guna bada | 4.0 MB |
 | [aarav_lying_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_lying_4x.png) | Aarav leta hua, transparent background, 4 guna bada | 1.5 MB |
 | [aarav_on_phone_scared_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_on_phone_scared_4x.png) | Aarav phone par, dara hua, transparent background, 4 guna bada | 3.6 MB |
@@ -152,7 +157,10 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [aarav_rich_proud_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_rich_proud_4x.png) | Ameer Aarav, haath baandhe, transparent background, 4 guna bada | 3.2 MB |
 | [aarav_rich_scared_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_rich_scared_4x.png) | Ameer Aarav dara hua, transparent background, 4 guna bada | 2.8 MB |
 | [aarav_rich_walking_BACKVIEW_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_rich_walking_BACKVIEW_4x.png) | Ameer Aarav peeche se, transparent background, 4 guna bada | 1.6 MB |
+| [aarav_running_angry_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_running_angry_4x.png) | Aarav gusse mein bhaagta hua, poora shareer, transparent background (Camera film v3, Vishal ka review baaki) | 2.7 MB |
 | [aarav_sitting_sad_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_sitting_sad_4x.png) | Aarav udaas baitha, transparent background, 4 guna bada | 2.7 MB |
+| [aarav_standing_BACKVIEW_waist_up_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_standing_BACKVIEW_waist_up_4x.png) | Aarav peeche se, kamar tak, transparent background (Camera film v3, Vishal ka review baaki) | 4.1 MB |
+| [aarav_throwing_glasses_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_throwing_glasses_4x.png) | Aarav chashma phenkta hua, poora shareer, transparent background (Camera film v3, Vishal ka review baaki) | 2.2 MB |
 | [aarav_under_hospital_sheet_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_under_hospital_sheet_4x.png) | Aarav hospital ki chaadar mein, transparent background, 4 guna bada | 1.2 MB |
 | [aarav_walking_BACKVIEW_4x.png](01_CHARACTERS/02_Aarav/5_Large_4x_Cutouts/aarav_walking_BACKVIEW_4x.png) | Aarav peeche se, transparent background, 4 guna bada | 2.1 MB |
 
@@ -160,7 +168,13 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 
 | File | Kya hai | Size |
 |---|---|---|
+| [shopkeeper_YOUNG_old_photo_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_YOUNG_old_photo_4x.png) | Purani tasveer wala jawan aadmi, dukaandar jaisi naak aur aankhein, transparent background (Camera film v3, Vishal ka review baaki) | 4.0 MB |
 | [shopkeeper_calm_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_calm_4x.png) | Dukaandar shaant, transparent background, 4 guna bada | 3.2 MB |
+| [shopkeeper_camera_film_hand_on_wall_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_camera_film_hand_on_wall_4x.png) | Dukaandar ka boodha haath, deewar chhune ke liye, transparent background (Camera film v3, Vishal ka review baaki) | 2.4 MB |
+| [shopkeeper_camera_film_looking_side_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_camera_film_looking_side_4x.png) | Dukaandar tirchha dekhta hua. Roop Kaala Chashma wale dukaandar se thoda alag hai: sweater, pant, halka rang, transparent background (Camera film v3, Vishal ka review baaki) | 3.7 MB |
+| [shopkeeper_camera_film_open_hands_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_camera_film_open_hands_4x.png) | Dukaandar khaali haath dikhata hua. Roop Kaala Chashma wale dukaandar se thoda alag hai: sweater, pant, halka rang, transparent background (Camera film v3, Vishal ka review baaki) | 3.6 MB |
+| [shopkeeper_camera_film_standing_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_camera_film_standing_4x.png) | Dukaandar, camera film mein. Roop Kaala Chashma wale dukaandar se thoda alag hai: sweater, pant, halka rang, transparent background (Camera film v3, Vishal ka review baaki) | 3.7 MB |
+| [shopkeeper_camera_film_warning_finger_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_camera_film_warning_finger_4x.png) | Dukaandar ungli uthakar chetavani deta hua. Roop Kaala Chashma wale dukaandar se thoda alag hai: sweater, pant, halka rang, transparent background (Camera film v3, Vishal ka review baaki) | 5.3 MB |
 | [shopkeeper_eyes_closed_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_eyes_closed_4x.png) | Dukaandar, aankhein band, transparent background, 4 guna bada | 3.1 MB |
 | [shopkeeper_offering_glasses_4x.png](01_CHARACTERS/03_Shopkeeper/Large_4x_Cutouts/shopkeeper_offering_glasses_4x.png) | Dukaandar chashma deta hua, transparent background, 4 guna bada | 3.4 MB |
 
@@ -169,6 +183,8 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | File | Kya hai | Size |
 |---|---|---|
 | [shopkeeper_calm_offering_glasses_eyes_closed.png](01_CHARACTERS/03_Shopkeeper/shopkeeper_calm_offering_glasses_eyes_closed.png) | Boodha dukaandar: shaant, chashma dete hue, aankhein band | 1.1 MB |
+| [shopkeeper_camera_film_standing_open_hands_side.jpg](01_CHARACTERS/03_Shopkeeper/shopkeeper_camera_film_standing_open_hands_side.jpg) | Dukaandar ke 3 pose (Camera film v3, Vishal ka review baaki) | 0.2 MB |
+| [shopkeeper_camera_film_warning_and_hand.jpg](01_CHARACTERS/03_Shopkeeper/shopkeeper_camera_film_warning_and_hand.jpg) | Dukaandar ki chetavani aur uska haath (Camera film v3, Vishal ka review baaki) | 0.2 MB |
 
 ## 01_CHARACTERS/04_Mother/Large_4x_Cutouts
 
@@ -252,43 +268,64 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 |---|---|---|
 | [aryan_body_poses_sheet_v1.png](01_CHARACTERS/08_Aryan/3_Poses/aryan_body_poses_sheet_v1.png) | Aryan ke pose ki sheet | 1.3 MB |
 | [aryan_poses_A_v1.png](01_CHARACTERS/08_Aryan/3_Poses/aryan_poses_A_v1.png) | Aryan ke pose | 1.0 MB |
-| [aryan_sheet_photo_back_turning.jpg](01_CHARACTERS/08_Aryan/3_Poses/aryan_sheet_photo_back_turning.jpg) | Aryan ke 3 pose: photo lena, photo dekhna, mudna (camera film sample v3, Vishal ki haan baaki) | 0.3 MB |
-| [aryan_sheet_side_closeup_GALAT_CAMERA.jpg](01_CHARACTERS/08_Aryan/3_Poses/aryan_sheet_side_closeup_GALAT_CAMERA.jpg) | Aryan side se aur saamne se. Camera ka aakar galat hai, use mat lena (camera film sample v3, Vishal ki haan baaki) | 0.3 MB |
-| [aryan_sheet_stepping_back_GALAT_CAMERA.jpg](01_CHARACTERS/08_Aryan/3_Poses/aryan_sheet_stepping_back_GALAT_CAMERA.jpg) | Aryan peeche hat-ta hua, haath, side. Camera ka aakar galat hai, use mat lena (camera film sample v3, Vishal ki haan baaki) | 0.3 MB |
+| [aryan_sheet_calm_laughing_talking.jpg](01_CHARACTERS/08_Aryan/3_Poses/aryan_sheet_calm_laughing_talking.jpg) | Aryan: shaant, hansta, baat karta (Camera film v3, Vishal ka review baaki) | 0.3 MB |
+| [aryan_sheet_hands_reaching_key_photo.jpg](01_CHARACTERS/08_Aryan/3_Poses/aryan_sheet_hands_reaching_key_photo.jpg) | Aryan ke haath: badhta hua, chaabi, photo (Camera film v3, Vishal ka review baaki) | 0.2 MB |
+| [aryan_sheet_photo_back_turning.jpg](01_CHARACTERS/08_Aryan/3_Poses/aryan_sheet_photo_back_turning.jpg) | Aryan ke 3 pose: photo lena, photo dekhna, mudna (camera film sample v3, sirf look approved) | 0.3 MB |
+| [aryan_sheet_side_closeup_GALAT_CAMERA.jpg](01_CHARACTERS/08_Aryan/3_Poses/aryan_sheet_side_closeup_GALAT_CAMERA.jpg) | Aryan side se aur saamne se. Camera ka aakar galat hai, use mat lena (camera film sample v3, sirf look approved) | 0.3 MB |
+| [aryan_sheet_sitting_and_terrified_face.jpg](01_CHARACTERS/08_Aryan/3_Poses/aryan_sheet_sitting_and_terrified_face.jpg) | Aryan: baitha hua, aur dara hua chehra (Camera film v3, Vishal ka review baaki) | 0.2 MB |
+| [aryan_sheet_stepping_back_GALAT_CAMERA.jpg](01_CHARACTERS/08_Aryan/3_Poses/aryan_sheet_stepping_back_GALAT_CAMERA.jpg) | Aryan peeche hat-ta hua, haath, side. Camera ka aakar galat hai, use mat lena (camera film sample v3, sirf look approved) | 0.3 MB |
+| [aryan_sheet_umbrella_waving_covering_ears.jpg](01_CHARACTERS/08_Aryan/3_Poses/aryan_sheet_umbrella_waving_covering_ears.jpg) | Aryan: chhata, haath hilana, kaan band (Camera film v3, Vishal ka review baaki) | 0.3 MB |
+| [aryan_sheet_walking_running_bending_BACKVIEW.jpg](01_CHARACTERS/08_Aryan/3_Poses/aryan_sheet_walking_running_bending_BACKVIEW.jpg) | Aryan: side se chalna, bhaagna, jhukna, peeche se (Camera film v3, Vishal ka review baaki) | 0.3 MB |
 
 ## 01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts
 
-| File | Kya hai | Size |
-|---|---|---|
-| [aryan_face_afraid_2_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_face_afraid_2_4x.png) | Aryan ka chehra, dara hua, doosra, transparent background (camera film sample v3, Vishal ki haan baaki) | 2.2 MB |
-| [aryan_face_afraid_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_face_afraid_4x.png) | Aryan ka chehra, dara hua, transparent background (camera film sample v3, Vishal ki haan baaki) | 2.2 MB |
-| [aryan_face_confused_2_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_face_confused_2_4x.png) | Aryan ka chehra, uljha hua, doosra, transparent background (camera film sample v3, Vishal ki haan baaki) | 2.2 MB |
-| [aryan_face_confused_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_face_confused_4x.png) | Aryan ka chehra, uljha hua, transparent background (camera film sample v3, Vishal ki haan baaki) | 2.2 MB |
-| [aryan_face_shocked_2_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_face_shocked_2_4x.png) | Aryan ka chehra, hairaan, doosra, transparent background (camera film sample v3, Vishal ki haan baaki) | 2.2 MB |
-| [aryan_face_shocked_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_face_shocked_4x.png) | Aryan ka chehra, hairaan, transparent background (camera film sample v3, Vishal ki haan baaki) | 2.2 MB |
-| [aryan_hands_empty_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_hands_empty_4x.png) | Aryan ke khaali haath, kuch bhi pakdane ke liye, transparent background (camera film sample v3, Vishal ki haan baaki) | 2.0 MB |
-| [aryan_hands_holding_camera_back_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_hands_holding_camera_back_4x.png) | Aryan ke haath, camera ka pichhla hissa, transparent background (camera film sample v3, Vishal ki haan baaki) | 3.1 MB |
-| [aryan_hands_layer_thumbs_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_hands_layer_thumbs_4x.png) | Aryan ke angoothe (alag layer), transparent background (camera film sample v3, Vishal ki haan baaki) | 0.2 MB |
-| [aryan_holding_blank_photo_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_holding_blank_photo_4x.png) | Aryan khaali photo pakde, transparent background (camera film sample v3, Vishal ki haan baaki) | 5.2 MB |
-| [aryan_holding_camera_front_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_holding_camera_front_4x.png) | Aryan saamne se, camera haath mein, transparent background (camera film sample v3, Vishal ki haan baaki) | 5.9 MB |
-| [aryan_holding_photo_with_picture_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_holding_photo_with_picture_4x.png) | Aryan tasveer wali photo pakde, transparent background (camera film sample v3, Vishal ki haan baaki) | 5.2 MB |
-| [aryan_looking_at_photo_full_body_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_looking_at_photo_full_body_4x.png) | Aryan photo dekhta hua, poora shareer, transparent background (camera film sample v3, Vishal ki haan baaki) | 2.4 MB |
-| [aryan_side_closeup_scared_2_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_side_closeup_scared_2_4x.png) | Aryan side se paas se, dara hua, doosra, transparent background (camera film sample v3, Vishal ki haan baaki) | 3.1 MB |
-| [aryan_side_closeup_scared_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_side_closeup_scared_4x.png) | Aryan side se paas se, dara hua, transparent background (camera film sample v3, Vishal ki haan baaki) | 6.3 MB |
-| [aryan_standing_BACKVIEW_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_standing_BACKVIEW_4x.png) | Aryan peeche se, poora shareer, transparent background (camera film sample v3, Vishal ki haan baaki) | 5.5 MB |
-| [aryan_stepping_back_scared_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_stepping_back_scared_4x.png) | Aryan dar kar peeche hat-ta hua, transparent background (camera film sample v3, Vishal ki haan baaki) | 2.8 MB |
-| [aryan_taking_photo_BACKVIEW_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_taking_photo_BACKVIEW_4x.png) | Aryan peeche se, photo leta hua, transparent background (camera film sample v3, Vishal ki haan baaki) | 4.4 MB |
-| [aryan_taking_photo_BACKVIEW_layer_arm_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_taking_photo_BACKVIEW_layer_arm_4x.png) | Aryan peeche se, sirf camera wala haath (alag layer), transparent background (camera film sample v3, Vishal ki haan baaki) | 0.6 MB |
-| [aryan_taking_photo_BACKVIEW_layer_body_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_taking_photo_BACKVIEW_layer_body_4x.png) | Aryan peeche se, sirf dhad (alag layer), transparent background (camera film sample v3, Vishal ki haan baaki) | 3.8 MB |
-| [aryan_taking_photo_full_body_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_taking_photo_full_body_4x.png) | Aryan photo leta hua, poora shareer, transparent background (camera film sample v3, Vishal ki haan baaki) | 2.4 MB |
-| [aryan_turning_to_look_back_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_turning_to_look_back_4x.png) | Aryan mudkar peeche dekhta hua, transparent background (camera film sample v3, Vishal ki haan baaki) | 4.5 MB |
-| [aryan_walking_front_4x.png](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts/aryan_walking_front_4x.png) | Aryan chalta hua, transparent background (camera film sample v3, Vishal ki haan baaki) | 2.4 MB |
+37 files, 124.4 MB. Aryan chhata pakde, transparent background (Camera film v3, Vishal ka review baaki). [Folder kholein](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts)
 
 ## 01_CHARACTERS/08_Aryan
 
 | File | Kya hai | Size |
 |---|---|---|
 | [ARYAN_CHARACTER_GUIDE.md](01_CHARACTERS/08_Aryan/ARYAN_CHARACTER_GUIDE.md) | Aryan ke rang, nishan, aur kya kabhi nahi badalna | 3 KB |
+
+## 01_CHARACTERS/09_Aryan_Friend/Large_4x_Cutouts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [aryan_friend_embarrassed_4x.png](01_CHARACTERS/09_Aryan_Friend/Large_4x_Cutouts/aryan_friend_embarrassed_4x.png) | Aryan ka dost, jhenpa hua, transparent background (Camera film v3, Vishal ka review baaki) | 4.3 MB |
+| [aryan_friend_laughing_with_phone_4x.png](01_CHARACTERS/09_Aryan_Friend/Large_4x_Cutouts/aryan_friend_laughing_with_phone_4x.png) | Aryan ka dost, phone lekar hansta hua, transparent background (Camera film v3, Vishal ka review baaki) | 4.1 MB |
+| [aryan_friend_shocked_empty_hands_4x.png](01_CHARACTERS/09_Aryan_Friend/Large_4x_Cutouts/aryan_friend_shocked_empty_hands_4x.png) | Aryan ka dost, hairaan, phone haath se chhoot gaya, transparent background (Camera film v3, Vishal ka review baaki) | 4.4 MB |
+
+## 01_CHARACTERS/09_Aryan_Friend
+
+| File | Kya hai | Size |
+|---|---|---|
+| [aryan_friend_laughing_shocked_embarrassed.jpg](01_CHARACTERS/09_Aryan_Friend/aryan_friend_laughing_shocked_embarrassed.jpg) | Aryan ke dost ke 3 bhaav (Camera film v3, Vishal ka review baaki) | 0.3 MB |
+
+## 01_CHARACTERS/10_Tea_Seller/Large_4x_Cutouts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [tea_seller_holding_kettle_4x.png](01_CHARACTERS/10_Tea_Seller/Large_4x_Cutouts/tea_seller_holding_kettle_4x.png) | Chaiwala, ketli pakde, transparent background (Camera film v3, Vishal ka review baaki) | 4.9 MB |
+
+## 01_CHARACTERS/10_Tea_Seller
+
+| File | Kya hai | Size |
+|---|---|---|
+| [tea_seller_and_young_shopkeeper.jpg](01_CHARACTERS/10_Tea_Seller/tea_seller_and_young_shopkeeper.jpg) | Chaiwala, aur purani tasveer wala jawan dukaandar (Camera film v3, Vishal ka review baaki) | 0.2 MB |
+
+## 01_CHARACTERS/11_Shadow_Figure/Large_4x_Cutouts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [shadow_figure_full_body_4x.png](01_CHARACTERS/11_Shadow_Figure/Large_4x_Cutouts/shadow_figure_full_body_4x.png) | Kaali parchhai, poora shareer, transparent background (Camera film v3, Vishal ka review baaki) | 0.8 MB |
+| [shadow_figure_reaching_hand_4x.png](01_CHARACTERS/11_Shadow_Figure/Large_4x_Cutouts/shadow_figure_reaching_hand_4x.png) | Kaali parchhai, haath badhati hui, transparent background (Camera film v3, Vishal ka review baaki) | 1.2 MB |
+| [shadow_figure_waist_up_4x.png](01_CHARACTERS/11_Shadow_Figure/Large_4x_Cutouts/shadow_figure_waist_up_4x.png) | Kaali parchhai, kamar tak, transparent background (Camera film v3, Vishal ka review baaki) | 1.0 MB |
+
+## 01_CHARACTERS/11_Shadow_Figure
+
+| File | Kya hai | Size |
+|---|---|---|
+| [shadow_figure_3_poses.jpg](01_CHARACTERS/11_Shadow_Figure/shadow_figure_3_poses.jpg) | Kaali parchhai ke 3 pose (Camera film v3, Vishal ka review baaki) | 0.2 MB |
 
 ## 01_CHARACTERS
 
@@ -342,27 +379,40 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 
 | File | Kya hai | Size |
 |---|---|---|
+| [aarav_high_room_city_window.jpg](02_BACKGROUNDS/4_Camera_Film/aarav_high_room_city_window.jpg) | Oonchi imaarat ka khaali kamra, khidki se sheher (Camera film v3, Vishal ka review baaki) | 0.3 MB |
 | [abandoned_shop_empty_shelf.jpg](02_BACKGROUNDS/4_Camera_Film/abandoned_shop_empty_shelf.jpg) | Khaali shelf (shot 128) | 0.3 MB |
 | [abandoned_shop_inside.jpg](02_BACKGROUNDS/4_Camera_Film/abandoned_shop_inside.jpg) | Band padi dukaan andar se (shot 127) | 0.4 MB |
+| [abandoned_shop_outside_tea_stall.jpg](02_BACKGROUNDS/4_Camera_Film/abandoned_shop_outside_tea_stall.jpg) | Band dukaan bahar se, saath mein chai ki tapri (Camera film v3, Vishal ka review baaki) | 0.5 MB |
+| [abandoned_shop_shelf_clean_spot.jpg](02_BACKGROUNDS/4_Camera_Film/abandoned_shop_shelf_clean_spot.jpg) | Band dukaan ki khaali shelf, beech mein saaf jagah (Camera film v3, Vishal ka review baaki) | 0.4 MB |
 | [antique_shop_shelf_light_beam.jpg](02_BACKGROUNDS/4_Camera_Film/antique_shop_shelf_light_beam.jpg) | Purani dukaan ki shelf | 0.5 MB |
 | [antique_shop_street_evening.jpg](02_BACKGROUNDS/4_Camera_Film/antique_shop_street_evening.jpg) | Purani dukaan wali gali, shaam (shot 19) | 0.5 MB |
+| [aryan_bedroom_night_lamp_on.jpg](02_BACKGROUNDS/4_Camera_Film/aryan_bedroom_night_lamp_on.jpg) | Aryan ka kamra, raat, lamp jala hua (Camera film v3, Vishal ka review baaki) | 0.3 MB |
+| [aryan_bedroom_window_open_moonlight.jpg](02_BACKGROUNDS/4_Camera_Film/aryan_bedroom_window_open_moonlight.jpg) | Aryan ka kamra, khidki khuli, chaandni (Camera film v3, Vishal ka review baaki) | 0.3 MB |
+| [aryan_desk_closeup_night.jpg](02_BACKGROUNDS/4_Camera_Film/aryan_desk_closeup_night.jpg) | Aryan ki mez paas se, raat (Camera film v3, Vishal ka review baaki) | 0.3 MB |
 | [aryan_room_dark.jpg](02_BACKGROUNDS/4_Camera_Film/aryan_room_dark.jpg) | Aryan ka kamra, andhera (shot 247) | 0.2 MB |
 | [aryan_room_wall_night.jpg](02_BACKGROUNDS/4_Camera_Film/aryan_room_wall_night.jpg) | Aryan ke kamre ki deewar aur khidki (shot 66) | 0.3 MB |
 | [aryan_room_window_moon.jpg](02_BACKGROUNDS/4_Camera_Film/aryan_room_window_moon.jpg) | Aryan ke kamre ki khidki, chaandni (shot 248) | 0.4 MB |
 | [city_rooftops_night.jpg](02_BACKGROUNDS/4_Camera_Film/city_rooftops_night.jpg) | Shehar ki chhatein, raat (shot 196) | 0.4 MB |
+| [college_classroom.jpg](02_BACKGROUNDS/4_Camera_Film/college_classroom.jpg) | College ki khaali class (Camera film v3, Vishal ka review baaki) | 0.4 MB |
+| [college_gate_morning.jpg](02_BACKGROUNDS/4_Camera_Film/college_gate_morning.jpg) | College ka gate, subah (Camera film v3, Vishal ka review baaki) | 0.6 MB |
 | [dark_empty_room.jpg](02_BACKGROUNDS/4_Camera_Film/dark_empty_room.jpg) | Andhera khaali kamra (shot 205) | 79 KB |
+| [empty_city_street_night.jpg](02_BACKGROUNDS/4_Camera_Film/empty_city_street_night.jpg) | Sunsaan sheher ki sadak, raat (Camera film v3, Vishal ka review baaki) | 0.3 MB |
+| [railway_station_loudspeaker_night.jpg](02_BACKGROUNDS/4_Camera_Film/railway_station_loudspeaker_night.jpg) | Station ka loudspeaker, raat (Camera film v3, Vishal ka review baaki) | 0.2 MB |
 | [railway_station_night_wall_clock.jpg](02_BACKGROUNDS/4_Camera_Film/railway_station_night_wall_clock.jpg) | Railway station ki deewar aur ghadi | 0.5 MB |
 | [railway_station_night_wide.jpg](02_BACKGROUNDS/4_Camera_Film/railway_station_night_wide.jpg) | Railway station raat mein, chaand ke saath | 0.5 MB |
 | [secret_wall_three_symbols.jpg](02_BACKGROUNDS/4_Camera_Film/secret_wall_three_symbols.jpg) | Rahasyamayi deewar, teen nishan (shot 258) | 0.3 MB |
 | [station_outside_night.jpg](02_BACKGROUNDS/4_Camera_Film/station_outside_night.jpg) | Station bahar se, raat (shot 150) | 0.5 MB |
 | [station_platform_night_empty.jpg](02_BACKGROUNDS/4_Camera_Film/station_platform_night_empty.jpg) | Station ka khaali platform (shot 10) | 0.4 MB |
 | [station_tracks_mist_night.jpg](02_BACKGROUNDS/4_Camera_Film/station_tracks_mist_night.jpg) | Patriyan aur kohra (shot 160) | 0.3 MB |
+| [stone_door_with_light.jpg](02_BACKGROUNDS/4_Camera_Film/stone_door_with_light.jpg) | Patthar ka darwaza, beech se roshni (Camera film v3, Vishal ka review baaki) | 0.3 MB |
+| [stone_wall_three_blank_discs.jpg](02_BACKGROUNDS/4_Camera_Film/stone_wall_three_blank_discs.jpg) | Patthar ki deewar, teen khaali gol nishaan (Camera film v3, Vishal ka review baaki) | 0.5 MB |
 
 ## 03_PROPS/1_Glasses
 
 | File | Kya hai | Size |
 |---|---|---|
 | [black_glasses_front.png](03_PROPS/1_Glasses/black_glasses_front.png) | Kaala chashma, saamne se | 0.8 MB |
+| [black_glasses_tilted_4x.png](03_PROPS/1_Glasses/black_glasses_tilted_4x.png) | Kaala chashma, tirchha. Sirf Aarav ka, transparent background (Camera film v3, Vishal ka review baaki) | 80 KB |
 
 ## 03_PROPS/2_Car_Money_Broken_Glasses/Large_4x_Cutouts
 
@@ -382,10 +432,10 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 
 | File | Kya hai | Size |
 |---|---|---|
-| [silver_camera_back_4x.png](03_PROPS/3_Silver_Camera/Large_4x_Cutouts/silver_camera_back_4x.png) | Silver Camera peeche se, transparent background (camera film sample v3, Vishal ki haan baaki) | 1.7 MB |
-| [silver_camera_front_4x.png](03_PROPS/3_Silver_Camera/Large_4x_Cutouts/silver_camera_front_4x.png) | Silver Camera saamne se, transparent background (camera film sample v3, Vishal ki haan baaki) | 1.9 MB |
-| [silver_camera_threequarter_4x.png](03_PROPS/3_Silver_Camera/Large_4x_Cutouts/silver_camera_threequarter_4x.png) | Silver Camera tirchha, transparent background (camera film sample v3, Vishal ki haan baaki) | 1.2 MB |
-| [silver_camera_threequarter_awake_4x.png](03_PROPS/3_Silver_Camera/Large_4x_Cutouts/silver_camera_threequarter_awake_4x.png) | Silver Camera tirchha, jaaga hua, transparent background (camera film sample v3, Vishal ki haan baaki) | 1.2 MB |
+| [silver_camera_back_4x.png](03_PROPS/3_Silver_Camera/Large_4x_Cutouts/silver_camera_back_4x.png) | Silver Camera peeche se, transparent background (camera film sample v3, sirf look approved) | 1.7 MB |
+| [silver_camera_front_4x.png](03_PROPS/3_Silver_Camera/Large_4x_Cutouts/silver_camera_front_4x.png) | Silver Camera saamne se, transparent background (camera film sample v3, sirf look approved) | 1.9 MB |
+| [silver_camera_threequarter_4x.png](03_PROPS/3_Silver_Camera/Large_4x_Cutouts/silver_camera_threequarter_4x.png) | Silver Camera tirchha, transparent background (camera film sample v3, sirf look approved) | 1.2 MB |
+| [silver_camera_threequarter_awake_4x.png](03_PROPS/3_Silver_Camera/Large_4x_Cutouts/silver_camera_threequarter_awake_4x.png) | Silver Camera tirchha, jaaga hua, transparent background (camera film sample v3, sirf look approved) | 1.2 MB |
 
 ## 03_PROPS/3_Silver_Camera
 
@@ -398,6 +448,23 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [silver_camera_reference_sheet_v1.png](03_PROPS/3_Silver_Camera/silver_camera_reference_sheet_v1.png) | Silver Camera ki reference sheet | 3.2 MB |
 | [silver_camera_sides_MASTER.png](03_PROPS/3_Silver_Camera/silver_camera_sides_MASTER.png) | Silver Camera dono side se | 0.8 MB |
 | [silver_camera_threequarter_v2.png](03_PROPS/3_Silver_Camera/silver_camera_threequarter_v2.png) | Silver Camera tirchha view | 1.1 MB |
+
+## 03_PROPS/4_Camera_Film_Props/Large_4x_Cutouts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [black_cat_jumping_4x.png](03_PROPS/4_Camera_Film_Props/Large_4x_Cutouts/black_cat_jumping_4x.png) | Kaali billi, koodti hui, transparent background (Camera film v3, Vishal ka review baaki) | 1.1 MB |
+| [black_cat_sitting_4x.png](03_PROPS/4_Camera_Film_Props/Large_4x_Cutouts/black_cat_sitting_4x.png) | Kaali billi, baithi hui, transparent background (Camera film v3, Vishal ka review baaki) | 1.0 MB |
+| [broken_glass_spilled_water_4x.png](03_PROPS/4_Camera_Film_Props/Large_4x_Cutouts/broken_glass_spilled_water_4x.png) | Toota gilaas aur gira paani, transparent background (Camera film v3, Vishal ka review baaki) | 1.7 MB |
+| [glass_of_water_4x.png](03_PROPS/4_Camera_Film_Props/Large_4x_Cutouts/glass_of_water_4x.png) | Paani ka gilaas, transparent background (Camera film v3, Vishal ka review baaki) | 1.0 MB |
+| [old_brown_book_4x.png](03_PROPS/4_Camera_Film_Props/Large_4x_Cutouts/old_brown_book_4x.png) | Purani bhoori kitaab, transparent background (Camera film v3, Vishal ka review baaki) | 1.4 MB |
+| [phone_black_screen_4x.png](03_PROPS/4_Camera_Film_Props/Large_4x_Cutouts/phone_black_screen_4x.png) | Phone, khaali kaali screen, transparent background (Camera film v3, Vishal ka review baaki) | 0.8 MB |
+
+## 03_PROPS/4_Camera_Film_Props
+
+| File | Kya hai | Size |
+|---|---|---|
+| [glass_book_phone_black_cat.jpg](03_PROPS/4_Camera_Film_Props/glass_book_phone_black_cat.jpg) | Gilaas, toota gilaas, kitaab, phone, kaali billi (Camera film v3, Vishal ka review baaki) | 0.2 MB |
 
 ## 04_PROMPTS/1_Character_Prompts
 
@@ -452,6 +519,8 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [camera_film_ALL_PROMPTS_EXACT.md](04_PROMPTS/7_Camera_Film/camera_film_ALL_PROMPTS_EXACT.md) | Aryan, Silver Camera aur sheets ke asli prompts | 32 KB |
 | [camera_film_KAALA_STYLE_v3_PROMPTS.md](04_PROMPTS/7_Camera_Film/camera_film_KAALA_STYLE_v3_PROMPTS.md) | Kaala Chashma style mein camera film ki tasveeron ke prompts | 7 KB |
 | [camera_film_STORYBOARD_PROMPTS_EXACT.md](04_PROMPTS/7_Camera_Film/camera_film_STORYBOARD_PROMPTS_EXACT.md) | Camera film ke storyboard ke asli prompts | 0.1 MB |
+| [camera_film_v3_FULL_PROMPTS.json](04_PROMPTS/7_Camera_Film/camera_film_v3_FULL_PROMPTS.json) | Wahi prompts, JSON mein (Camera film v3, Vishal ka review baaki) | 12 KB |
+| [camera_film_v3_FULL_PROMPTS.md](04_PROMPTS/7_Camera_Film/camera_film_v3_FULL_PROMPTS.md) | Poori camera film ki jagahon aur characters ke prompts (Camera film v3, Vishal ka review baaki) | 13 KB |
 | [flow_reference_1_ARYAN.png](04_PROMPTS/7_Camera_Film/flow_reference_1_ARYAN.png) | Google Flow mein attach karne wali sheet: Aryan | 3.3 MB |
 | [flow_reference_2_SILVER_CAMERA.png](04_PROMPTS/7_Camera_Film/flow_reference_2_SILVER_CAMERA.png) | Google Flow mein attach karne wali sheet: Silver Camera | 3.0 MB |
 | [flow_reference_3_AARAV_AND_SHOPKEEPER.png](04_PROMPTS/7_Camera_Film/flow_reference_3_AARAV_AND_SHOPKEEPER.png) | Google Flow mein attach karne wali sheet: Aarav aur dukaandar | 2.4 MB |
@@ -558,10 +627,10 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 
 | File | Kya hai | Size |
 |---|---|---|
-| [photo_aryan_alone.png](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Photo_Pictures/photo_aryan_alone.png) | Camera se nikli photo ki tasveer: Aryan akela (camera film sample v3, Vishal ki haan baaki) | 2.1 MB |
-| [photo_aryan_and_aarav.png](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Photo_Pictures/photo_aryan_and_aarav.png) | Camera se nikli photo ki tasveer: Aryan aur peeche Aarav (camera film sample v3, Vishal ki haan baaki) | 2.3 MB |
-| [photo_aryan_and_shadow.png](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Photo_Pictures/photo_aryan_and_shadow.png) | Camera se nikli photo ki tasveer: Aryan aur kaali parchhai (camera film sample v3, Vishal ki haan baaki) | 2.1 MB |
-| [photo_station_empty.png](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Photo_Pictures/photo_station_empty.png) | Camera se nikli photo ki tasveer: Khaali station (camera film sample v3, Vishal ki haan baaki) | 2.0 MB |
+| [photo_aryan_alone.png](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Photo_Pictures/photo_aryan_alone.png) | Camera se nikli photo ki tasveer: Aryan akela (camera film sample v3, sirf look approved) | 2.1 MB |
+| [photo_aryan_and_aarav.png](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Photo_Pictures/photo_aryan_and_aarav.png) | Camera se nikli photo ki tasveer: Aryan aur peeche Aarav (camera film sample v3, sirf look approved) | 2.3 MB |
+| [photo_aryan_and_shadow.png](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Photo_Pictures/photo_aryan_and_shadow.png) | Camera se nikli photo ki tasveer: Aryan aur kaali parchhai (camera film sample v3, sirf look approved) | 2.1 MB |
+| [photo_station_empty.png](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Photo_Pictures/photo_station_empty.png) | Camera se nikli photo ki tasveer: Khaali station (camera film sample v3, sirf look approved) | 2.0 MB |
 
 ## 05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Script
 
@@ -573,6 +642,7 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [03_NARRATION_v2.md](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Script/03_NARRATION_v2.md) | Narration v2, notes ke saath | 27 KB |
 | [03_NARRATION_v2_VOICE_KE_LIYE.txt](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Script/03_NARRATION_v2_VOICE_KE_LIYE.txt) | Narration v2, awaaz ke liye | 25 KB |
 | [04_NARRATION_v3_VOICE_KE_LIYE.txt](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Script/04_NARRATION_v3_VOICE_KE_LIYE.txt) | Narration v3, awaaz ke liye. Aakhri line mein channel ka naam Vishal ke kehne par hai | 26 KB |
+| [05_NARRATION_v4_KAALA_LAY.txt](05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Script/05_NARRATION_v4_KAALA_LAY.txt) | Abhi wali script, version 4. Aakhri subscribe line mein YouTube channel ka naam hai (Camera film v3, Vishal ka review baaki) | 24 KB |
 
 ## 05_STORY_AND_STORYBOARD/4_The_Camera_That_Photographed_Tomorrow/Shots_1080p
 
@@ -599,16 +669,19 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [kaala_chashma_raw_recording_part1.wav](06_AUDIO/1_Narration/kaala_chashma_raw_recording_part1.wav) | Kaala Chashma ki asli recording, bhag 1 | 10.8 MB |
 | [voice_prompt_notes_25_dec.md](06_AUDIO/1_Narration/voice_prompt_notes_25_dec.md) | AI Studio ke awaaz wale prompts, record ke liye | 1 KB |
 
-## 06_AUDIO/1_Narration/camera_film_sample_v3
+## 06_AUDIO/1_Narration/camera_film_v3
 
 | File | Kya hai | Size |
 |---|---|---|
-| [README.md](06_AUDIO/1_Narration/camera_film_sample_v3/README.md) | Lock awaaz banane ka poora tareeka | 3 KB |
-| [kc_text.txt](06_AUDIO/1_Narration/camera_film_sample_v3/kc_text.txt) | Mood pakadne wali Kaala Chashma ki lines | 3 KB |
-| [lines.json](06_AUDIO/1_Narration/camera_film_sample_v3/lines.json) | Har line ka samay | 3 KB |
-| [samay.py](06_AUDIO/1_Narration/camera_film_sample_v3/samay.py) | Thahrav, EQ aur raftaar theek karne ka code | 4 KB |
-| [vo_G1.wav](06_AUDIO/1_Narration/camera_film_sample_v3/vo_G1.wav) | Bina badli asli recording | 3.5 MB |
-| [vo_final.wav](06_AUDIO/1_Narration/camera_film_sample_v3/vo_final.wav) | Camera film ke pehle 75 second ki awaaz, final | 10.9 MB |
+| [README.md](06_AUDIO/1_Narration/camera_film_v3/README.md) | Lock awaaz banane ka poora tareeka (Camera film v3, Vishal ka review baaki) | 3 KB |
+| [camera_film_v3_FULL_VOICE.flac](06_AUDIO/1_Narration/camera_film_v3/camera_film_v3_FULL_VOICE.flac) | Poori camera film ki awaaz, 12 minute 50 second. Aakhri line mein YouTube channel ka naam hai (Camera film v3, Vishal ka review baaki) | 53.0 MB |
+| [camera_film_v3_raw_recording_part1.flac](06_AUDIO/1_Narration/camera_film_v3/camera_film_v3_raw_recording_part1.flac) | Asli recording, bhaag 1, bina badli (Camera film v3, Vishal ka review baaki) | 9.5 MB |
+| [camera_film_v3_raw_recording_part2.flac](06_AUDIO/1_Narration/camera_film_v3/camera_film_v3_raw_recording_part2.flac) | Asli recording, bhaag 2, bina badli. Aakhri line mein YouTube channel ka naam hai (Camera film v3, Vishal ka review baaki) | 8.8 MB |
+| [kc_text.txt](06_AUDIO/1_Narration/camera_film_v3/kc_text.txt) | Mood pakadne wali Kaala Chashma ki lines (Camera film v3, Vishal ka review baaki) | 3 KB |
+| [rang.py](06_AUDIO/1_Narration/camera_film_v3/rang.py) | Awaaz ka milaan (Camera film v3, Vishal ka review baaki) | 1 KB |
+| [rec1.txt](06_AUDIO/1_Narration/camera_film_v3/rec1.txt) | Bhaag 1 mein bole gaye shabd (Camera film v3, Vishal ka review baaki) | 13 KB |
+| [rec2.txt](06_AUDIO/1_Narration/camera_film_v3/rec2.txt) | Bhaag 2 mein bole gaye shabd (Camera film v3, Vishal ka review baaki) | 12 KB |
+| [robo.py](06_AUDIO/1_Narration/camera_film_v3/robo.py) | Robot jaisi awaaz pakadne ki jaanch (Camera film v3, Vishal ka review baaki) | 2 KB |
 
 ## 06_AUDIO/1_Narration/three_golden_lines_voice
 
@@ -633,15 +706,17 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | File | Kya hai | Size |
 |---|---|---|
 | [camera_film_background_music.mp3](06_AUDIO/2_Music/camera_film_background_music.mp3) | Camera film ka poora music, bina awaaz | 24.6 MB |
-| [camera_film_sample_v3_music.flac](06_AUDIO/2_Music/camera_film_sample_v3_music.flac) | Camera film sample v3 ka music (camera film sample v3, Vishal ki haan baaki) | 3.7 MB |
+| [camera_film_sample_v3_music.flac](06_AUDIO/2_Music/camera_film_sample_v3_music.flac) | Camera film sample v3 ka music (camera film sample v3, sirf look approved) | 3.7 MB |
+| [camera_film_v3_music.mp3](06_AUDIO/2_Music/camera_film_v3_music.mp3) | Poori camera film ka music (Camera film v3, Vishal ka review baaki) | 18.5 MB |
 | [kaala_chashma_slow_background_music.mp3](06_AUDIO/2_Music/kaala_chashma_slow_background_music.mp3) | Sirf music, 8 min 25 s, code se bana | 12.1 MB |
 
 ## 06_AUDIO/3_Sound_Effects
 
 | File | Kya hai | Size |
 |---|---|---|
-| [camera_film_sample_v3_sound_effects.flac](06_AUDIO/3_Sound_Effects/camera_film_sample_v3_sound_effects.flac) | Camera film sample v3 ke sound effects (camera film sample v3, Vishal ki haan baaki) | 4.7 MB |
+| [camera_film_sample_v3_sound_effects.flac](06_AUDIO/3_Sound_Effects/camera_film_sample_v3_sound_effects.flac) | Camera film sample v3 ke sound effects (camera film sample v3, sirf look approved) | 4.7 MB |
 | [camera_film_sound_effects.mp3](06_AUDIO/3_Sound_Effects/camera_film_sound_effects.mp3) | Camera film ke saare sound effects ek track mein | 24.6 MB |
+| [camera_film_v3_sound_effects.mp3](06_AUDIO/3_Sound_Effects/camera_film_v3_sound_effects.mp3) | Poori camera film ke sound effects (Camera film v3, Vishal ka review baaki) | 24.6 MB |
 | [kaala_chashma_sound_effects.flac](06_AUDIO/3_Sound_Effects/kaala_chashma_sound_effects.flac) | Kaala Chashma ke saare sound effects ek track mein, quality poori | 9.0 MB |
 
 ## 06_AUDIO
@@ -684,6 +759,10 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 
 63 files, 2.5 MB. Camera film v1 ka code. [Folder kholein](07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v1)
 
+## 07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v3_full
+
+45 files, 0.4 MB. Poori camera film v3 ka code (Camera film v3, Vishal ka review baaki). [Folder kholein](07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v3_full)
+
 ## 07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v3_sample
 
 | File | Kya hai | Size |
@@ -712,10 +791,10 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 
 | File | Kya hai | Size |
 |---|---|---|
-| [aage.png](07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v3_sample/base_sprites_not_for_use/aage.png) | Kachchi cut-out, camera galat aakar ka, transparent background (camera film sample v3, Vishal ki haan baaki) | 6.0 MB |
-| [haath.png](07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v3_sample/base_sprites_not_for_use/haath.png) | Kachchi cut-out, camera galat aakar ka, transparent background (camera film sample v3, Vishal ki haan baaki) | 3.3 MB |
-| [kadam.png](07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v3_sample/base_sprites_not_for_use/kadam.png) | Kachchi cut-out, camera galat aakar ka, transparent background (camera film sample v3, Vishal ki haan baaki) | 2.8 MB |
-| [pichhe.png](07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v3_sample/base_sprites_not_for_use/pichhe.png) | Kachchi cut-out, camera galat aakar ka, transparent background (camera film sample v3, Vishal ki haan baaki) | 4.4 MB |
+| [aage.png](07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v3_sample/base_sprites_not_for_use/aage.png) | Kachchi cut-out, camera galat aakar ka, transparent background (camera film sample v3, sirf look approved) | 6.0 MB |
+| [haath.png](07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v3_sample/base_sprites_not_for_use/haath.png) | Kachchi cut-out, camera galat aakar ka, transparent background (camera film sample v3, sirf look approved) | 3.3 MB |
+| [kadam.png](07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v3_sample/base_sprites_not_for_use/kadam.png) | Kachchi cut-out, camera galat aakar ka, transparent background (camera film sample v3, sirf look approved) | 2.8 MB |
+| [pichhe.png](07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v3_sample/base_sprites_not_for_use/pichhe.png) | Kachchi cut-out, camera galat aakar ka, transparent background (camera film sample v3, sirf look approved) | 4.4 MB |
 
 ## 07_PRODUCTION_WORKFLOW/3_Animation_Code/camera_film_v3_sample/font
 
@@ -856,21 +935,26 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 |---|---|---|
 | [CHECK_LIBRARY.py](CHECK_LIBRARY.py) | Files ki jaanch | 1 KB |
 | [COPYRIGHT.md](COPYRIGHT.md) | Copyright | 1 KB |
-| [NOT_INCLUDED.md](NOT_INCLUDED.md) | Kya yahan nahi hai aur kyun | 2 KB |
-| [README.md](README.md) | Yahan se shuru karein | 5 KB |
+| [NOT_INCLUDED.md](NOT_INCLUDED.md) | Kya yahan nahi hai aur kyun | 1 KB |
+| [README.md](README.md) | Yahan se shuru karein | 6 KB |
 
 ## _PREVIEW
 
 | File | Kya hai | Size |
 |---|---|---|
 | [aarav.jpg](_PREVIEW/aarav.jpg) | README ki chhoti tasveer | 91 KB |
-| [aryan.jpg](_PREVIEW/aryan.jpg) | README ki chhoti tasveer | 72 KB |
+| [aryan.jpg](_PREVIEW/aryan.jpg) | README ki chhoti tasveer | 64 KB |
+| [aryan_ka_dost.jpg](_PREVIEW/aryan_ka_dost.jpg) | README ki chhoti tasveer | 56 KB |
 | [businessman.jpg](_PREVIEW/businessman.jpg) | README ki chhoti tasveer | 34 KB |
+| [camera_film_props.jpg](_PREVIEW/camera_film_props.jpg) | README ki chhoti tasveer | 56 KB |
+| [chaiwala.jpg](_PREVIEW/chaiwala.jpg) | README ki chhoti tasveer | 23 KB |
 | [doctor_aur_bachchi.jpg](_PREVIEW/doctor_aur_bachchi.jpg) | README ki chhoti tasveer | 55 KB |
 | [dukaandar.jpg](_PREVIEW/dukaandar.jpg) | README ki chhoti tasveer | 48 KB |
+| [dukaandar_camera_film.jpg](_PREVIEW/dukaandar_camera_film.jpg) | README ki chhoti tasveer | 63 KB |
 | [jagah_andar.jpg](_PREVIEW/jagah_andar.jpg) | README ki chhoti tasveer | 0.3 MB |
 | [jagah_bahar.jpg](_PREVIEW/jagah_bahar.jpg) | README ki chhoti tasveer | 0.2 MB |
-| [jagah_camera_film.jpg](_PREVIEW/jagah_camera_film.jpg) | README ki chhoti tasveer | 0.3 MB |
+| [jagah_camera_film.jpg](_PREVIEW/jagah_camera_film.jpg) | README ki chhoti tasveer | 0.7 MB |
+| [kaali_parchhai.jpg](_PREVIEW/kaali_parchhai.jpg) | README ki chhoti tasveer | 30 KB |
 | [maa.jpg](_PREVIEW/maa.jpg) | README ki chhoti tasveer | 56 KB |
 | [props.jpg](_PREVIEW/props.jpg) | README ki chhoti tasveer | 48 KB |
 | [raahgeer_biker_bachcha.jpg](_PREVIEW/raahgeer_biker_bachcha.jpg) | README ki chhoti tasveer | 67 KB |

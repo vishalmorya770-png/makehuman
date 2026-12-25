@@ -19,9 +19,11 @@ Studio के सारे characters, जगहें, सामान, आव�
 ### आर्यन (The Camera That Photographed Tomorrow)
 ![Aryan](_PREVIEW/aryan.jpg)
 
-[सारी files](01_CHARACTERS/08_Aryan) · [असली master तस्वीर](01_CHARACTERS/08_Aryan/1_Front_Side_Back/aryan_front_MASTER.png) · [कटी हुई बड़ी तस्वीरें](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts) · [Character guide](01_CHARACTERS/08_Aryan/ARYAN_CHARACTER_GUIDE.md)
+[सारी files](01_CHARACTERS/08_Aryan) · [असली master तस्वीर](01_CHARACTERS/08_Aryan/1_Front_Side_Back/aryan_front_MASTER.png) · [कटी हुई बड़ी तस्वीरें, भागना और बैठना भी](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts) · [Character guide](01_CHARACTERS/08_Aryan/ARYAN_CHARACTER_GUIDE.md)
 
 ## बाकी characters
+
+**ध्यान दें:** Camera film v3 का विशाल का review अभी बाकी है। उसकी तस्वीरें approved नहीं हैं; `MANIFEST.csv` और `ASSET_INDEX.md` में उन पर "review baaki" लिखा है।
 
 | कौन | तस्वीर |
 |---|---|
@@ -30,6 +32,10 @@ Studio के सारे characters, जगहें, सामान, आव�
 | [Businessman](01_CHARACTERS/05_Businessman) | ![](_PREVIEW/businessman.jpg) |
 | [डॉक्टर, स्कूल वाली बच्ची और उसकी माँ](01_CHARACTERS/06_Doctor_and_Schoolgirl) | ![](_PREVIEW/doctor_aur_bachchi.jpg) |
 | [राहगीर, bike वाला, चश्मे वाला बच्चा](01_CHARACTERS/07_Passerby_Biker_Boy) | ![](_PREVIEW/raahgeer_biker_bachcha.jpg) |
+| [दुकानदार, Camera film v3 वाला रूप](01_CHARACTERS/03_Shopkeeper) (review बाकी) | ![](_PREVIEW/dukaandar_camera_film.jpg) |
+| [आर्यन का दोस्त](01_CHARACTERS/09_Aryan_Friend) (review बाकी) | ![](_PREVIEW/aryan_ka_dost.jpg) |
+| [चायवाला](01_CHARACTERS/10_Tea_Seller) (review बाकी) | ![](_PREVIEW/chaiwala.jpg) |
+| [काली परछाईं](01_CHARACTERS/11_Shadow_Figure) (review बाकी) | ![](_PREVIEW/kaali_parchhai.jpg) |
 
 ## सामान
 
@@ -39,6 +45,9 @@ Studio के सारे characters, जगहें, सामान, आव�
 [Silver Camera](03_PROPS/3_Silver_Camera) · [कटी हुई बड़ी तस्वीरें](03_PROPS/3_Silver_Camera/Large_4x_Cutouts)
 ![Silver Camera](_PREVIEW/silver_camera.jpg)
 
+[काली बिल्ली, किताब, phone, गिलास](03_PROPS/4_Camera_Film_Props) (Camera film v3, review बाकी)
+![Camera film props](_PREVIEW/camera_film_props.jpg)
+
 ## जगहें
 
 [अंदर की 9 जगहें](02_BACKGROUNDS/1_Indoor)
@@ -47,7 +56,7 @@ Studio के सारे characters, जगहें, सामान, आव�
 [बाहर की 5 जगहें](02_BACKGROUNDS/2_Outdoor)
 ![](_PREVIEW/jagah_bahar.jpg)
 
-[Camera film की 15 जगहें](02_BACKGROUNDS/4_Camera_Film)
+[Camera film की 27 जगहें](02_BACKGROUNDS/4_Camera_Film)
 ![](_PREVIEW/jagah_camera_film.jpg)
 
 Kaala Chashma की 12 जगहें [4 गुना बड़ी](02_BACKGROUNDS/3_Large_4x) भी हैं।
@@ -57,6 +66,7 @@ Kaala Chashma की 12 जगहें [4 गुना बड़ी](02_BACKGRO
 | क्या | कहाँ |
 |---|---|
 | **Lock की हुई आवाज़, हर video इसी में** | [kaala_chashma_narration_final.mp3](06_AUDIO/1_Narration/kaala_chashma_narration_final.mp3) · [नियम](06_AUDIO/1_Narration/AWAAZ_LOCK.md) |
+| Camera film v3 की पूरी आवाज़ (review बाकी) | [camera_film_v3](06_AUDIO/1_Narration/camera_film_v3) |
 | Background music | [2_Music](06_AUDIO/2_Music) |
 | Sound effects | [3_Sound_Effects](06_AUDIO/3_Sound_Effects) |
 
