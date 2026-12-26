@@ -1,6 +1,6 @@
 # Har file ki list
 
-Kul 1814 files, 1304 MB. Checksum aur project mein asli jagah `MANIFEST.csv` mein hai.
+Kul 1815 files, 1304 MB. Checksum aur project mein asli jagah `MANIFEST.csv` mein hai.
 
 Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likhe hain.
 
@@ -1249,6 +1249,7 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 
 | File | Kya hai | Size |
 |---|---|---|
+| [awaaz_saaf.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/awaaz_saaf.py) | Awaaz ke neeche effects ko dheema karna (The Snake Master, Vishal ka review baaki) | 2 KB |
 | [caps.json](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/caps.json) | Caption aur unka samay (The Snake Master, Vishal ka review baaki) | 20 KB |
 | [captions.txt](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/captions.txt) | Poori kahani ke caption (The Snake Master, Vishal ka review baaki) | 14 KB |
 | [captions_all.txt](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/captions_all.txt) | Poori kahani ke caption (The Snake Master, Vishal ka review baaki) | 14 KB |

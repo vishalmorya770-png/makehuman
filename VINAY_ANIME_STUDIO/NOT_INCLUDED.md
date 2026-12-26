@@ -11,8 +11,8 @@ Ye sab files project ke andar surakshit hain. Yahan se kuch bhi delete nahi hua.
 | "Not approved" aur "not for use" tasveerein | Galti se istemaal na ho jayein |
 | Camera film ki purani awaazein (Zeno v1 se v4, sample v3 aur v3b) | Vishal ko sahi nahi lagi. Ab lock awaaz Kaala Chashma wali hai |
 | Camera film v3 ke video aur poora mix | Film ka Vishal ka review baaki hai, aur Full HD file 100 MB se badi hai. Alag awaaz, music aur effects yahan hain |
-| The Snake Master ki jhalak aur intro ke video | Sample hain, Vishal ki haan baaki hai |
-| The Snake Master ki narration (`04_PROJECT_004_SNAKE_MASTER/06_ASSETS/AUDIO`) | Vishal ki di hui awaaz. Film aane tak project mein hi rakhi hai |
+| The Snake Master ki poori film, jhalak aur intro ke video (`04_PROJECT_004_SNAKE_MASTER/10_FINAL_RENDER`) | Vishal ka review baaki hai aur film abhi release nahi hui. 1080p file 420 MB ki hai, GitHub par ek file 100 MB se badi nahi ja sakti |
+| The Snake Master ki narration (`04_PROJECT_004_SNAKE_MASTER/06_ASSETS/AUDIO`) | Vishal ki di hui awaaz. Project mein hi rakhi hai, Vishal ke kehne par hi yahan aayegi |
 | Bouncing ball test, phone ke screenshots | Kaam ke nahi |
 
 ## Jo abhi bana hi nahi

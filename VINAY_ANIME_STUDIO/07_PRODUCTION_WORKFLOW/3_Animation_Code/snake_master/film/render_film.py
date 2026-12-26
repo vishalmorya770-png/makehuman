@@ -11,5 +11,5 @@ if __name__=='__main__':
     f1=int(round(C.END*C.FPS))
     if not (F/'out/pieces/state.json').exists():film.errors(F,True)
     if film.pieces(F,f1,float(film.opt('--budget',900))):
-        if not (F/'out/mix.m4a').exists() or (F/'out/mix.m4a').stat().st_mtime<(F/'shots.py').stat().st_mtime:film.sound(F)
+        if not (F/'out/mix.m4a').exists() or (F/'out/mix.m4a').stat().st_mtime<(F/'shots.py').stat().st_mtime:__import__('awaaz_saaf').make()
         film.join(F,f1,'film');print('DONE')
