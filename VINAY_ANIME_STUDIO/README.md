@@ -95,6 +95,7 @@ Kaala Chashma की 12 जगहें [4 गुना बड़ी](02_BACKGRO
 | Script, storyboard, shots, thumbnail | [05_STORY_AND_STORYBOARD](05_STORY_AND_STORYBOARD) |
 | The Snake Master के thumbnail का सामान (review बाकी) | [Thumbnail](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail) |
 | Guides और animation का code | [07_PRODUCTION_WORKFLOW](07_PRODUCTION_WORKFLOW) |
+| उजली video के लिए साफ़ किनारे वाले cut-outs (review बाकी) | [clean_edge_cutouts](07_PRODUCTION_WORKFLOW/3_Animation_Code/clean_edge_cutouts) |
 | Kaala Chashma जैसी video बनाने का skill | [08_VIDEO_SKILL](08_VIDEO_SKILL) |
 | हर file की list | [ASSET_INDEX.md](ASSET_INDEX.md) |
 | क्या यहाँ नहीं है | [NOT_INCLUDED.md](NOT_INCLUDED.md) |

@@ -1,6 +1,6 @@
 # Har file ki list
 
-Kul 1815 files, 1304 MB. Checksum aur project mein asli jagah `MANIFEST.csv` mein hai.
+Kul 1904 files, 1335 MB. Checksum aur project mein asli jagah `MANIFEST.csv` mein hai.
 
 Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likhe hain.
 
@@ -1120,6 +1120,27 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 |---|---|---|
 | [OFL.txt](07_PRODUCTION_WORKFLOW/3_Animation_Code/caption_font/OFL.txt) | Font ka free licence | 4 KB |
 | [mukta.ttf](07_PRODUCTION_WORKFLOW/3_Animation_Code/caption_font/mukta.ttf) | Captions ka Hindi font | 0.4 MB |
+
+## 07_PRODUCTION_WORKFLOW/3_Animation_Code/clean_edge_cutouts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [README.md](07_PRODUCTION_WORKFLOW/3_Animation_Code/clean_edge_cutouts/README.md) | Saaf kinaare wale cut-outs ke baare mein | 1 KB |
+
+## 07_PRODUCTION_WORKFLOW/3_Animation_Code/clean_edge_cutouts/snake_master
+
+62 files, 11.6 MB. Saaf kinaare wala cut-out, ujli video ke liye, premultiplied (The Snake Master, Vishal ka review baaki). [Folder kholein](07_PRODUCTION_WORKFLOW/3_Animation_Code/clean_edge_cutouts/snake_master)
+
+## 07_PRODUCTION_WORKFLOW/3_Animation_Code/clean_edge_cutouts/camera_film
+
+24 files, 19.6 MB. Saaf kinaare wala cut-out, ujli video ke liye, premultiplied (Camera film v3, Vishal ka review baaki). [Folder kholein](07_PRODUCTION_WORKFLOW/3_Animation_Code/clean_edge_cutouts/camera_film)
+
+## 07_PRODUCTION_WORKFLOW/3_Animation_Code/clean_edge_cutouts/code
+
+| File | Kya hai | Size |
+|---|---|---|
+| [clean_edges_camera_film.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/clean_edge_cutouts/code/clean_edges_camera_film.py) | Cut-out ke kinaare saaf karne ka code | 4 KB |
+| [clean_edges_snake_master.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/clean_edge_cutouts/code/clean_edges_snake_master.py) | Cut-out ke kinaare saaf karne ka code | 2 KB |
 
 ## 07_PRODUCTION_WORKFLOW/3_Animation_Code/kaala_chashma_first_version_code_drawn
 
