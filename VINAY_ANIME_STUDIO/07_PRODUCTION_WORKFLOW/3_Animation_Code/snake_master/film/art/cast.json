@@ -1,0 +1,234 @@
+{
+ "_faces": {
+  "raj": {
+   "shock": "raj_shock",
+   "dar": "raj_dar",
+   "gussa": "raj_himmat",
+   "thanda": "raj_shaant",
+   "dukh": "raj_sharm",
+   "uljhan": "raj_sharm",
+   "jigyasa": "raj_calm",
+   "khushi": "raj_shaant"
+  }
+ },
+ "raj_calm": {
+  "who": "raj",
+  "eyes": [
+   [
+    605,
+    580
+   ],
+   [
+    885,
+    580
+   ]
+  ],
+  "mouth": [
+   745,
+   805,
+   90,
+   12,
+   "l"
+  ],
+  "head": 960,
+  "bust": true
+ },
+ "raj_dar": {
+  "who": "raj",
+  "eyes": [
+   [
+    640,
+    582
+   ],
+   [
+    897,
+    582
+   ]
+  ],
+  "mouth": [
+   770,
+   830,
+   90,
+   32,
+   "o"
+  ],
+  "head": 975,
+  "bust": true
+ },
+ "raj_shock": {
+  "who": "raj",
+  "eyes": [
+   [
+    645,
+    600
+   ],
+   [
+    905,
+    600
+   ]
+  ],
+  "mouth": [
+   777,
+   865,
+   97,
+   60,
+   "o"
+  ],
+  "head": 1015,
+  "bust": true
+ },
+ "raj_himmat": {
+  "who": "raj",
+  "eyes": [
+   [
+    640,
+    610
+   ],
+   [
+    912,
+    610
+   ]
+  ],
+  "mouth": [
+   782,
+   853,
+   80,
+   10,
+   "l"
+  ],
+  "head": 990,
+  "bust": true
+ },
+ "raj_shaant": {
+  "who": "raj",
+  "eyes": [
+   [
+    622,
+    592
+   ],
+   [
+    900,
+    592
+   ]
+  ],
+  "mouth": [
+   765,
+   830,
+   100,
+   12,
+   "l"
+  ],
+  "head": 982,
+  "bust": true
+ },
+ "raj_sharm": {
+  "who": "raj",
+  "eyes": [
+   [
+    610,
+    582
+   ],
+   [
+    880,
+    582
+   ]
+  ],
+  "mouth": [
+   747,
+   805,
+   95,
+   12,
+   "l"
+  ],
+  "head": 960,
+  "bust": true
+ },
+ "d_kurta": {
+  "who": "bheed",
+  "eyes": [
+   [
+    507,
+    442
+   ],
+   [
+    727,
+    442
+   ]
+  ],
+  "mouth": [
+   622,
+   655,
+   55,
+   42,
+   "o"
+  ],
+  "head": 790,
+  "bust": true
+ },
+ "d_babu": {
+  "who": "bheed",
+  "eyes": [
+   [
+    717,
+    435
+   ],
+   [
+    907,
+    435
+   ]
+  ],
+  "mouth": [
+   815,
+   660,
+   80,
+   40,
+   "o"
+  ],
+  "head": 830,
+  "bust": true
+ },
+ "d_dada": {
+  "who": "bheed",
+  "eyes": [
+   [
+    545,
+    390
+   ],
+   [
+    748,
+    390
+   ]
+  ],
+  "mouth": [
+   645,
+   645,
+   85,
+   38,
+   "o"
+  ],
+  "head": 790,
+  "bust": true
+ },
+ "d_guard": {
+  "who": "bheed",
+  "eyes": [
+   [
+    548,
+    458
+   ],
+   [
+    742,
+    458
+   ]
+  ],
+  "mouth": [
+   650,
+   695,
+   95,
+   60,
+   "o"
+  ],
+  "head": 855,
+  "bust": true
+ }
+}

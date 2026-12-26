@@ -11,11 +11,14 @@ Ye sab files project ke andar surakshit hain. Yahan se kuch bhi delete nahi hua.
 | "Not approved" aur "not for use" tasveerein | Galti se istemaal na ho jayein |
 | Camera film ki purani awaazein (Zeno v1 se v4, sample v3 aur v3b) | Vishal ko sahi nahi lagi. Ab lock awaaz Kaala Chashma wali hai |
 | Camera film v3 ke video aur poora mix | Film ka Vishal ka review baaki hai, aur Full HD file 100 MB se badi hai. Alag awaaz, music aur effects yahan hain |
+| The Snake Master ki jhalak (preview video) | Video asset nahi hai, aur film abhi ban rahi hai |
 | Bouncing ball test, phone ke screenshots | Kaam ke nahi |
 
 ## Jo abhi bana hi nahi
 
 - Aryan ke dost, chaiwale aur kaali parchhai ki alag master tasveerein. Unke cut-outs Camera film v3 ke hain
 - Aarav ka khada side view
+- Nagraj, Kaalvyaghra, Mani ki maa aur Naglok ke nagon ke alag cut-out. Abhi sirf unki sheets hain
+- The Snake Master ki awaaz. Uski narration file Vishal denge
 - Alag-alag sound effect files. Har film ka ek hi track hai
 - Purane documents ke andar likhe folder ke naam (`film03-...`, `/mnt/project-files/...`) asli project ke hain. Yahan ki jagah `MANIFEST.csv` ke `original_project_path` column se milegi.

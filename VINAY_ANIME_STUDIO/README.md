@@ -21,9 +21,14 @@ Studio के सारे characters, जगहें, सामान, आव�
 
 [सारी files](01_CHARACTERS/08_Aryan) · [असली master तस्वीर](01_CHARACTERS/08_Aryan/1_Front_Side_Back/aryan_front_MASTER.png) · [कटी हुई बड़ी तस्वीरें, भागना और बैठना भी](01_CHARACTERS/08_Aryan/5_Large_4x_Cutouts) · [Character guide](01_CHARACTERS/08_Aryan/ARYAN_CHARACTER_GUIDE.md)
 
+### राज (The Snake Master)
+![Raj](_PREVIEW/raj.jpg)
+
+Review बाकी। [सारी files](01_CHARACTERS/12_Raj) · [Sheets](01_CHARACTERS/12_Raj/1_Sheets) · [कटी हुई बड़ी तस्वीरें](01_CHARACTERS/12_Raj/Large_4x_Cutouts)
+
 ## बाकी characters
 
-**ध्यान दें:** Camera film v3 का विशाल का review अभी बाकी है। उसकी तस्वीरें approved नहीं हैं; `MANIFEST.csv` और `ASSET_INDEX.md` में उन पर "review baaki" लिखा है।
+**ध्यान दें:** Camera film v3 और The Snake Master का विशाल का review अभी बाकी है। उनकी तस्वीरें approved नहीं हैं; `MANIFEST.csv` और `ASSET_INDEX.md` में उन पर "review baaki" लिखा है।
 
 | कौन | तस्वीर |
 |---|---|
@@ -36,6 +41,11 @@ Studio के सारे characters, जगहें, सामान, आव�
 | [आर्यन का दोस्त](01_CHARACTERS/09_Aryan_Friend) (review बाकी) | ![](_PREVIEW/aryan_ka_dost.jpg) |
 | [चायवाला](01_CHARACTERS/10_Tea_Seller) (review बाकी) | ![](_PREVIEW/chaiwala.jpg) |
 | [काली परछाईं](01_CHARACTERS/11_Shadow_Figure) (review बाकी) | ![](_PREVIEW/kaali_parchhai.jpg) |
+| [मणि, छोटा हरा सांप](01_CHARACTERS/13_Mani_Baby_Snake) (review बाकी) | ![](_PREVIEW/mani.jpg) |
+| [नागराज और नागलोक के नाग](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents) (review बाकी) | ![](_PREVIEW/nagraj.jpg) |
+| [कालव्याघ्र](01_CHARACTERS/15_Kaalvyaghra) (review बाकी) | ![](_PREVIEW/kaalvyaghra.jpg) |
+| [Mall की भीड़](01_CHARACTERS/16_Mall_Crowd) (review बाकी) | ![](_PREVIEW/mall_ki_bheed.jpg) |
+| [सांप: cobra, अजगर, करैत](01_CHARACTERS/17_Snakes) (review बाकी) | ![](_PREVIEW/saanp.jpg) |
 
 ## सामान
 
@@ -48,6 +58,9 @@ Studio के सारे characters, जगहें, सामान, आव�
 [काली बिल्ली, किताब, phone, गिलास](03_PROPS/4_Camera_Film_Props) (Camera film v3, review बाकी)
 ![Camera film props](_PREVIEW/camera_film_props.jpg)
 
+[नागमणि, टहनी, झाड़ी, पत्थर के चक्र](03_PROPS/5_Snake_Master_Props) (The Snake Master, review बाकी)
+![Snake Master props](_PREVIEW/snake_master_props.jpg)
+
 ## जगहें
 
 [अंदर की 9 जगहें](02_BACKGROUNDS/1_Indoor)
@@ -58,6 +71,9 @@ Studio के सारे characters, जगहें, सामान, आव�
 
 [Camera film की 27 जगहें](02_BACKGROUNDS/4_Camera_Film)
 ![](_PREVIEW/jagah_camera_film.jpg)
+
+[The Snake Master की 25 जगहें](02_BACKGROUNDS/5_Snake_Master) (review बाकी)
+![](_PREVIEW/jagah_snake_master.jpg)
 
 Kaala Chashma की 12 जगहें [4 गुना बड़ी](02_BACKGROUNDS/3_Large_4x) भी हैं।
 
