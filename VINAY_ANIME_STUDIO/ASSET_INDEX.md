@@ -1,6 +1,6 @@
 # Har file ki list
 
-Kul 1744 files, 1235 MB. Checksum aur project mein asli jagah `MANIFEST.csv` mein hai.
+Kul 1814 files, 1304 MB. Checksum aur project mein asli jagah `MANIFEST.csv` mein hai.
 
 Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likhe hain.
 
@@ -353,7 +353,7 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [raj_hand_trembling_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_hand_trembling_4x.png) | Raj ka kaanpta haath, transparent background (The Snake Master, Vishal ka review baaki) | 0.4 MB |
 | [raj_hands_gripping_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_hands_gripping_4x.png) | Raj ke dono haath kuch pakde hue, transparent background (The Snake Master, Vishal ka review baaki) | 0.5 MB |
 | [raj_hesitant_reaching_SIDEVIEW_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_hesitant_reaching_SIDEVIEW_4x.png) | Raj jhijhakte hue haath badhata, transparent background (The Snake Master, Vishal ka review baaki) | 0.9 MB |
-| [raj_jumping_reaching_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_jumping_reaching_4x.png) | Raj koodkar haath badhata hua, transparent background (The Snake Master, Vishal ka review baaki) | 0.9 MB |
+| [raj_jumping_reaching_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_jumping_reaching_4x.png) | Raj koodkar haath badhata hua, transparent background (The Snake Master, Vishal ka review baaki) | 1.0 MB |
 | [raj_kneeling_hand_out_front_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_kneeling_hand_out_front_4x.png) | Raj ghutne par, haath aage, saamne se, transparent background (The Snake Master, Vishal ka review baaki) | 0.9 MB |
 | [raj_kneeling_helping_SIDEVIEW_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_kneeling_helping_SIDEVIEW_4x.png) | Raj ghutne par, haath badhata hua, transparent background (The Snake Master, Vishal ka review baaki) | 1.1 MB |
 | [raj_run_cycle_1_SIDEVIEW_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_run_cycle_1_SIDEVIEW_4x.png) | Raj ka bhaagna, kadam 1, transparent background (The Snake Master, Vishal ka review baaki) | 1.1 MB |
@@ -396,15 +396,26 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [mani_face_happy_4x.png](01_CHARACTERS/13_Mani_Baby_Snake/Large_4x_Cutouts/mani_face_happy_4x.png) | Mani khush, transparent background (The Snake Master, Vishal ka review baaki) | 0.5 MB |
 | [mani_injured_lying_4x.png](01_CHARACTERS/13_Mani_Baby_Snake/Large_4x_Cutouts/mani_injured_lying_4x.png) | Mani ghayal, transparent background (The Snake Master, Vishal ka review baaki) | 0.4 MB |
 | [mani_lost_looking_up_4x.png](01_CHARACTERS/13_Mani_Baby_Snake/Large_4x_Cutouts/mani_lost_looking_up_4x.png) | Mani khoya hua, upar dekhta, transparent background (The Snake Master, Vishal ka review baaki) | 0.8 MB |
+| [mani_mother_face_front_4x.png](01_CHARACTERS/13_Mani_Baby_Snake/Large_4x_Cutouts/mani_mother_face_front_4x.png) | Mani ki maa ka chehra saamne se, transparent background (The Snake Master, Vishal ka review baaki) | 0.6 MB |
+| [mani_mother_worried_4x.png](01_CHARACTERS/13_Mani_Baby_Snake/Large_4x_Cutouts/mani_mother_worried_4x.png) | Mani ki maa, pareshan, transparent background (The Snake Master, Vishal ka review baaki) | 0.9 MB |
 | [mani_trapped_sad_4x.png](01_CHARACTERS/13_Mani_Baby_Snake/Large_4x_Cutouts/mani_trapped_sad_4x.png) | Mani daba hua, udaas, transparent background (The Snake Master, Vishal ka review baaki) | 0.5 MB |
+| [mani_with_mother_4x.png](01_CHARACTERS/13_Mani_Baby_Snake/Large_4x_Cutouts/mani_with_mother_4x.png) | Mani aur uski maa saath mein, transparent background (The Snake Master, Vishal ka review baaki) | 0.9 MB |
 
-## 01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Cutouts
+## 01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Large_4x_Cutouts
 
 | File | Kya hai | Size |
 |---|---|---|
-| [light_serpent_blue.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Cutouts/light_serpent_blue.png) | Neeli roshni ka nag, transparent background (The Snake Master, Vishal ka review baaki) | 2.4 MB |
-| [nagraj_attacking.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Cutouts/nagraj_attacking.png) | Nagraj hamla karte hue, transparent background (The Snake Master, Vishal ka review baaki) | 0.9 MB |
-| [nagraj_face_front.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Cutouts/nagraj_face_front.png) | Nagraj ka chehra saamne se, transparent background (The Snake Master, Vishal ka review baaki) | 1.3 MB |
+| [light_serpent_blue.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Large_4x_Cutouts/light_serpent_blue.png) | Neeli roshni ka nag, transparent background (The Snake Master, Vishal ka review baaki) | 2.4 MB |
+| [naglok_serpent_family_turquoise_4x.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Large_4x_Cutouts/naglok_serpent_family_turquoise_4x.png) | Naglok ka nag parivar, do bachchon ke saath, transparent background (The Snake Master, Vishal ka review baaki) | 1.3 MB |
+| [naglok_serpent_golden_4x.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Large_4x_Cutouts/naglok_serpent_golden_4x.png) | Naglok ka sunehra nag, transparent background (The Snake Master, Vishal ka review baaki) | 1.1 MB |
+| [naglok_serpent_indigo_4x.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Large_4x_Cutouts/naglok_serpent_indigo_4x.png) | Naglok ka neela nag, transparent background (The Snake Master, Vishal ka review baaki) | 1.3 MB |
+| [naglok_serpent_white_elder_4x.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Large_4x_Cutouts/naglok_serpent_white_elder_4x.png) | Naglok ka safed buzurg nag, transparent background (The Snake Master, Vishal ka review baaki) | 1.2 MB |
+| [nagraj_attacking_4x.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Large_4x_Cutouts/nagraj_attacking_4x.png) | Nagraj hamla karte hue, transparent background (The Snake Master, Vishal ka review baaki) | 2.0 MB |
+| [nagraj_bowing_4x.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Large_4x_Cutouts/nagraj_bowing_4x.png) | Nagraj sir jhukate hue, transparent background (The Snake Master, Vishal ka review baaki) | 2.3 MB |
+| [nagraj_coiled_front_4x.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Large_4x_Cutouts/nagraj_coiled_front_4x.png) | Nagraj kundli mein, saamne se, transparent background (The Snake Master, Vishal ka review baaki) | 2.2 MB |
+| [nagraj_face_SIDEVIEW_4x.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Large_4x_Cutouts/nagraj_face_SIDEVIEW_4x.png) | Nagraj ka chehra side se, transparent background (The Snake Master, Vishal ka review baaki) | 1.9 MB |
+| [nagraj_face_front_4x.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Large_4x_Cutouts/nagraj_face_front_4x.png) | Nagraj ka chehra saamne se, transparent background (The Snake Master, Vishal ka review baaki) | 2.2 MB |
+| [nagraj_injured_lying_4x.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Large_4x_Cutouts/nagraj_injured_lying_4x.png) | Nagraj ghayal, zameen par, transparent background (The Snake Master, Vishal ka review baaki) | 1.0 MB |
 
 ## 01_CHARACTERS/14_Nagraj_and_Naglok_Serpents
 
@@ -414,6 +425,23 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [naglok_serpent_families.webp](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/naglok_serpent_families.webp) | Naglok ke nag parivar (The Snake Master, Vishal ka review baaki) | 0.1 MB |
 | [nagraj_bowing_injured_side.webp](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/nagraj_bowing_injured_side.webp) | Nagraj: jhuke hue, ghayal, side se (The Snake Master, Vishal ka review baaki) | 0.1 MB |
 | [nagraj_king_cobra.webp](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/nagraj_king_cobra.webp) | Nagraj, nagon ke raja (The Snake Master, Vishal ka review baaki) | 0.2 MB |
+
+## 01_CHARACTERS/15_Kaalvyaghra/Large_4x_Cutouts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [kaalvyaghra_attacking_SIDEVIEW_4x.png](01_CHARACTERS/15_Kaalvyaghra/Large_4x_Cutouts/kaalvyaghra_attacking_SIDEVIEW_4x.png) | Kaalvyaghra side se, haath badhata hua, transparent background (The Snake Master, Vishal ka review baaki) | 1.7 MB |
+| [kaalvyaghra_face_front_4x.png](01_CHARACTERS/15_Kaalvyaghra/Large_4x_Cutouts/kaalvyaghra_face_front_4x.png) | Kaalvyaghra ka chehra, transparent background (The Snake Master, Vishal ka review baaki) | 2.1 MB |
+| [kaalvyaghra_standing_front_4x.png](01_CHARACTERS/15_Kaalvyaghra/Large_4x_Cutouts/kaalvyaghra_standing_front_4x.png) | Kaalvyaghra saamne khada, transparent background (The Snake Master, Vishal ka review baaki) | 1.8 MB |
+| [tiger_demon_face_front_4x.png](01_CHARACTERS/15_Kaalvyaghra/Large_4x_Cutouts/tiger_demon_face_front_4x.png) | Baagh rakshas ka chehra, transparent background (The Snake Master, Vishal ka review baaki) | 2.3 MB |
+| [tiger_demon_leaping_SIDEVIEW_4x.png](01_CHARACTERS/15_Kaalvyaghra/Large_4x_Cutouts/tiger_demon_leaping_SIDEVIEW_4x.png) | Baagh rakshas jhapatta hua, transparent background (The Snake Master, Vishal ka review baaki) | 1.4 MB |
+| [tiger_demon_standing_front_4x.png](01_CHARACTERS/15_Kaalvyaghra/Large_4x_Cutouts/tiger_demon_standing_front_4x.png) | Baagh rakshas saamne khada, transparent background (The Snake Master, Vishal ka review baaki) | 2.7 MB |
+| [veeraksh_child_face_crying_4x.png](01_CHARACTERS/15_Kaalvyaghra/Large_4x_Cutouts/veeraksh_child_face_crying_4x.png) | Bachpan ka Veeraksh, aansu aur gussa, transparent background (The Snake Master, Vishal ka review baaki) | 1.3 MB |
+| [veeraksh_child_kneeling_crying_4x.png](01_CHARACTERS/15_Kaalvyaghra/Large_4x_Cutouts/veeraksh_child_kneeling_crying_4x.png) | Bachpan ka Veeraksh, ghutne par rota hua, transparent background (The Snake Master, Vishal ka review baaki) | 1.5 MB |
+| [veeraksh_face_broken_armour_4x.png](01_CHARACTERS/15_Kaalvyaghra/Large_4x_Cutouts/veeraksh_face_broken_armour_4x.png) | Veeraksh ka chehra, kavach toota hua, transparent background (The Snake Master, Vishal ka review baaki) | 1.8 MB |
+| [veeraksh_falling_back_4x.png](01_CHARACTERS/15_Kaalvyaghra/Large_4x_Cutouts/veeraksh_falling_back_4x.png) | Veeraksh peeche girta hua, transparent background (The Snake Master, Vishal ka review baaki) | 1.6 MB |
+| [veeraksh_father_with_spear_4x.png](01_CHARACTERS/15_Kaalvyaghra/Large_4x_Cutouts/veeraksh_father_with_spear_4x.png) | Veeraksh ke pita, bhaala liye, transparent background (The Snake Master, Vishal ka review baaki) | 1.9 MB |
+| [veeraksh_kneeling_SIDEVIEW_4x.png](01_CHARACTERS/15_Kaalvyaghra/Large_4x_Cutouts/veeraksh_kneeling_SIDEVIEW_4x.png) | Veeraksh ghutne par, transparent background (The Snake Master, Vishal ka review baaki) | 1.3 MB |
 
 ## 01_CHARACTERS/15_Kaalvyaghra
 
@@ -487,13 +515,13 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [black_cobra_head_closeup_4x.png](01_CHARACTERS/17_Snakes/Large_4x_Cutouts/black_cobra_head_closeup_4x.png) | Kaale cobra ka sir, paas se, transparent background (The Snake Master, Vishal ka review baaki) | 1.3 MB |
 | [black_cobra_hood_up_SIDEVIEW_4x.png](01_CHARACTERS/17_Snakes/Large_4x_Cutouts/black_cobra_hood_up_SIDEVIEW_4x.png) | Kaala cobra, phan uthaye, tirchha, transparent background (The Snake Master, Vishal ka review baaki) | 1.0 MB |
 | [black_cobra_hood_up_front_4x.png](01_CHARACTERS/17_Snakes/Large_4x_Cutouts/black_cobra_hood_up_front_4x.png) | Kaala cobra, phan uthaye, saamne se, transparent background (The Snake Master, Vishal ka review baaki) | 1.0 MB |
-| [black_snake_crawling_to_camera_4x.png](01_CHARACTERS/17_Snakes/Large_4x_Cutouts/black_snake_crawling_to_camera_4x.png) | Kaala saanp camera ki taraf rengta, transparent background (The Snake Master, Vishal ka review baaki) | 1.4 MB |
+| [black_snake_crawling_to_camera_4x.png](01_CHARACTERS/17_Snakes/Large_4x_Cutouts/black_snake_crawling_to_camera_4x.png) | Kaala saanp camera ki taraf rengta, transparent background (The Snake Master, Vishal ka review baaki) | 1.5 MB |
 | [brown_cobra_hood_up_front_4x.png](01_CHARACTERS/17_Snakes/Large_4x_Cutouts/brown_cobra_hood_up_front_4x.png) | Bhoora cobra, phan uthaye, transparent background (The Snake Master, Vishal ka review baaki) | 1.2 MB |
 | [golden_cobra_BACKVIEW_4x.png](01_CHARACTERS/17_Snakes/Large_4x_Cutouts/golden_cobra_BACKVIEW_4x.png) | Sunehra cobra peeche se, transparent background (The Snake Master, Vishal ka review baaki) | 1.8 MB |
 | [golden_cobra_bowing_4x.png](01_CHARACTERS/17_Snakes/Large_4x_Cutouts/golden_cobra_bowing_4x.png) | Sunehra cobra sir jhukata hua, transparent background (The Snake Master, Vishal ka review baaki) | 0.7 MB |
 | [golden_cobra_raised_SIDEVIEW_4x.png](01_CHARACTERS/17_Snakes/Large_4x_Cutouts/golden_cobra_raised_SIDEVIEW_4x.png) | Sunehra cobra, side se, transparent background (The Snake Master, Vishal ka review baaki) | 1.2 MB |
 | [golden_snake_crawling_to_camera_4x.png](01_CHARACTERS/17_Snakes/Large_4x_Cutouts/golden_snake_crawling_to_camera_4x.png) | Sunehra saanp camera ki taraf rengta, transparent background (The Snake Master, Vishal ka review baaki) | 1.8 MB |
-| [green_snake_bowing_4x.png](01_CHARACTERS/17_Snakes/Large_4x_Cutouts/green_snake_bowing_4x.png) | Hara saanp sir jhukata hua, transparent background (The Snake Master, Vishal ka review baaki) | 0.6 MB |
+| [green_snake_bowing_4x.png](01_CHARACTERS/17_Snakes/Large_4x_Cutouts/green_snake_bowing_4x.png) | Hara saanp sir jhukata hua, transparent background (The Snake Master, Vishal ka review baaki) | 0.7 MB |
 | [krait_head_closeup_4x.png](01_CHARACTERS/17_Snakes/Large_4x_Cutouts/krait_head_closeup_4x.png) | Karait ka sir, paas se, transparent background (The Snake Master, Vishal ka review baaki) | 1.0 MB |
 | [python_BACKVIEW_4x.png](01_CHARACTERS/17_Snakes/Large_4x_Cutouts/python_BACKVIEW_4x.png) | Ajgar peeche se, transparent background (The Snake Master, Vishal ka review baaki) | 0.9 MB |
 | [python_bowing_4x.png](01_CHARACTERS/17_Snakes/Large_4x_Cutouts/python_bowing_4x.png) | Ajgar sir jhukata hua, transparent background (The Snake Master, Vishal ka review baaki) | 1.2 MB |
@@ -585,31 +613,32 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 
 | File | Kya hai | Size |
 |---|---|---|
-| [ancient_tunnel.webp](02_BACKGROUNDS/5_Snake_Master/ancient_tunnel.webp) | Praacheen surang (The Snake Master, Vishal ka review baaki) | 0.3 MB |
-| [broken_bridge_abyss.webp](02_BACKGROUNDS/5_Snake_Master/broken_bridge_abyss.webp) | Toota pul aur khaai (The Snake Master, Vishal ka review baaki) | 0.2 MB |
-| [dark_volcanic_cavern.webp](02_BACKGROUNDS/5_Snake_Master/dark_volcanic_cavern.webp) | Andheri gufa (The Snake Master, Vishal ka review baaki) | 0.2 MB |
-| [forest_edge_bushes.webp](02_BACKGROUNDS/5_Snake_Master/forest_edge_bushes.webp) | Jungle ka kinara, jhaadiyan (The Snake Master, Vishal ka review baaki) | 0.4 MB |
-| [mall_atrium_TOPVIEW.webp](02_BACKGROUNDS/5_Snake_Master/mall_atrium_TOPVIEW.webp) | Mall bilkul upar se (The Snake Master, Vishal ka review baaki) | 0.4 MB |
-| [mall_atrium_front.webp](02_BACKGROUNDS/5_Snake_Master/mall_atrium_front.webp) | Mall ka beech ka hissa (The Snake Master, Vishal ka review baaki) | 0.3 MB |
+| [ancient_tunnel.webp](02_BACKGROUNDS/5_Snake_Master/ancient_tunnel.webp) | Praacheen surang (The Snake Master, Vishal ka review baaki) | 0.7 MB |
+| [broken_bridge_abyss.webp](02_BACKGROUNDS/5_Snake_Master/broken_bridge_abyss.webp) | Toota pul aur khaai (The Snake Master, Vishal ka review baaki) | 0.5 MB |
+| [dark_volcanic_cavern.webp](02_BACKGROUNDS/5_Snake_Master/dark_volcanic_cavern.webp) | Andheri gufa (The Snake Master, Vishal ka review baaki) | 0.3 MB |
+| [forest_edge_bushes.webp](02_BACKGROUNDS/5_Snake_Master/forest_edge_bushes.webp) | Jungle ka kinara, jhaadiyan (The Snake Master, Vishal ka review baaki) | 1.0 MB |
+| [mall_atrium_TOPVIEW.webp](02_BACKGROUNDS/5_Snake_Master/mall_atrium_TOPVIEW.webp) | Mall bilkul upar se (The Snake Master, Vishal ka review baaki) | 0.9 MB |
+| [mall_atrium_front.webp](02_BACKGROUNDS/5_Snake_Master/mall_atrium_front.webp) | Mall ka beech ka hissa (The Snake Master, Vishal ka review baaki) | 1.1 MB |
 | [mall_atrium_front_ALTERNATE_v2.webp](02_BACKGROUNDS/5_Snake_Master/mall_atrium_front_ALTERNATE_v2.webp) | Mall ka beech ka hissa, doosra roop (The Snake Master, Vishal ka review baaki) | 0.3 MB |
-| [mall_balcony_from_below.webp](02_BACKGROUNDS/5_Snake_Master/mall_balcony_from_below.webp) | Mall ki balcony, neeche se (The Snake Master, Vishal ka review baaki) | 0.3 MB |
-| [mall_balcony_looking_down.webp](02_BACKGROUNDS/5_Snake_Master/mall_balcony_looking_down.webp) | Balcony se neeche ka nazara (The Snake Master, Vishal ka review baaki) | 0.3 MB |
-| [mall_escalator_closeup.webp](02_BACKGROUNDS/5_Snake_Master/mall_escalator_closeup.webp) | Mall ka escalator, paas se (The Snake Master, Vishal ka review baaki) | 0.3 MB |
-| [mall_outside_city_dusk.webp](02_BACKGROUNDS/5_Snake_Master/mall_outside_city_dusk.webp) | Mall bahar se, shaam ka sheher (The Snake Master, Vishal ka review baaki) | 0.5 MB |
-| [mall_shops_floor_level.webp](02_BACKGROUNDS/5_Snake_Master/mall_shops_floor_level.webp) | Mall ki dukaanein, zameen se (The Snake Master, Vishal ka review baaki) | 0.3 MB |
-| [mall_wall_broken_vent.webp](02_BACKGROUNDS/5_Snake_Master/mall_wall_broken_vent.webp) | Mall ki deewar, tooti jaali (The Snake Master, Vishal ka review baaki) | 0.2 MB |
-| [naglok_destroyed.webp](02_BACKGROUNDS/5_Snake_Master/naglok_destroyed.webp) | Toota hua Naglok (The Snake Master, Vishal ka review baaki) | 0.3 MB |
-| [naglok_kingdom_wide.webp](02_BACKGROUNDS/5_Snake_Master/naglok_kingdom_wide.webp) | Naglok ka poora nazara (The Snake Master, Vishal ka review baaki) | 0.4 MB |
-| [naglok_palace_terrace.webp](02_BACKGROUNDS/5_Snake_Master/naglok_palace_terrace.webp) | Naglok ka mahal (The Snake Master, Vishal ka review baaki) | 0.3 MB |
-| [naglok_village_river.webp](02_BACKGROUNDS/5_Snake_Master/naglok_village_river.webp) | Naglok ka gaon aur nadi (The Snake Master, Vishal ka review baaki) | 0.4 MB |
-| [nagmani_chamber.webp](02_BACKGROUNDS/5_Snake_Master/nagmani_chamber.webp) | Nagmani ka kaksh (The Snake Master, Vishal ka review baaki) | 0.3 MB |
-| [old_village_night.webp](02_BACKGROUNDS/5_Snake_Master/old_village_night.webp) | Purana gaon, raat (The Snake Master, Vishal ka review baaki) | 0.3 MB |
-| [raj_lane_afternoon.webp](02_BACKGROUNDS/5_Snake_Master/raj_lane_afternoon.webp) | Raj ki gali, dopahar (The Snake Master, Vishal ka review baaki) | 0.5 MB |
-| [sacred_altar_hall.webp](02_BACKGROUNDS/5_Snake_Master/sacred_altar_hall.webp) | Pavitra vedi (The Snake Master, Vishal ka review baaki) | 0.3 MB |
-| [serpent_temple_hall.webp](02_BACKGROUNDS/5_Snake_Master/serpent_temple_hall.webp) | Nag mandir andar se (The Snake Master, Vishal ka review baaki) | 0.4 MB |
-| [serpent_temple_outside_storm.webp](02_BACKGROUNDS/5_Snake_Master/serpent_temple_outside_storm.webp) | Nag mandir bahar se, toofan (The Snake Master, Vishal ka review baaki) | 0.4 MB |
-| [three_disc_puzzle_room.webp](02_BACKGROUNDS/5_Snake_Master/three_disc_puzzle_room.webp) | Teen chakra wala kaksh (The Snake Master, Vishal ka review baaki) | 0.3 MB |
-| [under_the_mall_broken_floor.webp](02_BACKGROUNDS/5_Snake_Master/under_the_mall_broken_floor.webp) | Mall ke neeche ka toota raasta (The Snake Master, Vishal ka review baaki) | 0.3 MB |
+| [mall_balcony_from_below.webp](02_BACKGROUNDS/5_Snake_Master/mall_balcony_from_below.webp) | Mall ki balcony, neeche se (The Snake Master, Vishal ka review baaki) | 1.0 MB |
+| [mall_balcony_looking_down.webp](02_BACKGROUNDS/5_Snake_Master/mall_balcony_looking_down.webp) | Balcony se neeche ka nazara (The Snake Master, Vishal ka review baaki) | 0.9 MB |
+| [mall_escalator_closeup.webp](02_BACKGROUNDS/5_Snake_Master/mall_escalator_closeup.webp) | Mall ka escalator, paas se (The Snake Master, Vishal ka review baaki) | 1.0 MB |
+| [mall_outside_city_dusk.webp](02_BACKGROUNDS/5_Snake_Master/mall_outside_city_dusk.webp) | Mall bahar se, shaam ka sheher (The Snake Master, Vishal ka review baaki) | 1.2 MB |
+| [mall_shops_floor_level.webp](02_BACKGROUNDS/5_Snake_Master/mall_shops_floor_level.webp) | Mall ki dukaanein, zameen se (The Snake Master, Vishal ka review baaki) | 0.8 MB |
+| [mall_wall_broken_vent.webp](02_BACKGROUNDS/5_Snake_Master/mall_wall_broken_vent.webp) | Mall ki deewar, tooti jaali (The Snake Master, Vishal ka review baaki) | 0.6 MB |
+| [naglok_destroyed.webp](02_BACKGROUNDS/5_Snake_Master/naglok_destroyed.webp) | Toota hua Naglok (The Snake Master, Vishal ka review baaki) | 0.9 MB |
+| [naglok_kingdom_wide.webp](02_BACKGROUNDS/5_Snake_Master/naglok_kingdom_wide.webp) | Naglok ka poora nazara (The Snake Master, Vishal ka review baaki) | 1.2 MB |
+| [naglok_palace_terrace.webp](02_BACKGROUNDS/5_Snake_Master/naglok_palace_terrace.webp) | Naglok ka mahal (The Snake Master, Vishal ka review baaki) | 0.8 MB |
+| [naglok_village_river.webp](02_BACKGROUNDS/5_Snake_Master/naglok_village_river.webp) | Naglok ka gaon aur nadi (The Snake Master, Vishal ka review baaki) | 1.2 MB |
+| [nagmani_chamber.webp](02_BACKGROUNDS/5_Snake_Master/nagmani_chamber.webp) | Nagmani ka kaksh (The Snake Master, Vishal ka review baaki) | 0.7 MB |
+| [old_village_night.webp](02_BACKGROUNDS/5_Snake_Master/old_village_night.webp) | Purana gaon, raat (The Snake Master, Vishal ka review baaki) | 0.7 MB |
+| [raj_lane_afternoon.webp](02_BACKGROUNDS/5_Snake_Master/raj_lane_afternoon.webp) | Raj ki gali, dopahar (The Snake Master, Vishal ka review baaki) | 1.2 MB |
+| [raj_room_poor_home.webp](02_BACKGROUNDS/5_Snake_Master/raj_room_poor_home.webp) | Raj ka gareeb kamra (The Snake Master, Vishal ka review baaki) | 0.3 MB |
+| [sacred_altar_hall.webp](02_BACKGROUNDS/5_Snake_Master/sacred_altar_hall.webp) | Pavitra vedi (The Snake Master, Vishal ka review baaki) | 0.8 MB |
+| [serpent_temple_hall.webp](02_BACKGROUNDS/5_Snake_Master/serpent_temple_hall.webp) | Nag mandir andar se (The Snake Master, Vishal ka review baaki) | 0.8 MB |
+| [serpent_temple_outside_storm.webp](02_BACKGROUNDS/5_Snake_Master/serpent_temple_outside_storm.webp) | Nag mandir bahar se, toofan (The Snake Master, Vishal ka review baaki) | 0.9 MB |
+| [three_disc_puzzle_room.webp](02_BACKGROUNDS/5_Snake_Master/three_disc_puzzle_room.webp) | Teen chakra wala kaksh (The Snake Master, Vishal ka review baaki) | 0.6 MB |
+| [under_the_mall_broken_floor.webp](02_BACKGROUNDS/5_Snake_Master/under_the_mall_broken_floor.webp) | Mall ke neeche ka toota raasta (The Snake Master, Vishal ka review baaki) | 0.7 MB |
 
 ## 03_PROPS/1_Glasses
 
@@ -675,12 +704,16 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | File | Kya hai | Size |
 |---|---|---|
 | [broken_branch_4x.png](03_PROPS/5_Snake_Master_Props/Large_4x_Cutouts/broken_branch_4x.png) | Tooti tehni, transparent background (The Snake Master, Vishal ka review baaki) | 0.9 MB |
+| [dark_chain_4x.png](03_PROPS/5_Snake_Master_Props/Large_4x_Cutouts/dark_chain_4x.png) | Kaali zanjeer, lambi, transparent background (The Snake Master, Vishal ka review baaki) | 1.2 MB |
 | [green_bush_4x.png](03_PROPS/5_Snake_Master_Props/Large_4x_Cutouts/green_bush_4x.png) | Hari jhaadi, transparent background (The Snake Master, Vishal ka review baaki) | 1.4 MB |
 | [house_lizard_4x.png](03_PROPS/5_Snake_Master_Props/Large_4x_Cutouts/house_lizard_4x.png) | Chhipkali, transparent background (The Snake Master, Vishal ka review baaki) | 0.3 MB |
 | [nagmani_dead_4x.png](03_PROPS/5_Snake_Master_Props/Large_4x_Cutouts/nagmani_dead_4x.png) | Nagmani, bujhi hui, transparent background (The Snake Master, Vishal ka review baaki) | 0.9 MB |
 | [nagmani_glowing_2_4x.png](03_PROPS/5_Snake_Master_Props/Large_4x_Cutouts/nagmani_glowing_2_4x.png) | Nagmani, thodi mud kar, transparent background (The Snake Master, Vishal ka review baaki) | 1.3 MB |
 | [nagmani_glowing_4x.png](03_PROPS/5_Snake_Master_Props/Large_4x_Cutouts/nagmani_glowing_4x.png) | Nagmani, chamakti hui, transparent background (The Snake Master, Vishal ka review baaki) | 1.5 MB |
 | [shopping_bag_falling_gifts_4x.png](03_PROPS/5_Snake_Master_Props/Large_4x_Cutouts/shopping_bag_falling_gifts_4x.png) | Girta shopping bag aur gift, transparent background (The Snake Master, Vishal ka review baaki) | 0.5 MB |
+| [stone_disc_1_4x.png](03_PROPS/5_Snake_Master_Props/Large_4x_Cutouts/stone_disc_1_4x.png) | Patthar ka chakra 1, transparent background (The Snake Master, Vishal ka review baaki) | 2.7 MB |
+| [stone_disc_2_4x.png](03_PROPS/5_Snake_Master_Props/Large_4x_Cutouts/stone_disc_2_4x.png) | Patthar ka chakra 2, transparent background (The Snake Master, Vishal ka review baaki) | 2.6 MB |
+| [stone_disc_3_4x.png](03_PROPS/5_Snake_Master_Props/Large_4x_Cutouts/stone_disc_3_4x.png) | Patthar ka chakra 3, transparent background (The Snake Master, Vishal ka review baaki) | 2.8 MB |
 
 ## 03_PROPS/5_Snake_Master_Props
 
@@ -1169,15 +1202,19 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [chuppi.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/chuppi.py) | Awaaz mein sahi jagah chuppi jodna, awaaz badle bina (The Snake Master, Vishal ka review baaki) | 1 KB |
 | [dekho.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/dekho.py) | Shots ki jaanch ki tasveer (The Snake Master, Vishal ka review baaki) | 1 KB |
 | [jhalak.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/jhalak.py) | Film ka code (The Snake Master, Vishal ka review baaki) | 1 KB |
-| [kaat.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/kaat.py) | Sheet se cut-out kaatna (The Snake Master, Vishal ka review baaki) | 4 KB |
+| [kaat.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/kaat.py) | Sheet se cut-out kaatna (The Snake Master, Vishal ka review baaki) | 5 KB |
 | [patti.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/patti.py) | Seedhe saanp ki patti banana (The Snake Master, Vishal ka review baaki) | 1 KB |
 | [prompts.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/prompts.py) | Film ka code (The Snake Master, Vishal ka review baaki) | 2 KB |
+| [railing.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/railing.py) | Film ka code (The Snake Master, Vishal ka review baaki) | 7 KB |
 | [saaf_likho.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/saaf_likho.py) | Cut-out bina safed daag ke save karna (The Snake Master, Vishal ka review baaki) | 1 KB |
 | [safai.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/safai.py) | Cut-out ke kinaaron ki safedi hatana (The Snake Master, Vishal ka review baaki) | 2 KB |
 | [safai2.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/safai2.py) | Ungliyon aur baazu ke beech ki safedi hatana (The Snake Master, Vishal ka review baaki) | 2 KB |
+| [safai5.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/safai5.py) | Film ka code (The Snake Master, Vishal ka review baaki) | 4 KB |
 | [sample.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/sample.py) | Sample ka video banana (The Snake Master, Vishal ka review baaki) | 1 KB |
 | [suchi.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/suchi.py) | Shots ki suchi (The Snake Master, Vishal ka review baaki) | 1 KB |
+| [tara.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/tara.py) | Film ka code (The Snake Master, Vishal ka review baaki) | 1 KB |
 | [tara_hatao.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/tara_hatao.py) | Cut-out se halka tara nishan hatana (The Snake Master, Vishal ka review baaki) | 2 KB |
+| [tara_laga.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/tara_laga.py) | Film ka code (The Snake Master, Vishal ka review baaki) | 1 KB |
 | [tukde.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/code/tukde.py) | Film ka code (The Snake Master, Vishal ka review baaki) | 1 KB |
 
 ## 07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art
@@ -1186,7 +1223,13 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 |---|---|---|
 | [PE6.png](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/PE6.png) | Dari hui aankhein, 4 hisse, badi (The Snake Master, Vishal ka review baaki) | 18.6 MB |
 | [cast.json](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/cast.json) | Chehron par aankh aur munh ki jagah (The Snake Master, Vishal ka review baaki) | 2 KB |
-| [places.json](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/places.json) | Har jagah ki roshni (The Snake Master, Vishal ka review baaki) | 3 KB |
+| [kaanch_M1.npz](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/kaanch_M1.npz) | Mall ki kaanch ki railing ki jagah (The Snake Master, Vishal ka review baaki) | 23 KB |
+| [kaanch_M3.npz](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/kaanch_M3.npz) | Balcony ki kaanch ki railing ki jagah (The Snake Master, Vishal ka review baaki) | 47 KB |
+| [places.json](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/places.json) | Har jagah ki roshni (The Snake Master, Vishal ka review baaki) | 6 KB |
+| [roshni.webp](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/roshni.webp) | Roshni ka nag, kaale par (The Snake Master, Vishal ka review baaki) | 0.4 MB |
+| [safai3.json](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/safai3.json) | Film ka code (The Snake Master, Vishal ka review baaki) | 1 KB |
+| [safai3.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/safai3.py) | Film ka code (The Snake Master, Vishal ka review baaki) | 2 KB |
+| [safai4.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/safai4.py) | Film ka code (The Snake Master, Vishal ka review baaki) | 2 KB |
 
 ## 07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/saanp
 
@@ -1200,7 +1243,7 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 
 ## 07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/sprites
 
-78 files, 12.5 MB. Film ke code ke liye asli premultiplied file. Baaki kaam ke liye Large_4x_Cutouts wali PNG lein (The Snake Master, Vishal ka review baaki). [Folder kholein](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/sprites)
+107 files, 20.1 MB. Film ke code ke liye asli premultiplied file. Baaki kaam ke liye Large_4x_Cutouts wali PNG lein (The Snake Master, Vishal ka review baaki). [Folder kholein](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/sprites)
 
 ## 07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film
 
@@ -1210,17 +1253,20 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [captions.txt](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/captions.txt) | Poori kahani ke caption (The Snake Master, Vishal ka review baaki) | 14 KB |
 | [captions_all.txt](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/captions_all.txt) | Poori kahani ke caption (The Snake Master, Vishal ka review baaki) | 14 KB |
 | [captions_start.txt](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/captions_start.txt) | Pehle minute ke caption (The Snake Master, Vishal ka review baaki) | 2 KB |
-| [kamra.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/kamra.py) | Har shot ke khaas camera angle (The Snake Master, Vishal ka review baaki) | 18 KB |
+| [film.json](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/film.json) | Film ka naam (The Snake Master, Vishal ka review baaki) | 1 KB |
+| [kamra.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/kamra.py) | Har shot ke khaas camera angle (The Snake Master, Vishal ka review baaki) | 20 KB |
 | [lines.json](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/lines.json) | Har line aur shabd ka samay (The Snake Master, Vishal ka review baaki) | 22 KB |
+| [naglok.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/naglok.py) | Naglok: baarish, roshni, kaali aag, zanjeer, chakra, girte patthar (The Snake Master, Vishal ka review baaki) | 46 KB |
+| [render_film.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/render_film.py) | Poori film banana (The Snake Master, Vishal ka review baaki) | 1 KB |
 | [script.txt](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/script.txt) | Film mein bole gaye shabd (The Snake Master, Vishal ka review baaki) | 14 KB |
-| [shots.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/shots.py) | Shuruaat ke 1 minute ke shots, awaaz se mile hue (The Snake Master, Vishal ka review baaki) | 19 KB |
-| [snakes.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/snakes.py) | Saanpon ka rengna, uthna aur jhukna. Dobara kaam aane wala module (The Snake Master, Vishal ka review baaki) | 44 KB |
+| [shots.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/shots.py) | Poori film ke shots, awaaz se mile hue (The Snake Master, Vishal ka review baaki) | 0.1 MB |
+| [snakes.py](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/snakes.py) | Saanpon ka rengna, uthna aur jhukna. Dobara kaam aane wala module (The Snake Master, Vishal ka review baaki) | 46 KB |
 
 ## 07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master
 
 | File | Kya hai | Size |
 |---|---|---|
-| [film_files_map.json](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film_files_map.json) | Film ke file naam aur library ke file naam | 12 KB |
+| [film_files_map.json](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film_files_map.json) | Film ke file naam aur library ke file naam | 15 KB |
 
 ## 07_PRODUCTION_WORKFLOW/3_Animation_Code/tavish_animation_tests
 
@@ -1296,15 +1342,15 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [jagah_camera_film.jpg](_PREVIEW/jagah_camera_film.jpg) | README ki chhoti tasveer | 0.7 MB |
 | [jagah_snake_master.jpg](_PREVIEW/jagah_snake_master.jpg) | README ki chhoti tasveer | 0.8 MB |
 | [kaali_parchhai.jpg](_PREVIEW/kaali_parchhai.jpg) | README ki chhoti tasveer | 30 KB |
-| [kaalvyaghra.jpg](_PREVIEW/kaalvyaghra.jpg) | README ki chhoti tasveer | 96 KB |
+| [kaalvyaghra.jpg](_PREVIEW/kaalvyaghra.jpg) | README ki chhoti tasveer | 89 KB |
 | [maa.jpg](_PREVIEW/maa.jpg) | README ki chhoti tasveer | 56 KB |
 | [mall_ki_bheed.jpg](_PREVIEW/mall_ki_bheed.jpg) | README ki chhoti tasveer | 83 KB |
-| [mani.jpg](_PREVIEW/mani.jpg) | README ki chhoti tasveer | 76 KB |
-| [nagraj.jpg](_PREVIEW/nagraj.jpg) | README ki chhoti tasveer | 90 KB |
+| [mani.jpg](_PREVIEW/mani.jpg) | README ki chhoti tasveer | 59 KB |
+| [nagraj.jpg](_PREVIEW/nagraj.jpg) | README ki chhoti tasveer | 83 KB |
 | [props.jpg](_PREVIEW/props.jpg) | README ki chhoti tasveer | 48 KB |
 | [raahgeer_biker_bachcha.jpg](_PREVIEW/raahgeer_biker_bachcha.jpg) | README ki chhoti tasveer | 67 KB |
 | [raj.jpg](_PREVIEW/raj.jpg) | README ki chhoti tasveer | 79 KB |
 | [saanp.jpg](_PREVIEW/saanp.jpg) | README ki chhoti tasveer | 86 KB |
 | [silver_camera.jpg](_PREVIEW/silver_camera.jpg) | README ki chhoti tasveer | 62 KB |
-| [snake_master_props.jpg](_PREVIEW/snake_master_props.jpg) | README ki chhoti tasveer | 84 KB |
+| [snake_master_props.jpg](_PREVIEW/snake_master_props.jpg) | README ki chhoti tasveer | 90 KB |
 | [tavish.jpg](_PREVIEW/tavish.jpg) | README ki chhoti tasveer | 77 KB |

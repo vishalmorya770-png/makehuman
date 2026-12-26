@@ -72,7 +72,7 @@ Review बाकी। [सारी files](01_CHARACTERS/12_Raj) · [Sheets](01
 [Camera film की 27 जगहें](02_BACKGROUNDS/4_Camera_Film)
 ![](_PREVIEW/jagah_camera_film.jpg)
 
-[The Snake Master की 25 जगहें](02_BACKGROUNDS/5_Snake_Master) (review बाकी)
+[The Snake Master की 26 जगहें](02_BACKGROUNDS/5_Snake_Master) (review बाकी)
 ![](_PREVIEW/jagah_snake_master.jpg)
 
 Kaala Chashma की 12 जगहें [4 गुना बड़ी](02_BACKGROUNDS/3_Large_4x) भी हैं।

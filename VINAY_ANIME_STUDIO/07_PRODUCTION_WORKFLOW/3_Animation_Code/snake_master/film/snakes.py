@@ -45,6 +45,13 @@ def quad(bl,br,tr,tl,w=1.,l=1.,size=1.):
 def flat(k=1.,x0=0.,y0=0.):
     """seen straight from above, or a wall seen straight: X,Z are parts of the picture width"""
     return Surf([[k,0,x0],[0,k*16/9,y0],[0,0,1]])
+def sulajh(P,hw):
+    """a snake that points at the camera is seen very short: its bends would fold into each other. They are flattened there, long bends stay as they are"""
+    d=np.hypot(*np.diff(P,axis=0).T);s_=np.r_[0,np.cumsum(d)];L=float(s_[-1])
+    if L<4:return P,hw
+    n=max(48,min(240,int(L/2)));q=np.linspace(0,L,n);C=np.stack([np.interp(q,s_,P[:,0]),np.interp(q,s_,P[:,1])],1);R=np.interp(q,s_,hw);g=1.25*float(hw.max())/(L/(n-1));e=min(n-1,int(3*g)+1)
+    if e<2:return C,R
+    Q=np.concatenate([2*C[0]-C[1:e+1][::-1],C,2*C[-1]-C[n-e-1:n-1][::-1]]);k=np.arange(-e,e+1);w=np.exp(-.5*(k/g)**2);w/=w.sum();return np.stack([np.convolve(Q[:,c],w,'valid') for c in(0,1)],1),R
 # ---------- one snake, close enough to see its scales ----------
 def body(im,P,hw,look,lit=(1,1,1),sh_=.42,a=1.,gloss=.30,fs=1.,up=(-.35,-.94)):
     """fs: how much the head is seen shortened. P: middle line in screen points from the head to the tail, hw: half width of the body there"""
@@ -60,7 +67,7 @@ def body(im,P,hw,look,lit=(1,1,1),sh_=.42,a=1.,gloss=.30,fs=1.,up=(-.35,-.94)):
     yy,xx=np.nonzero(D<m-2)
     if not len(yy):return im
     i=Ix[yy,xx];T_=np.gradient(C,axis=0);k=max(3,int(hw.max()*.8))|1;T_=np.stack([np.convolve(np.pad(T_[:,c],k//2,'edge'),np.ones(k)/k,'valid') for c in(0,1)],1);T_/=np.hypot(*T_.T)[:,None]+1e-6
-    px,py=xx+x0-C[i,0],yy+y0-C[i,1];t=T_[i];al=px*t[:,0]+py*t[:,1];ac=-px*t[:,1]+py*t[:,0];S_=q[i]+al;r=R_[i];Lh=STRIP[look][0].shape;zt=r/kb
+    px,py=xx+x0-C[i,0],yy+y0-C[i,1];t=T_[i];al=px*t[:,0]+py*t[:,1];ac=-px*t[:,1]+py*t[:,0];mid=(i>2)&(i<n-3);ac=np.where(mid,np.where(ac<0,-1,1)*np.hypot(px,py),ac);S_=q[i]+np.where(mid,np.clip(al,-1.,1.),al);r=R_[i];Lh=STRIP[look][0].shape;zt=r/kb
     hp=hd*Lh[1]*float(R_[:max(2,n//12)].mean())/kb*fs;hp=min(hp,s_[-1]*.45);tx=np.where(S_<hp,Lh[1]*(1-hd*S_/hp),Lh[1]*(1-hd)*(1-(S_-hp)/(s_[-1]-hp)));ty=Lh[0]/2+ac/np.maximum(zt,1e-3)
     z_=float(np.median(zt));l=int(np.clip(np.floor(np.log2(1/max(z_,1e-6))+.35),0,5));kk=2**l;N_=len(tx);w_=2048;pad=(-N_)%w_;f=lambda v:np.pad(v,(0,pad),constant_values=-99).reshape(-1,w_).astype(f32)
     c=cv2.remap(STRIP[look][l],f((tx+.5)/kk-.5),f((ty+.5)/kk-.5),cv2.INTER_LINEAR,borderMode=cv2.BORDER_CONSTANT).reshape(-1,4)[:N_].astype(f32)
@@ -105,13 +112,13 @@ def SNAKES(c,surf,t0=0.,stop=None,zr=None,sh_=.42,a=1.,gloss=.30,size=1.,clip=No
             for i in sm:v=~hid[i];P=np.stack([px[i][v],py[i][v]],1);far(Lc,Ls,P[::2] if len(P)>40 else P,hw[i][v],c.look[i],kl)
             y0,y1=np.nonzero(Ls.max(1)|Lc[...,3].max(1))[0][[0,-1]] if (Ls.any() or Lc.any()) else (0,0);y1+=1;q=Lc[y0:y1].astype(f32);im[y0:y1]*=1-(cv2.GaussianBlur(Ls[y0:y1],(0,0),1.2).astype(f32)/255*sh_*a)[...,None];im[y0:y1]=im[y0:y1]*(1-q[...,3:]/255*a)+q[...,:3]*a
         for i in bg:
-            v=~hid[i];P=np.stack([px[i][v],py[i][v]],1);j=max(3,c.n//9);fs=float(np.clip(np.hypot(*(P[0]-P[min(j,len(P)-1)]))/(c.len[i]*j/(c.n-1)*K[i,0]*w*size+1e-6),.42,1.05))
+            v=~hid[i];P=np.stack([px[i][v],py[i][v]],1);P0=P;P,hb=sulajh(P,np.maximum(hw[i][v],.8));j=max(3,c.n//9);fs=float(np.clip(np.hypot(*(P0[0]-P0[min(j,len(P0)-1)]))/(c.len[i]*j/(c.n-1)*K[i,0]*w*size+1e-6),.42,1.05))
             if tongue and hm[i]>5:
                 q=(t0+t)*1.1+c.j[i]*9
                 if q%1<.16:
                     d=P[0]-P[min(3,len(P)-1)];d=d/(np.hypot(*d)+1e-6);l=hm[i]*2.2*sin((q%1)/.16*pi);e=np.array([-d[1],d[0]]);h0=P[0]-d*hm[i]*.7;wob=e*l*.18*sin(q*60);m1=h0+d*(l*.65+hm[i]*.7)+wob*.5
                     for sg in(-1,1):cv2.polylines(im,[np.int32(np.array([h0,m1,h0+d*(l+hm[i]*.7)+e*l*.22*sg+wob])*16)],False,(40,30,120),max(1,int(hm[i]*.13)),cv2.LINE_8,4)
-            im=body(im,P,np.maximum(hw[i][v],.8),c.look[i],kl,sh_,a,gloss,fs,up=up)
+            im=body(im,P,hb,c.look[i],kl,sh_,a,gloss,fs,up=up)
         if clip is not None:
             M=np.zeros((H,W),np.uint8);cv2.fillPoly(M,[np.int32([[v*16 for v in view.p(*q)] for q in clip])],255,cv2.LINE_AA,4);m=(M.astype(f32)/255)[...,None];im=base_*(1-m)+im*m
         return im
@@ -194,7 +201,7 @@ p_ladki=dict(hip=(615,850),knee=(850,1185),ank=(950,1520),leg=[(430,760),(760,81
 p_papa=dict(hip=(655,965),knee=(935,1310),ank=(1060,1760),leg=[(478,890),(800,925),(835,990),(995,1240),(1060,1600),(1110,1720),(1313,1715),(1313,1916),(1000,1916),(960,1780),(845,1385),(700,1235),(525,1060),(478,960)],top=[(0,1000),(440,890),(480,898),(560,922),(700,935),(790,950),(830,1040),(900,1060),(1010,1050),(1060,1000),(1313,1000)]),
 p_kurta=dict(hip=(735,960),knee=(930,1370),ank=(1055,1700),leg=[(855,1330),(1005,1300),(1090,1660),(1343,1690),(1343,1852),(1000,1852),(990,1720),(880,1480)],top=[(0,1150),(210,1160),(330,1120),(500,1160),(575,1090),(680,1180),(712,1372),(860,1372),(985,1335),(1060,1290),(1343,1100)],thigh=(30,22,24)),
 raj=dict(pic='raj_w2',topn='raj_w1',off=(212,-8),hip=(655,1400),knee=(860,1960),ank=(1030,2420),leg=[(500,1330),(800,1330),(835,1500),(965,1890),(965,2020),(1030,2300),(1130,2400),(1370,2360),(1370,2640),(1000,2640),(935,2480),(855,2250),(770,2000),(720,1810),(655,1740),(560,1640),(490,1500)],top=[(0,1430),(200,1425),(335,1432),(310,1500),(310,1665),(470,1665),(470,1500),(490,1440),(545,1425),(562,1352),(608,1362),(625,1430),(640,1480),(600,1600),(746,1620)],walk=1))
-RIG['raj_daud']={**RIG['raj'],'walk':0}
+RIG['raj_daud']=dict(pic='raj_r1',hip=(800,1400),knee=(1090,1830),ank=(1235,2420),leg=[(590,1255),(990,1290),(975,1420),(1010,1505),(1105,1650),(1180,1770),(1192,1900),(1255,2100),(1325,2235),(1345,2320),(1385,2338),(1599,2325),(1599,2595),(1200,2595),(1195,2480),(1170,2400),(1135,2330),(1075,2180),(1003,2010),(985,1900),(968,1850),(805,1692),(640,1505),(588,1400)],top=[(0,1300),(430,1300),(480,1330),(560,1392),(588,1374),(640,1264),(700,1264),(790,1287),(850,1322),(920,1337),(996,1320),(1004,1286),(1036,1370),(1040,1435),(1110,1385),(1142,1290),(1150,1150),(1599,1150)])
 _RP=[0,.15,.35,.5,.65,.8,.92,1.];_TH=[30,10,-22,-16,16,44,42,30];_KN=[14,34,16,74,104,78,30,14]
 _WP=[0,.12,.3,.5,.62,.75,.88,1.];_WT=[22,13,-3,-19,-13,9,23,22];_WK=[3,15,7,12,42,60,28,3]
 def gait(p,walk=False):

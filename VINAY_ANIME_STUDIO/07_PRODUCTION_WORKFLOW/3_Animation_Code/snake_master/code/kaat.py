@@ -10,6 +10,7 @@ J=dict(C1=('raj_calm,raj_dar,raj_sharm',7),C2=('raj_hath,raj_peeth,raj_chal,raj_
 PE1=('p_kurta,p_babu,p_ladki,p_papa',5),PE2=('d_kurta,d_babu,d_dada,d_guard',5),SN5=('sm_kala,sm_ajgar,sm_sona',12),PE5=('s_kurta,s_babu,s_maa,s_dada,s_guard',5),
 PE3=('t_pant,t_thaila,t_kurta',7),SN2=('ph_kala,ph_bhura,ph_kala2,ph_sona',8),SN3=('jh_hara,jh_kala,jh_ajgar,jh_sona',8),SN4=('sr_kala,sr_ajgar,sr_krait',10),SN6=('pp_kala,pp_kala_jhuk,pp_sona,pp_ajgar',8),
 MA1=('mani_leta,mani_kundli,mani_chal,mani_face',7),MA2=('mani_dabaa,mani_khush,mani_ghayal,mani_khoya',7),OB1=('tehni,chhipkali,bhura_saanp,jhaadi',8),OB2=('nagmani,nagmani2,nagmani_bujhi',8),
+NR1=('nr_saamne,nr_hamla,nr_face',7),NR2=('nr_jhuk,nr_gira,nr_side',7),KV1=('kv_khada,kv_hamla,kv_face',7),KV2=('br_khada,br_daud,br_face',7),KV3=('vk_face,vk_ghutna,vk_gira',7),KV4=('vb_ro,vb_face,pita',7),MM1=('maa,maa_mani,maa_face',7),NF1=('nf_parivar,nf_neel,nf_sona,nf_safed',6),OB3=('zanjeer,ch1,ch2,ch3',7),
 C5=('haath_kaamp,haath_khula,haath_mani,haath_pakad',7),C6=('raj_kood,raj_gira,raj_ghutna2,raj_veer',7))
 STAR=(.905,.835,.045)   # the maker's mark of every sheet: middle and half size, parts of the width / height
 def cut(k,tol=None):

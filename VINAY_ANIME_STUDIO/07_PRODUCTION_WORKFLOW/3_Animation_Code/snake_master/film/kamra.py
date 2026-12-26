@@ -1,5 +1,6 @@
 """THE SNAKE MASTER: the camera that really moves through the painted places, and the special pictures of the intro.
 A place is seen as a room (floor, ceiling, walls, far wall): when the camera moves, near things move more than far ones."""
+from pathlib import Path
 from snakes import *
 from core import zoomblur
 class Box:
@@ -195,17 +196,37 @@ def EYEDIVE(k=0,which=0,go_=.9,end=1.75,z0=1.,z1=1.08,v=.8):
         o=cv2.warpAffine(im.astype(f32),f32([[S_,0,cx-S_*x],[0,S_,cy-S_*y]]),(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE);o=zoomblur(o,.10*q) if .05<q<.98 else o;r=np.hypot(U+W/2-cx,V+H/2-cy);R_=d*z*.36*S_;return o*(1-s(.45,.9,q)*np.clip(1.15-r/R_,0,1).clip(0,.35)[...,None]/.35)
     f.key='dark';f.actor='aankhen';f.items=();f.snd=();return f
 def BLACK(t,u,T_):return np.zeros((H,W,3),f32)
+_KN={}
+def PEECHE(n,item,glass=.20):
+    """item stands on the balcony of the place n BEHIND the knee-high glass: rail, posts and the golden edge are in front of it, the glass lets it be seen"""
+    if n not in _KN:_KN[n]=dict(np.load(Path(__file__).parent/'art'/f'kaanch_{n}.npz'))
+    q=_KN[n];x,bar,lip,b=q['x'][::12],q['bar'][::12],q['lip'][::12],float(q['b']);band=lambda a,c:(np.r_[x,x[::-1]],np.r_[a,c[::-1]]);hard=[band(bar,bar+b),band(lip,lip+.12)]+[(p[:,0],p[:,1]) for p in q['posts']];gl=band(bar+b*.8,lip+.001)
+    def f(im,t,u,T_,key,view=None):
+        a=im.copy();im=item(im,t,u,T_,key,view) if getattr(item,'view',0) else item(im,t,u,T_,key);M=np.zeros((H,W),np.uint8)
+        def P(xy,c):px,py=view.p(*xy);cv2.fillPoly(M,[np.int32(np.clip(np.stack([px,py],1),-9000,9000)*16)],c,cv2.LINE_AA,4)
+        P(gl,int(255*glass))
+        for h_ in hard:P(h_,255)
+        m=(cv2.GaussianBlur(M,(0,0),.7).astype(f32)/255)[...,None];return im*(1-m)+a*m
+    f.view=True;f.actor=getattr(item,'actor',None);f.fx=getattr(item,'fx','RAJ');f.snd=getattr(item,'snd',());return f
 _LED={}
-def LEDGE(y0=.80,sag=.055,ty=0.):
+def LEDGE(y0=.80,sag=.055,ty=0.,rail=.15):
     """the front edge of the upper floor, seen from behind the boy: marble, a golden edge; below it is the hall. ty(t): it sinks a little when the camera rises"""
     def make():
         A=np.zeros((H*2,W*2,4),np.uint8);xs=np.linspace(-.1,1.1,140);ye=y0+sag*((xs-.5)/.5)**2;P=lambda dy:[(int(x*2*W),int((y+dy*(1-.25*abs(x-.5)))*2*H)) for x,y in zip(xs,ye)];F_=lambda dy,c:cv2.fillPoly(A,[np.int32(P(dy)+[(int(1.1*2*W),4*H),(int(-.1*2*W),4*H)])],c+(255,),cv2.LINE_AA)
         F_(0,(26,20,16));F_(.004,(96,150,186));F_(.020,(26,20,16));F_(.0235,(176,176,172));B=A[...,:3].astype(f32);yy,xx=np.mgrid[0:2*H,0:2*W].astype(f32);yy/=2*H;xx/=2*W;d=yy-(y0+sag*((xx-.5)/.5)**2);m=(d>.0245);B[m]=(f32([190,190,186])*(1.10-.55*np.clip(d,0,.3)/.3)[...,None])[m]
         for a in np.linspace(-2.2,2.2,23):cv2.line(B,(int((.5+a*.36)*2*W),int((y0+.0245+sag*min(1,(a*.36/.5)**2))*2*H)),(int((.5+a*1.25)*2*W),int(1.55*2*H)),(140,138,132),3,cv2.LINE_AA)
         for dy in(.045,.085,.150,.26):cv2.polylines(B,[np.int32(P(dy))],False,(140,138,132),3,cv2.LINE_AA)
-        n=wrap(MIST,np.float32(xx*900),np.float32(yy*1500));B=B*(.90+.20*n)[...,None];e=A[...,3:].astype(f32)/255;B=np.where(m[...,None],B,A[...,:3]);B=np.dstack([B*e,A[...,3].astype(f32)]);return cv2.resize(B,(W,H),interpolation=cv2.INTER_AREA)
+        n=wrap(MIST,np.float32(xx*900),np.float32(yy*1500));B=B*(.90+.20*n)[...,None];e=A[...,3:].astype(f32)/255;B=np.where(m[...,None],B,A[...,:3]);B=np.dstack([B*e,A[...,3].astype(f32)])
+        if rail:   # knee-high clear glass on the far edge
+            G=np.zeros((2*H,2*W,4),f32);pt=lambda dy:[(int(x*2*W),int((y+dy)*2*H)) for x,y in zip(xs,ye)];bd=lambda a,b_,c,al:cv2.fillPoly(G,[np.int32(pt(a)+pt(b_)[::-1])],tuple(v*al for v in c)+(255.*al,),cv2.LINE_AA)
+            bd(-rail,.004,(214,206,182),.13)
+            for x_ in(-.02,.20,.42,.58,.80,1.02):
+                y_=y0+sag*((x_-.5)/.5)**2;l=(x_-.5)*.05
+                for w_,c in((.0052,(34,30,30)),(.0036,(120,140,150)),(.0012,(190,204,210))):cv2.fillPoly(G,[np.int32([((x_+l-w_)*2*W,(y_-rail)*2*H),((x_+l+w_)*2*W,(y_-rail)*2*H),((x_+w_)*2*W,(y_+.004)*2*H),((x_-w_)*2*W,(y_+.004)*2*H)])],c+(255.,),cv2.LINE_AA)
+            bd(-rail-.012,-rail+.012,(34,30,30),1.);bd(-rail-.009,-rail+.009,(96,130,150),1.);bd(-rail-.008,-rail-.001,(150,190,208),1.);g=1-B[...,3:]/255;B=B+G*g
+        return cv2.resize(B,(W,H),interpolation=cv2.INTER_AREA)
     def f(im,t,u,T_,key):
-        k=(y0,sag)
+        k=(y0,sag,rail)
         if k not in _LED:_LED[k]=make()
         q=_LED[k];d=val(ty,t)*H
         if abs(d)>.01:q=cv2.warpAffine(q,f32([[1,0,0],[0,1,d]]),(W,H),borderMode=cv2.BORDER_REPLICATE)
