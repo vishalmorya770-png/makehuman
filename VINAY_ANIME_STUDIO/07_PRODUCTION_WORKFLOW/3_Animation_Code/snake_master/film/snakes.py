@@ -2,7 +2,18 @@
 A surface says where a point of the floor / wall / escalator is in the painted place; a Crowd is many snakes that crawl on it.
 Every part of a body follows the path of its own head, as real snakes do."""
 from recipes import *
-from recipes import _read
+import copy,core as _core
+def _clean(q):
+    """where a cut-out picture is see-through there must be no colour left (else white dots and lines stand beside the black outline)"""
+    if q is not None and q.ndim==3 and q.shape[2]==4:q=q.copy();q[...,:3]=np.minimum(q[...,:3],q[...,3:]);
+    return q
+if not hasattr(_core,'_read0'):_core._read0=_core._read
+_core._read=_read=lambda *a,**k:_clean(_core._read0(*a,**k))
+S.clear()
+def near(view,a,b):
+    """how much bigger a thing is drawn at this place because the camera has come nearer (kamra.py)"""
+    f=getattr(view,'s',None);return f(a,b) if f else 1.
+for _k in list(LIT):LIT[_k]=(LIT[_k][0],LIT[_k][1],min(LIT[_k][2],.14),LIT[_k][3])   # no light line beside the black outline, in no place
 # ---------- textures: the painted straight snakes ----------
 KIND=dict(kala=(80,.21),ajgar=(108,.10),sona=(91,.09),hara=(85,.09))   # half width of the body in the picture, part of the picture that is head and hood
 def _tint(q,mul,sat=1.):
@@ -84,7 +95,7 @@ def taper(n):
 def SNAKES(c,surf,t0=0.,stop=None,zr=None,sh_=.42,a=1.,gloss=.30,size=1.,clip=None,step=None,lit=None,big=3.4,tongue=True,up=(-.35,-.94)):
     """the crowd c on the surface surf. t0: second of the crowd's life at which this shot begins; stop: life second of the freeze; zr=(z0,z1): only those whose head is between these depths; clip: polygon in place parts, drawn only inside"""
     def f(im,t,u,T_,key,view=None):
-        X,Z,hid=c.paths(t0+t,stop);A,B,K=surf.p(X,Z);w=W/view.w;px,py=view.p(A,B);hid=hid|(K>2.3);K=np.minimum(K,2.3);px=np.where(hid,W/2,px);py=np.where(hid,H/2,py);hw=c.w[:,None]*K*w*taper(c.n)[None]*size
+        X,Z,hid=c.paths(t0+t,stop);A,B,K=surf.p(X,Z);K=K*near(view,A,B);w=W/view.w;px,py=view.p(A,B);hid=hid|(K>2.3);K=np.minimum(K,2.3);px=np.where(hid,W/2,px);py=np.where(hid,H/2,py);hw=c.w[:,None]*K*w*taper(c.n)[None]*size
         if step:py=py-np.abs(np.sin(Z/step*pi))*K*w*step*.16
         kl=f32(lit or LIT[key][0]);base_=im if clip is None else im.copy();hi_,lo_=np.where(hid,-1e9,1),np.where(hid,1e9,1);vis=((px+(hi_-1)).max(1)>-40)&((px+(lo_-1)).min(1)<W+40)&((py+(hi_-1)).max(1)>-40)&((py+(lo_-1)).min(1)<H+40)&((~hid).sum(1)>5)
         if zr:vis&=(Z[:,0]>=zr[0])&(Z[:,0]<zr[1])
@@ -94,12 +105,13 @@ def SNAKES(c,surf,t0=0.,stop=None,zr=None,sh_=.42,a=1.,gloss=.30,size=1.,clip=No
             for i in sm:v=~hid[i];P=np.stack([px[i][v],py[i][v]],1);far(Lc,Ls,P[::2] if len(P)>40 else P,hw[i][v],c.look[i],kl)
             y0,y1=np.nonzero(Ls.max(1)|Lc[...,3].max(1))[0][[0,-1]] if (Ls.any() or Lc.any()) else (0,0);y1+=1;q=Lc[y0:y1].astype(f32);im[y0:y1]*=1-(cv2.GaussianBlur(Ls[y0:y1],(0,0),1.2).astype(f32)/255*sh_*a)[...,None];im[y0:y1]=im[y0:y1]*(1-q[...,3:]/255*a)+q[...,:3]*a
         for i in bg:
-            v=~hid[i];P=np.stack([px[i][v],py[i][v]],1);j=max(3,c.n//9);fs=float(np.clip(np.hypot(*(P[0]-P[min(j,len(P)-1)]))/(c.len[i]*j/(c.n-1)*K[i,0]*w*size+1e-6),.42,1.05));im=body(im,P,np.maximum(hw[i][v],.8),c.look[i],kl,sh_,a,gloss,fs,up=up)
+            v=~hid[i];P=np.stack([px[i][v],py[i][v]],1);j=max(3,c.n//9);fs=float(np.clip(np.hypot(*(P[0]-P[min(j,len(P)-1)]))/(c.len[i]*j/(c.n-1)*K[i,0]*w*size+1e-6),.42,1.05))
             if tongue and hm[i]>5:
                 q=(t0+t)*1.1+c.j[i]*9
                 if q%1<.16:
-                    d=P[0]-P[min(3,len(P)-1)];d=d/(np.hypot(*d)+1e-6);l=hm[i]*2.2*sin((q%1)/.16*pi);e=np.array([-d[1],d[0]]);h0=P[0]+d*hm[i]*.2;wob=e*l*.18*sin(q*60);m1=h0+d*l*.65+wob*.5
-                    for sg in(-1,1):cv2.polylines(im,[np.int32(np.array([h0,m1,h0+d*l+e*l*.22*sg+wob])*16)],False,(40,30,120),max(1,int(hm[i]*.13)),cv2.LINE_8,4)
+                    d=P[0]-P[min(3,len(P)-1)];d=d/(np.hypot(*d)+1e-6);l=hm[i]*2.2*sin((q%1)/.16*pi);e=np.array([-d[1],d[0]]);h0=P[0]-d*hm[i]*.7;wob=e*l*.18*sin(q*60);m1=h0+d*(l*.65+hm[i]*.7)+wob*.5
+                    for sg in(-1,1):cv2.polylines(im,[np.int32(np.array([h0,m1,h0+d*(l+hm[i]*.7)+e*l*.22*sg+wob])*16)],False,(40,30,120),max(1,int(hm[i]*.13)),cv2.LINE_8,4)
+            im=body(im,P,np.maximum(hw[i][v],.8),c.look[i],kl,sh_,a,gloss,fs,up=up)
         if clip is not None:
             M=np.zeros((H,W),np.uint8);cv2.fillPoly(M,[np.int32([[v*16 for v in view.p(*q)] for q in clip])],255,cv2.LINE_AA,4);m=(M.astype(f32)/255)[...,None];im=base_*(1-m)+im*m
         return im
@@ -140,7 +152,7 @@ class Flock:
 def COBRAS(c,surf,rise=None,bow=None,wave=(0.,1.,.6),t0=0.,zr=None,size=1.,a=1.,glow=None,fit=None):
     """rise: second at which they begin to come up (None = they are up). bow: second of the first bow; wave=(X,Z,seconds per unit): the bowing spreads from that point"""
     def f(im,t,u,T_,key,view=None):
-        t=t+t0;A,B,K=surf.p(c.P[:,0],c.P[:,1]);w=W/view.w;px,py=view.p(A,B);px,py=np.broadcast_to(px,A.shape),np.broadcast_to(py,A.shape);hh=c.h*K*w*size;kl=tuple(round(float(v),2) for v in LIT[key][0])
+        t=t+t0;A,B,K=surf.p(c.P[:,0],c.P[:,1]);K=K*near(view,A,B);w=W/view.w;px,py=view.p(A,B);px,py=np.broadcast_to(px,A.shape),np.broadcast_to(py,A.shape);hh=c.h*K*w*size;kl=tuple(round(float(v),2) for v in LIT[key][0])
         for i in np.argsort(py):
             if zr and not zr[0]<=c.P[i,1]<zr[1]:continue
             h=float(hh[i])
@@ -201,7 +213,7 @@ def RUNNER(name,X=.5,Y=.95,h=.6,x2=None,y2=None,h2=None,sp_=1.9,ph=0.,t1=99.,fli
     def f(im,t,u,T_,key,view=None):
         if t>=t1:return im
         G,TP=RG[name];sh_,sw=G[0].shape[:2];wk=R_.get('walk');e=u;xx=val(X,t)+((x2-val(X,t))*e if x2 is not None else 0);yy=val(Y,t)+((y2-val(Y,t))*e if y2 is not None else 0);hh=val(h,t)+((h2-val(h,t))*e if h2 is not None else 0)
-        if v:px,py=view.p(xx,yy);Hh=hh*H/view.w
+        if v:px,py=view.p(xx,yy);Hh=hh*H/view.w*float(near(view,xx,yy))
         else:px,py,Hh=xx*W,yy*H,hh*H
         z=Hh/sh_;fl=-1 if flip else 1;p=t*sp_+ph;po=[gait(p,wk),gait(p+.5,wk)];foot=[l1*cos(a_)+l2*cos(a_-b_) for a_,b_ in po];low=max(foot)+(sh_-an[1])*.86;bob=(sh_-hp[1])-low;up=abs(sin(2*pi*(p-.13)))*.022*sh_;oy=bob+(up if not wk else 0.);ro=(lean+.02*sin(4*pi*p) if not wk else .012*sin(4*pi*p))+tilt
         m=int(.45*Hh)+40;x0,x1=int(np.clip(px-sw*z/2-m*.4,0,W)),int(np.clip(px+sw*z/2+m*.4,0,W));y0,y1=int(np.clip(py-Hh*1.1-20,0,H)),int(np.clip(py+Hh*.06+6,0,H))
@@ -222,7 +234,7 @@ def RUNNER(name,X=.5,Y=.95,h=.6,x2=None,y2=None,h2=None,sp_=1.9,ph=0.,t1=99.,fli
         return paste(im,out,z,(x0,x1,y0,y1),lit or key,t,a,dark)
     f.view=True;f.actor=name;return f
 # ---------- the Nagmani ----------
-LIT['mani']=((1.10,.98,.88),(255,190,95),1.35,1);LIT['maniR']=((1.10,.98,.88),(255,190,95),1.35,-1)
+LIT['mani']=((1.10,.98,.88),(255,120,20),.42,1);LIT['maniR']=((1.10,.98,.88),(255,120,20),.42,-1)
 _SP=np.random.default_rng(8).random((34,5))
 def glowmap(x,y,r,q=8):
     X=(U[::q,::q]+W/2-x)/r;Y=(V[::q,::q]+H/2-y)/r;return X,Y,np.hypot(X,Y)
@@ -240,23 +252,27 @@ def SHINE(x,y,r,v=1.,rays=1.,sparks=1.,t0=0.):
             im=im+P[...,None]*f32([190,215,255])*v_
         return im
     return g
-def GEM(X=.5,Y=.5,h=.3,v=1.,rot=0.,rays=1.,sparks=1.,name='nagmani',shine=1.):
+def GEM(X=.5,Y=.5,h=.3,v=1.,rot=0.,rays=1.,sparks=1.,name='nagmani',shine=1.,halo=None):
     """the stone itself. X,Y middle, h height (parts of the screen; numbers or functions of t)"""
     def f(im,t,u,T_,key):
-        P=S[name];sh_,sw=P[0].shape[:2];h_=val(h,t);x_,y_=val(X,t)*W,(val(Y,t)+.006*sin(t*2.1))*H;z=h_*H/sh_;v_=val(v,t);r=val(rot,t)+.03*sin(t*1.3);c,q=cos(r),sin(r);im=SHINE(x_,y_,h_*H*.42,v_*shine,rays,0)(im,t) if shine else im;im=layer(im,P,z,x_-(c*sw/2-q*sh_/2)*z,y_-(q*sw/2+c*sh_/2)*z,r,1.,(1.22,1.10,1.0));X_,Y_,R_=glowmap(x_,y_+h_*H*.02,h_*H*.27,4)
-        k=(np.exp(-R_**2)*(.34+.2*sin(t*4.7)))[...,None]*f32([90,190,255])*v_;return SHINE(x_,y_,h_*H*.42,v_*.13,0,sparks*5)(im+cv2.resize(k.astype(f32),(W,H)),t)
+        P=S[name];sh_,sw=P[0].shape[:2];h_=val(h,t);x_,y_=val(X,t)*W,(val(Y,t)+(.006*sin(t*2.1) if h_>.2 else .02*h_*sin(t*2.1)))*H;hr=(halo or h_*.42)*H;z=h_*H/sh_;v_=val(v,t);r=val(rot,t)+.03*sin(t*1.3);c,q=cos(r),sin(r);im=SHINE(x_,y_,hr,v_*shine,rays,0)(im,t) if shine else im;im=layer(im,P,z,x_-(c*sw/2-q*sh_/2)*z,y_-(q*sw/2+c*sh_/2)*z,r,1.,(1.22,1.10,1.0));X_,Y_,R_=glowmap(x_,y_+h_*H*.02,max(h_*H*.27,9),4)
+        k=(np.exp(-R_**2)*(.34+.2*sin(t*4.7)))[...,None]*f32([90,190,255])*v_;return SHINE(x_,y_,hr,v_*.13,0,sparks*5)(im+cv2.resize(k.astype(f32),(W,H)),t)
     f.fx='GEM';return f
-RAJPALM=dict(raj_hath=(112,800),raj_guru=(1085,610),raj_anjuli=(425,880),haath_mani=(800,150))
-def RAJMANI(name='raj_hath',X=.5,Y=.95,h=.6,v=1.,vw=False,gem=.10,flip=False,lit='mani',rays=1.,sparks=1.,shadow=.4,palm=None,dark=0.,part=None,**k):
-    """Raj with the shining stone over his open hand. gem: height of the stone as a part of his height"""
-    o=O(name,X,Y,h,v=vw,flip=flip,lit=lit,shadow=shadow,dark=dark,**k);pm=palm or RAJPALM[name]
+RAJPALM=dict(raj_hath=(112,800),raj_guru=(1085,610),raj_anjuli=(425,880),haath_mani=(815,212))
+# The stone is always the same size: 7.5 cm high. Raj is 168 cm tall; the painted hand (haath_mani) shows 21 cm.
+GEMK=dict(haath_mani=.357)
+def gemk(name):return GEMK.get(name,.0447)
+def RAJMANI(name='raj_hath',X=.5,Y=.95,h=.6,v=1.,vw=False,halo=None,flip=False,lit='mani',rays=1.,sparks=1.,shadow=.4,palm=None,dark=0.,part=None,**k):
+    """Raj with the shining stone on his open hand. halo: size of the light around it, part of the picture height"""
+    gem=gemk(name);hl=halo or (.17 if name=='haath_mani' else .040);o=O(name,X,Y,h,v=vw,flip=flip,lit=lit,shadow=shadow,dark=dark,**k);pm=palm or RAJPALM[name]
     def f(im,t,u,T_,key,view=None):
-        if vw:px,py=view.p(val(X,t),val(Y,t));Hh=val(h,t)*H/view.w
+        if vw:
+            view=copy.copy(view);view.w=view.w/float(near(view,val(X,t),val(Y,t)));px,py=view.p(val(X,t),val(Y,t));Hh=val(h,t)*H/view.w
         else:px,py,Hh=val(X,t)*W,val(Y,t)*H,val(h,t)*H
-        sh_,sw=S[name][0].shape[:2];z=Hh/sh_;gx=px+(pm[0]-sw/2)*z*(-1 if flip else 1);gy=py+(pm[1]-sh_)*z-gem*Hh*.42;v_=val(v,t)
-        if part!='mani':im=SHINE(gx,gy,gem*Hh*.42,v_*.8,rays,0)(im,t);im=o(im,t,u,T_,key,view)
+        sh_,sw=S[name][0].shape[:2];z=Hh/sh_;gx=px+(pm[0]-sw/2)*z*(-1 if flip else 1);gy=py+(pm[1]-sh_)*z-gem*Hh*.44;v_=val(v,t)
+        if part!='mani':im=SHINE(gx,gy,hl*Hh,v_*.8,rays,0)(im,t);im=o(im,t,u,T_,key,view)
         if part=='raj':return im
-        return GEM(gx/W,gy/H,gem*Hh/H,v_,rays=0.,sparks=sparks,shine=0.)(im,t,u,T_,key)
+        return GEM(gx/W,gy/H,gem*Hh/H,v_,rays=0.,sparks=sparks,shine=0.,halo=hl*Hh/H)(im,t,u,T_,key)
     f.view=True;f.actor=name;f.fx='GEM';return f
 def LIGHTUP(X,Y,r=.5,v=1.,col=(.62,.36,.10),gold=.45):
     """the light of the stone falls on what is already in the picture (it brightens, it does not fog)"""
@@ -330,15 +346,15 @@ def BIRDS(X=.2,Y=.25,vx=.12,n=9,size=.012,col=(26,20,20)):
         m=(L.astype(f32)/255)[...,None];return im*(1-m)+f32(col)*m
     f.fx='BIRDS';return f
 _CLO=((176,120,74),(66,60,168),(92,150,96),(60,170,215),(150,150,150),(130,80,140),(80,60,50),(200,205,210))
-def SHOPPERS(pos,seed_=1,size=.0085,v=.012,flee=None,clip=None):
+def SHOPPERS(pos,seed_=1,size=.0085,v=.012,flee=None,clip=None,way=None):
     """people seen from straight above (M6): shoulders, head, swinging arms. pos: parts of the place; flee: second at which they run apart"""
     r=np.random.default_rng(seed_);n=len(pos);A=r.random(n)*6.283;C=r.integers(0,len(_CLO),n);ph=r.random(n)*6.283
     def f(im,t,u,T_,key,view=None):
         L=np.zeros((H,W,4),np.uint8);Q=np.zeros((H,W),np.uint8)
         for i,(x,y) in enumerate(pos):
             an=A[i]+.25*sin(t*.7+ph[i]);d=v*(t+3);k=1.
-            if flee is not None and t>flee:dx,dy=x-.5,(y-.8)*9/16;an=np.arctan2(dy,dx)+.3*sin(ph[i]);d=v*(flee+3)+.10*(t-flee);k=2.6
-            x_=x+cos(an)*d;y_=y+sin(an)*d*16/9;px,py=view.p(x_,y_);z=size*W/view.w;c,q=cos(an),sin(an);to=lambda f_,s_:(int((px+(c*f_-q*s_)*z)*16),int((py+(q*f_+c*s_)*z)*16));st=sin(t*7*k+ph[i]);col=_CLO[C[i]];dg=np.degrees(an)
+            if flee is not None and t>flee:dx,dy=x-.5,(y-.8)*9/16;an=(np.arctan2(dy,dx) if way is None else way+(x-.5)*-2.6)+.3*sin(ph[i]);d=v*(flee+3)+.10*(t-flee);k=2.6
+            x_=x+cos(an)*d;y_=y+sin(an)*d*16/9;px,py=view.p(x_,y_);z=size*W/view.w*float(near(view,x_,y_));an+=getattr(view,'ang',0.);c,q=cos(an),sin(an);to=lambda f_,s_:(int((px+(c*f_-q*s_)*z)*16),int((py+(q*f_+c*s_)*z)*16));st=sin(t*7*k+ph[i]);col=_CLO[C[i]];dg=np.degrees(an)
             cv2.ellipse(Q,to(-.1,.0),(int(z*.75*16),int(z*1.05*16)),dg,0,360,120,-1,cv2.LINE_AA,4)
             for sg in(-1,1):cv2.ellipse(L,to(.32*st*sg,.30*sg),(int(z*.32*16),int(z*.17*16)),dg,0,360,(44,38,40,255),-1,cv2.LINE_AA,4)
             for sg in(-1,1):cv2.line(L,to(0,.72*sg),to(-.45*st*sg,.86*sg),(100,140,190,255),max(1,int(z*.26)),cv2.LINE_AA,4)
