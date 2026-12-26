@@ -19,6 +19,6 @@ Ye sab files project ke andar surakshit hain. Yahan se kuch bhi delete nahi hua.
 
 - Aryan ke dost, chaiwale aur kaali parchhai ki alag master tasveerein. Unke cut-outs Camera film v3 ke hain
 - Aarav ka khada side view
-- Nagraj, Kaalvyaghra, Mani ki maa aur Naglok ke nagon ke alag cut-out. Abhi sirf unki sheets hain
+- Kaalvyaghra, Mani ki maa aur Naglok ke nagon ke alag cut-out. Abhi sirf unki sheets hain. Nagraj ke sirf 2 cut-out hain
 - Alag-alag sound effect files. Har film ka ek hi track hai
 - Purane documents ke andar likhe folder ke naam (`film03-...`, `/mnt/project-files/...`) asli project ke hain. Yahan ki jagah `MANIFEST.csv` ke `original_project_path` column se milegi.

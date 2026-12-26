@@ -1,6 +1,6 @@
 # Har file ki list
 
-Kul 1718 files, 1210 MB. Checksum aur project mein asli jagah `MANIFEST.csv` mein hai.
+Kul 1744 files, 1235 MB. Checksum aur project mein asli jagah `MANIFEST.csv` mein hai.
 
 Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likhe hain.
 
@@ -397,6 +397,14 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [mani_injured_lying_4x.png](01_CHARACTERS/13_Mani_Baby_Snake/Large_4x_Cutouts/mani_injured_lying_4x.png) | Mani ghayal, transparent background (The Snake Master, Vishal ka review baaki) | 0.4 MB |
 | [mani_lost_looking_up_4x.png](01_CHARACTERS/13_Mani_Baby_Snake/Large_4x_Cutouts/mani_lost_looking_up_4x.png) | Mani khoya hua, upar dekhta, transparent background (The Snake Master, Vishal ka review baaki) | 0.8 MB |
 | [mani_trapped_sad_4x.png](01_CHARACTERS/13_Mani_Baby_Snake/Large_4x_Cutouts/mani_trapped_sad_4x.png) | Mani daba hua, udaas, transparent background (The Snake Master, Vishal ka review baaki) | 0.5 MB |
+
+## 01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Cutouts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [light_serpent_blue.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Cutouts/light_serpent_blue.png) | Neeli roshni ka nag, transparent background (The Snake Master, Vishal ka review baaki) | 2.4 MB |
+| [nagraj_attacking.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Cutouts/nagraj_attacking.png) | Nagraj hamla karte hue, transparent background (The Snake Master, Vishal ka review baaki) | 0.9 MB |
+| [nagraj_face_front.png](01_CHARACTERS/14_Nagraj_and_Naglok_Serpents/Cutouts/nagraj_face_front.png) | Nagraj ka chehra saamne se, transparent background (The Snake Master, Vishal ka review baaki) | 1.3 MB |
 
 ## 01_CHARACTERS/14_Nagraj_and_Naglok_Serpents
 
@@ -886,6 +894,49 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 |---|---|---|
 | [SNAKE_MASTER_STORY.txt](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Script/SNAKE_MASTER_STORY.txt) | Vishal ki poori kahani (The Snake Master, Vishal ka review baaki) | 14 KB |
 
+## 05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/1_Sheets
+
+| File | Kya hai | Size |
+|---|---|---|
+| [kaalvyaghra_sheet.jpg](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/1_Sheets/kaalvyaghra_sheet.jpg) | Thumbnail ke liye: Kaalvyaghra ki sheet (The Snake Master, Vishal ka review baaki) | 1.0 MB |
+| [nagmani_correct_size_sheet.jpg](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/1_Sheets/nagmani_correct_size_sheet.jpg) | Thumbnail ke liye: Nagmani, film wala sahi size (The Snake Master, Vishal ka review baaki) | 0.5 MB |
+| [nagraj_and_mani_character_sheet.jpg](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/1_Sheets/nagraj_and_mani_character_sheet.jpg) | Thumbnail ke liye: Nagraj aur Mani ki sheet (The Snake Master, Vishal ka review baaki) | 1.0 MB |
+| [raj_character_sheet.jpg](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/1_Sheets/raj_character_sheet.jpg) | Thumbnail ke liye: Raj ki sheet (The Snake Master, Vishal ka review baaki) | 0.8 MB |
+| [snakes_character_sheet.jpg](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/1_Sheets/snakes_character_sheet.jpg) | Thumbnail ke liye: Saanpon ki sheet (The Snake Master, Vishal ka review baaki) | 1.2 MB |
+
+## 05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/2_Backgrounds
+
+| File | Kya hai | Size |
+|---|---|---|
+| [mall_2560.jpg](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/2_Backgrounds/mall_2560.jpg) | Thumbnail ke liye: Mall (The Snake Master, Vishal ka review baaki) | 0.8 MB |
+| [naglok_destroyed_2560.jpg](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/2_Backgrounds/naglok_destroyed_2560.jpg) | Thumbnail ke liye: Toota hua Naglok (The Snake Master, Vishal ka review baaki) | 0.8 MB |
+| [naglok_kingdom_2560.jpg](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/2_Backgrounds/naglok_kingdom_2560.jpg) | Thumbnail ke liye: Naglok (The Snake Master, Vishal ka review baaki) | 0.9 MB |
+| [sacred_altar_2560.jpg](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/2_Backgrounds/sacred_altar_2560.jpg) | Thumbnail ke liye: Pavitra vedi (The Snake Master, Vishal ka review baaki) | 0.7 MB |
+
+## 05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/3_Cutouts
+
+| File | Kya hai | Size |
+|---|---|---|
+| [TITLE_the_snake_master.png](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/3_Cutouts/TITLE_the_snake_master.png) | Thumbnail ke liye: THE SNAKE MASTER ka title, transparent background (The Snake Master, Vishal ka review baaki) | 0.5 MB |
+| [black_cobra_face.png](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/3_Cutouts/black_cobra_face.png) | Thumbnail ke liye: Kaale cobra ka chehra, transparent background (The Snake Master, Vishal ka review baaki) | 1.0 MB |
+| [black_snake_crawling_to_camera.png](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/3_Cutouts/black_snake_crawling_to_camera.png) | Thumbnail ke liye: Kaala saanp aage aata hua, transparent background (The Snake Master, Vishal ka review baaki) | 0.8 MB |
+| [hand_holding_glowing_nagmani.png](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/3_Cutouts/hand_holding_glowing_nagmani.png) | Thumbnail ke liye: Haath mein chamakti Nagmani, transparent background (The Snake Master, Vishal ka review baaki) | 0.6 MB |
+| [light_serpent_blue.png](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/3_Cutouts/light_serpent_blue.png) | Thumbnail ke liye: Neeli roshni ka nag, transparent background (The Snake Master, Vishal ka review baaki) | 2.4 MB |
+| [nagmani.png](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/3_Cutouts/nagmani.png) | Thumbnail ke liye: Nagmani, transparent background (The Snake Master, Vishal ka review baaki) | 1.2 MB |
+| [nagraj_attacking.png](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/3_Cutouts/nagraj_attacking.png) | Thumbnail ke liye: Nagraj hamla karte hue, transparent background (The Snake Master, Vishal ka review baaki) | 0.9 MB |
+| [nagraj_face_front.png](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/3_Cutouts/nagraj_face_front.png) | Thumbnail ke liye: Nagraj ka chehra saamne se, transparent background (The Snake Master, Vishal ka review baaki) | 1.3 MB |
+| [python_crawling_to_camera.png](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/3_Cutouts/python_crawling_to_camera.png) | Thumbnail ke liye: Ajgar aage aata hua, transparent background (The Snake Master, Vishal ka review baaki) | 1.1 MB |
+| [raj_angry.png](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/3_Cutouts/raj_angry.png) | Thumbnail ke liye: Raj gusse mein, transparent background (The Snake Master, Vishal ka review baaki) | 0.6 MB |
+| [raj_holding_nagmani.png](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/3_Cutouts/raj_holding_nagmani.png) | Thumbnail ke liye: Raj, haath mein Nagmani, film wala sahi size, transparent background (The Snake Master, Vishal ka review baaki) | 0.6 MB |
+| [raj_kneeling_hand_out.png](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/3_Cutouts/raj_kneeling_hand_out.png) | Thumbnail ke liye: Raj haath badhata hua, transparent background (The Snake Master, Vishal ka review baaki) | 0.7 MB |
+| [raj_terrified.png](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/3_Cutouts/raj_terrified.png) | Thumbnail ke liye: Raj dara hua, transparent background (The Snake Master, Vishal ka review baaki) | 0.7 MB |
+
+## 05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail
+
+| File | Kya hai | Size |
+|---|---|---|
+| [THUMBNAIL_PROMPT.txt](05_STORY_AND_STORYBOARD/5_The_Snake_Master/Thumbnail/THUMBNAIL_PROMPT.txt) | Thumbnail banane ka prompt (The Snake Master, Vishal ka review baaki) | 1 KB |
+
 ## 06_AUDIO/1_Narration
 
 | File | Kya hai | Size |
@@ -1225,7 +1276,7 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [CHECK_LIBRARY.py](CHECK_LIBRARY.py) | Files ki jaanch | 1 KB |
 | [COPYRIGHT.md](COPYRIGHT.md) | Copyright | 1 KB |
 | [NOT_INCLUDED.md](NOT_INCLUDED.md) | Kya yahan nahi hai aur kyun | 2 KB |
-| [README.md](README.md) | Yahan se shuru karein | 7 KB |
+| [README.md](README.md) | Yahan se shuru karein | 8 KB |
 
 ## _PREVIEW
 
@@ -1249,7 +1300,7 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [maa.jpg](_PREVIEW/maa.jpg) | README ki chhoti tasveer | 56 KB |
 | [mall_ki_bheed.jpg](_PREVIEW/mall_ki_bheed.jpg) | README ki chhoti tasveer | 83 KB |
 | [mani.jpg](_PREVIEW/mani.jpg) | README ki chhoti tasveer | 76 KB |
-| [nagraj.jpg](_PREVIEW/nagraj.jpg) | README ki chhoti tasveer | 81 KB |
+| [nagraj.jpg](_PREVIEW/nagraj.jpg) | README ki chhoti tasveer | 90 KB |
 | [props.jpg](_PREVIEW/props.jpg) | README ki chhoti tasveer | 48 KB |
 | [raahgeer_biker_bachcha.jpg](_PREVIEW/raahgeer_biker_bachcha.jpg) | README ki chhoti tasveer | 67 KB |
 | [raj.jpg](_PREVIEW/raj.jpg) | README ki chhoti tasveer | 79 KB |
