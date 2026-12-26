@@ -367,12 +367,12 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 | [raj_standing_hero_front_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_standing_hero_front_4x.png) | Raj veer ki tarah khada, transparent background (The Snake Master, Vishal ka review baaki) | 1.3 MB |
 | [raj_startled_SIDEVIEW_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_startled_SIDEVIEW_4x.png) | Raj chaunk kar haath uthata hua, transparent background (The Snake Master, Vishal ka review baaki) | 1.3 MB |
 | [raj_turning_BACKVIEW_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_turning_BACKVIEW_4x.png) | Raj peeche mudta hua, transparent background (The Snake Master, Vishal ka review baaki) | 0.9 MB |
-| [raj_waist_up_calm_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_waist_up_calm_4x.png) | Raj shaant, kamar tak, transparent background (The Snake Master, Vishal ka review baaki) | 1.4 MB |
-| [raj_waist_up_determined_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_waist_up_determined_4x.png) | Raj himmat wala chehra, kamar tak, transparent background (The Snake Master, Vishal ka review baaki) | 1.5 MB |
+| [raj_waist_up_calm_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_waist_up_calm_4x.png) | Raj shaant, kamar tak, transparent background (The Snake Master, Vishal ka review baaki) | 1.3 MB |
+| [raj_waist_up_determined_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_waist_up_determined_4x.png) | Raj himmat wala chehra, kamar tak, transparent background (The Snake Master, Vishal ka review baaki) | 1.4 MB |
 | [raj_waist_up_peaceful_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_waist_up_peaceful_4x.png) | Raj halki muskaan, kamar tak, transparent background (The Snake Master, Vishal ka review baaki) | 1.3 MB |
-| [raj_waist_up_shocked_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_waist_up_shocked_4x.png) | Raj hairaan, kamar tak, transparent background (The Snake Master, Vishal ka review baaki) | 1.5 MB |
+| [raj_waist_up_shocked_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_waist_up_shocked_4x.png) | Raj hairaan, kamar tak, transparent background (The Snake Master, Vishal ka review baaki) | 1.4 MB |
 | [raj_waist_up_shy_sad_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_waist_up_shy_sad_4x.png) | Raj sharmata ya udaas, kamar tak, transparent background (The Snake Master, Vishal ka review baaki) | 1.3 MB |
-| [raj_waist_up_terrified_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_waist_up_terrified_4x.png) | Raj bahut dara hua, kamar tak, transparent background (The Snake Master, Vishal ka review baaki) | 1.5 MB |
+| [raj_waist_up_terrified_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_waist_up_terrified_4x.png) | Raj bahut dara hua, kamar tak, transparent background (The Snake Master, Vishal ka review baaki) | 1.4 MB |
 | [raj_walk_cycle_1_SIDEVIEW_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_walk_cycle_1_SIDEVIEW_4x.png) | Raj ka chalna, kadam 1, transparent background (The Snake Master, Vishal ka review baaki) | 0.8 MB |
 | [raj_walk_cycle_2_SIDEVIEW_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_walk_cycle_2_SIDEVIEW_4x.png) | Raj ka chalna, kadam 2, transparent background (The Snake Master, Vishal ka review baaki) | 1.0 MB |
 | [raj_walking_SIDEVIEW_4x.png](01_CHARACTERS/12_Raj/Large_4x_Cutouts/raj_walking_SIDEVIEW_4x.png) | Raj side se chalta hua, transparent background (The Snake Master, Vishal ka review baaki) | 1.1 MB |
@@ -1141,7 +1141,7 @@ Bahut saari ek jaisi files wale folder (shots, clips, code) ek hi line mein likh
 
 ## 07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/sprites
 
-78 files, 12.5 MB. Film ke code ke liye asli premultiplied file. Baaki kaam ke liye Large_4x_Cutouts wali PNG lein (The Snake Master, Vishal ka review baaki). [Folder kholein](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/sprites)
+78 files, 12.6 MB. Film ke code ke liye asli premultiplied file. Baaki kaam ke liye Large_4x_Cutouts wali PNG lein (The Snake Master, Vishal ka review baaki). [Folder kholein](07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film/art/sprites)
 
 ## 07_PRODUCTION_WORKFLOW/3_Animation_Code/snake_master/film
 
