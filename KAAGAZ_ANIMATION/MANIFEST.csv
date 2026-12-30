@@ -1,0 +1,445 @@
+﻿path,kya_hai,size_kb
+"COPYRIGHT.md",guide,1
+"NOT_INCLUDED.md",guide,1
+"README.md",guide,4
+"SETUP.py",guide,2
+"SOURCES.md",guide,3
+"STYLE_GUIDE.md",guide,3
+"01_CHARACTERS/ALL_SHEETS.pdf",किरदार,4994
+"01_CHARACTERS/FAMILY_SHEET.png",किरदार,2152
+"01_CHARACTERS/0_Design_Reference/parivar.png",किरदार,1262
+"01_CHARACTERS/0_Design_Reference/parivar_final.png",किरदार,1297
+"01_CHARACTERS/1_Dadi/SHEET.png",किरदार,1647
+"01_CHARACTERS/1_Dadi/dadi_back.png",किरदार,255
+"01_CHARACTERS/1_Dadi/dadi_face_1_calm.png",किरदार,92
+"01_CHARACTERS/1_Dadi/dadi_face_2_love.png",किरदार,93
+"01_CHARACTERS/1_Dadi/dadi_face_3_surprised.png",किरदार,96
+"01_CHARACTERS/1_Dadi/dadi_face_4_stubborn.png",किरदार,94
+"01_CHARACTERS/1_Dadi/dadi_face_5_sad.png",किरदार,92
+"01_CHARACTERS/1_Dadi/dadi_face_6_praying.png",किरदार,88
+"01_CHARACTERS/1_Dadi/dadi_front.png",किरदार,257
+"01_CHARACTERS/1_Dadi/dadi_side.png",किरदार,257
+"01_CHARACTERS/1_Dadi/dadi_three_quarter.png",किरदार,248
+"01_CHARACTERS/2_Papa_Dinesh/SHEET.png",किरदार,1876
+"01_CHARACTERS/2_Papa_Dinesh/papa_back.png",किरदार,405
+"01_CHARACTERS/2_Papa_Dinesh/papa_face_1_calm.png",किरदार,134
+"01_CHARACTERS/2_Papa_Dinesh/papa_face_2_proud.png",किरदार,134
+"01_CHARACTERS/2_Papa_Dinesh/papa_face_3_panicked.png",किरदार,137
+"01_CHARACTERS/2_Papa_Dinesh/papa_face_4_ashamed.png",किरदार,134
+"01_CHARACTERS/2_Papa_Dinesh/papa_face_5_straining.png",किरदार,127
+"01_CHARACTERS/2_Papa_Dinesh/papa_face_6_sleepy.png",किरदार,127
+"01_CHARACTERS/2_Papa_Dinesh/papa_front.png",किरदार,412
+"01_CHARACTERS/2_Papa_Dinesh/papa_side.png",किरदार,280
+"01_CHARACTERS/2_Papa_Dinesh/papa_three_quarter.png",किरदार,382
+"01_CHARACTERS/3_Mummy/SHEET.png",किरदार,1841
+"01_CHARACTERS/3_Mummy/maa_back.png",किरदार,311
+"01_CHARACTERS/3_Mummy/maa_face_1_calm.png",किरदार,111
+"01_CHARACTERS/3_Mummy/maa_face_2_smile.png",किरदार,111
+"01_CHARACTERS/3_Mummy/maa_face_3_scared.png",किरदार,114
+"01_CHARACTERS/3_Mummy/maa_face_4_angry.png",किरदार,114
+"01_CHARACTERS/3_Mummy/maa_face_5_suspicious.png",किरदार,109
+"01_CHARACTERS/3_Mummy/maa_face_6_worried.png",किरदार,115
+"01_CHARACTERS/3_Mummy/maa_front.png",किरदार,334
+"01_CHARACTERS/3_Mummy/maa_side.png",किरदार,284
+"01_CHARACTERS/3_Mummy/maa_three_quarter.png",किरदार,309
+"01_CHARACTERS/4_Ankur/SHEET.png",किरदार,1612
+"01_CHARACTERS/4_Ankur/ankur_back.png",किरदार,343
+"01_CHARACTERS/4_Ankur/ankur_face_1_calm.png",किरदार,134
+"01_CHARACTERS/4_Ankur/ankur_face_2_smile.png",किरदार,136
+"01_CHARACTERS/4_Ankur/ankur_face_3_scream.png",किरदार,136
+"01_CHARACTERS/4_Ankur/ankur_face_4_irritated.png",किरदार,135
+"01_CHARACTERS/4_Ankur/ankur_face_5_thinking.png",किरदार,133
+"01_CHARACTERS/4_Ankur/ankur_face_6_regret.png",किरदार,136
+"01_CHARACTERS/4_Ankur/ankur_front.png",किरदार,358
+"01_CHARACTERS/4_Ankur/ankur_side.png",किरदार,231
+"01_CHARACTERS/4_Ankur/ankur_three_quarter.png",किरदार,339
+"01_CHARACTERS/5_Pinky/SHEET.png",किरदार,1593
+"01_CHARACTERS/5_Pinky/pinky_back.png",किरदार,210
+"01_CHARACTERS/5_Pinky/pinky_face_1_innocent.png",किरदार,147
+"01_CHARACTERS/5_Pinky/pinky_face_2_laughing.png",किरदार,141
+"01_CHARACTERS/5_Pinky/pinky_face_3_surprised.png",किरदार,150
+"01_CHARACTERS/5_Pinky/pinky_face_4_scared.png",किरदार,151
+"01_CHARACTERS/5_Pinky/pinky_face_5_asking.png",किरदार,148
+"01_CHARACTERS/5_Pinky/pinky_face_6_sulking.png",किरदार,147
+"01_CHARACTERS/5_Pinky/pinky_front.png",किरदार,213
+"01_CHARACTERS/5_Pinky/pinky_side.png",किरदार,157
+"01_CHARACTERS/5_Pinky/pinky_three_quarter.png",किरदार,199
+"01_CHARACTERS/6_Mama_Bablu/SHEET.png",किरदार,1936
+"01_CHARACTERS/6_Mama_Bablu/mama_back.png",किरदार,347
+"01_CHARACTERS/6_Mama_Bablu/mama_face_1_calm.png",किरदार,144
+"01_CHARACTERS/6_Mama_Bablu/mama_face_2_laughing.png",किरदार,140
+"01_CHARACTERS/6_Mama_Bablu/mama_face_3_saw_a_ghost.png",किरदार,146
+"01_CHARACTERS/6_Mama_Bablu/mama_face_4_confused.png",किरदार,148
+"01_CHARACTERS/6_Mama_Bablu/mama_face_5_sly.png",किरदार,142
+"01_CHARACTERS/6_Mama_Bablu/mama_face_6_tired.png",किरदार,142
+"01_CHARACTERS/6_Mama_Bablu/mama_front.png",किरदार,399
+"01_CHARACTERS/6_Mama_Bablu/mama_side.png",किरदार,278
+"01_CHARACTERS/6_Mama_Bablu/mama_three_quarter.png",किरदार,362
+"02_SETS_AND_PROPS/hall_and_bedroom_door_day.png",घर और सामान,894
+"02_SETS_AND_PROPS/hall_and_bedroom_door_night.png",घर और सामान,803
+"02_SETS_AND_PROPS/hall_and_kitchen_door_day.png",घर और सामान,1140
+"02_SETS_AND_PROPS/hall_and_kitchen_door_night.png",घर और सामान,1056
+"02_SETS_AND_PROPS/hall_main_door_day.png",घर और सामान,912
+"02_SETS_AND_PROPS/hall_main_door_night.png",घर और सामान,831
+"02_SETS_AND_PROPS/kitchen_day.png",घर और सामान,706
+"02_SETS_AND_PROPS/kitchen_night.png",घर और सामान,643
+"02_SETS_AND_PROPS/outside_main_door_day.png",घर और सामान,1073
+"02_SETS_AND_PROPS/outside_main_door_night.png",घर और सामान,895
+"02_SETS_AND_PROPS/prop_gas_cylinder.png",घर और सामान,132
+"02_SETS_AND_PROPS/prop_switch_board.png",घर और सामान,207
+"02_SETS_AND_PROPS/window_from_inside_day.png",घर और सामान,1066
+"02_SETS_AND_PROPS/window_from_inside_night.png",घर और सामान,936
+"03_VOICE/LINES.csv",आवाज़,19
+"03_VOICE/VOICE_PROMPTS.md",आवाज़,7
+"03_VOICE/full_recordings/A.wav",आवाज़,5385
+"03_VOICE/full_recordings/BR.wav",आवाज़,2942
+"03_VOICE/full_recordings/DK.wav",आवाज़,9021
+"03_VOICE/full_recordings/FX.wav",आवाज़,5271
+"03_VOICE/full_recordings/M.wav",आवाज़,6840
+"03_VOICE/full_recordings/P.wav",आवाज़,5017
+"03_VOICE/lines/Ankur/s01_000_Ankur.wav",आवाज़,125
+"03_VOICE/lines/Ankur/s01_002_Ankur.wav",आवाज़,56
+"03_VOICE/lines/Ankur/s01_010_Ankur.wav",आवाज़,71
+"03_VOICE/lines/Ankur/s02_012_Ankur.wav",आवाज़,226
+"03_VOICE/lines/Ankur/s02_014_Ankur.wav",आवाज़,526
+"03_VOICE/lines/Ankur/s02_016_Ankur.wav",आवाज़,44
+"03_VOICE/lines/Ankur/s03_031_Ankur.wav",आवाज़,52
+"03_VOICE/lines/Ankur/s03_033_Ankur.wav",आवाज़,59
+"03_VOICE/lines/Ankur/s03_036_Ankur.wav",आवाज़,158
+"03_VOICE/lines/Ankur/s03_042_Ankur.wav",आवाज़,341
+"03_VOICE/lines/Ankur/s04_049_Ankur.wav",आवाज़,223
+"03_VOICE/lines/Ankur/s04_051_Ankur.wav",आवाज़,33
+"03_VOICE/lines/Ankur/s04_053_Ankur.wav",आवाज़,204
+"03_VOICE/lines/Ankur/s04_059_Ankur.wav",आवाज़,106
+"03_VOICE/lines/Ankur/s04_061_Ankur.wav",आवाज़,80
+"03_VOICE/lines/Ankur/s05_067_Ankur.wav",आवाज़,128
+"03_VOICE/lines/Ankur/s05_069_Ankur.wav",आवाज़,138
+"03_VOICE/lines/Ankur/s06_076_Ankur.wav",आवाज़,92
+"03_VOICE/lines/Ankur/s06_079_Ankur.wav",आवाज़,115
+"03_VOICE/lines/Ankur/s07_087_Ankur.wav",आवाज़,289
+"03_VOICE/lines/Ankur/s07_088_Ankur.wav",आवाज़,121
+"03_VOICE/lines/Ankur/s07_090_Ankur.wav",आवाज़,123
+"03_VOICE/lines/Ankur/s08_099_Ankur.wav",आवाज़,95
+"03_VOICE/lines/Ankur/s09_104_Ankur.wav",आवाज़,45
+"03_VOICE/lines/Ankur/s10_108_Ankur.wav",आवाज़,35
+"03_VOICE/lines/Ankur/s10_110_Ankur.wav",आवाज़,148
+"03_VOICE/lines/Ankur/s12_128_Ankur.wav",आवाज़,85
+"03_VOICE/lines/Ankur/s12_130_Ankur.wav",आवाज़,93
+"03_VOICE/lines/Ankur/s12_137_Ankur.wav",आवाज़,184
+"03_VOICE/lines/Dadi/s05_064_Dadi.wav",आवाज़,346
+"03_VOICE/lines/Dadi/s05_066_Dadi.wav",आवाज़,346
+"03_VOICE/lines/Dadi/s05_068_Dadi.wav",आवाज़,360
+"03_VOICE/lines/Dadi/s05_071_Dadi.wav",आवाज़,239
+"03_VOICE/lines/Dadi/s05_073_Dadi.wav",आवाज़,498
+"03_VOICE/lines/Dadi/s05_075_Dadi.wav",आवाज़,196
+"03_VOICE/lines/Dadi/s11_117_Dadi.wav",आवाज़,645
+"03_VOICE/lines/Dadi/s11_118_Dadi.wav",आवाज़,928
+"03_VOICE/lines/Dadi/s11_119_Dadi.wav",आवाज़,248
+"03_VOICE/lines/Dadi/s11_120_Dadi.wav",आवाज़,432
+"03_VOICE/lines/Dadi/s11_122_Dadi.wav",आवाज़,206
+"03_VOICE/lines/Dadi/s11_124_Dadi.wav",आवाज़,100
+"03_VOICE/lines/Dadi/s11_126_Dadi.wav",आवाज़,269
+"03_VOICE/lines/Dadi/s12_135_Dadi.wav",आवाज़,117
+"03_VOICE/lines/Mama/s08_092_Mama.wav",आवाज़,116
+"03_VOICE/lines/Mama/s08_094_Mama.wav",आवाज़,237
+"03_VOICE/lines/Mama/s08_096_Mama.wav",आवाज़,211
+"03_VOICE/lines/Mama/s08_098_Mama.wav",आवाज़,170
+"03_VOICE/lines/Mama/s12_133_Mama.wav",आवाज़,211
+"03_VOICE/lines/Mistri/s10_107_Mistri.wav",आवाज़,124
+"03_VOICE/lines/Mistri/s10_109_Mistri.wav",आवाज़,326
+"03_VOICE/lines/Mistri/s10_111_Mistri.wav",आवाज़,570
+"03_VOICE/lines/Mistri/s10_115_Mistri.wav",आवाज़,398
+"03_VOICE/lines/Mummy/s01_001_Mummy.wav",आवाज़,229
+"03_VOICE/lines/Mummy/s01_003_Mummy.wav",आवाज़,53
+"03_VOICE/lines/Mummy/s01_004_Mummy.wav",आवाज़,103
+"03_VOICE/lines/Mummy/s01_006_Mummy.wav",आवाज़,76
+"03_VOICE/lines/Mummy/s01_009_Mummy.wav",आवाज़,94
+"03_VOICE/lines/Mummy/s02_015_Mummy.wav",आवाज़,115
+"03_VOICE/lines/Mummy/s02_017_Mummy.wav",आवाज़,93
+"03_VOICE/lines/Mummy/s02_018_Mummy.wav",आवाज़,97
+"03_VOICE/lines/Mummy/s02_020_Mummy.wav",आवाज़,43
+"03_VOICE/lines/Mummy/s02_023_Mummy.wav",आवाज़,147
+"03_VOICE/lines/Mummy/s03_025_Mummy.wav",आवाज़,94
+"03_VOICE/lines/Mummy/s03_027_Mummy.wav",आवाज़,63
+"03_VOICE/lines/Mummy/s03_029_Mummy.wav",आवाज़,193
+"03_VOICE/lines/Mummy/s03_032_Mummy.wav",आवाज़,234
+"03_VOICE/lines/Mummy/s03_035_Mummy.wav",आवाज़,187
+"03_VOICE/lines/Mummy/s03_039_Mummy.wav",आवाज़,142
+"03_VOICE/lines/Mummy/s03_041_Mummy.wav",आवाज़,67
+"03_VOICE/lines/Mummy/s03_043_Mummy.wav",आवाज़,106
+"03_VOICE/lines/Mummy/s03_045_Mummy.wav",आवाज़,58
+"03_VOICE/lines/Mummy/s03_047_Mummy.wav",आवाज़,46
+"03_VOICE/lines/Mummy/s04_054_Mummy.wav",आवाज़,100
+"03_VOICE/lines/Mummy/s04_056_Mummy.wav",आवाज़,57
+"03_VOICE/lines/Mummy/s05_063_Mummy.wav",आवाज़,130
+"03_VOICE/lines/Mummy/s05_065_Mummy.wav",आवाज़,96
+"03_VOICE/lines/Mummy/s05_072_Mummy.wav",आवाज़,119
+"03_VOICE/lines/Mummy/s06_077_Mummy.wav",आवाज़,181
+"03_VOICE/lines/Mummy/s06_081_Mummy.wav",आवाज़,202
+"03_VOICE/lines/Mummy/s06_083_Mummy.wav",आवाज़,86
+"03_VOICE/lines/Mummy/s06_085_Mummy.wav",आवाज़,79
+"03_VOICE/lines/Mummy/s08_091_Mummy.wav",आवाज़,312
+"03_VOICE/lines/Mummy/s08_095_Mummy.wav",आवाज़,320
+"03_VOICE/lines/Mummy/s08_097_Mummy.wav",आवाज़,147
+"03_VOICE/lines/Mummy/s08_100_Mummy.wav",आवाज़,61
+"03_VOICE/lines/Mummy/s09_103_Mummy.wav",आवाज़,126
+"03_VOICE/lines/Mummy/s09_105_Mummy.wav",आवाज़,196
+"03_VOICE/lines/Mummy/s10_113_Mummy.wav",आवाज़,199
+"03_VOICE/lines/Mummy/s10_114_Mummy.wav",आवाज़,166
+"03_VOICE/lines/Mummy/s12_132_Mummy.wav",आवाज़,102
+"03_VOICE/lines/Mummy/s12_134_Mummy.wav",आवाज़,133
+"03_VOICE/lines/Papa/s01_005_Papa.wav",आवाज़,211
+"03_VOICE/lines/Papa/s01_007_Papa.wav",आवाज़,139
+"03_VOICE/lines/Papa/s01_008_Papa.wav",आवाज़,76
+"03_VOICE/lines/Papa/s02_019_Papa.wav",आवाज़,373
+"03_VOICE/lines/Papa/s02_021_Papa.wav",आवाज़,234
+"03_VOICE/lines/Papa/s03_026_Papa.wav",आवाज़,66
+"03_VOICE/lines/Papa/s03_028_Papa.wav",आवाज़,59
+"03_VOICE/lines/Papa/s03_030_Papa.wav",आवाज़,88
+"03_VOICE/lines/Papa/s03_034_Papa.wav",आवाज़,106
+"03_VOICE/lines/Papa/s03_037_Papa.wav",आवाज़,71
+"03_VOICE/lines/Papa/s03_038_Papa.wav",आवाज़,125
+"03_VOICE/lines/Papa/s03_040_Papa.wav",आवाज़,45
+"03_VOICE/lines/Papa/s03_046_Papa.wav",आवाज़,122
+"03_VOICE/lines/Papa/s03_048_Papa.wav",आवाज़,86
+"03_VOICE/lines/Papa/s04_050_Papa.wav",आवाज़,138
+"03_VOICE/lines/Papa/s04_052_Papa.wav",आवाज़,65
+"03_VOICE/lines/Papa/s04_055_Papa.wav",आवाज़,111
+"03_VOICE/lines/Papa/s04_057_Papa.wav",आवाज़,68
+"03_VOICE/lines/Papa/s05_074_Papa.wav",आवाज़,181
+"03_VOICE/lines/Papa/s06_082_Papa.wav",आवाज़,58
+"03_VOICE/lines/Papa/s06_084_Papa.wav",आवाज़,261
+"03_VOICE/lines/Papa/s06_086_Papa.wav",आवाज़,91
+"03_VOICE/lines/Papa/s07_089_Papa.wav",आवाज़,106
+"03_VOICE/lines/Papa/s08_101_Papa.wav",आवाज़,34
+"03_VOICE/lines/Papa/s09_106_Papa.wav",आवाज़,61
+"03_VOICE/lines/Papa/s10_112_Papa.wav",आवाज़,40
+"03_VOICE/lines/Papa/s11_116_Papa.wav",आवाज़,146
+"03_VOICE/lines/Papa/s11_121_Papa.wav",आवाज़,45
+"03_VOICE/lines/Papa/s11_123_Papa.wav",आवाज़,67
+"03_VOICE/lines/Papa/s11_125_Papa.wav",आवाज़,298
+"03_VOICE/lines/Papa/s11_127_Papa.wav",आवाज़,87
+"03_VOICE/lines/Papa/s12_129_Papa.wav",आवाज़,31
+"03_VOICE/lines/Papa/s12_136_Papa.wav",आवाज़,47
+"03_VOICE/lines/Pinky/s02_011_Pinky.wav",आवाज़,131
+"03_VOICE/lines/Pinky/s02_013_Pinky.wav",आवाज़,81
+"03_VOICE/lines/Pinky/s02_022_Pinky.wav",आवाज़,253
+"03_VOICE/lines/Pinky/s03_024_Pinky.wav",आवाज़,245
+"03_VOICE/lines/Pinky/s03_044_Pinky.wav",आवाज़,331
+"03_VOICE/lines/Pinky/s04_058_Pinky.wav",आवाज़,261
+"03_VOICE/lines/Pinky/s04_060_Pinky.wav",आवाज़,83
+"03_VOICE/lines/Pinky/s04_062_Pinky.wav",आवाज़,196
+"03_VOICE/lines/Pinky/s05_070_Pinky.wav",आवाज़,240
+"03_VOICE/lines/Pinky/s06_078_Pinky.wav",आवाज़,81
+"03_VOICE/lines/Pinky/s06_080_Pinky.wav",आवाज़,417
+"03_VOICE/lines/Pinky/s08_093_Pinky.wav",आवाज़,181
+"03_VOICE/lines/Pinky/s12_131_Pinky.wav",आवाज़,181
+"03_VOICE/lines/TV/s09_102_TV.wav",आवाज़,217
+"04_MUSIC_AND_SOUND/effects_full_film.mp3",music और sound,15329
+"04_MUSIC_AND_SOUND/music_full_film.mp3",music और sound,15329
+"04_MUSIC_AND_SOUND/voices_full_film.mp3",music और sound,15329
+"04_MUSIC_AND_SOUND/effects/bangles.wav",music और sound,47
+"04_MUSIC_AND_SOUND/effects/bird.wav",music और sound,57
+"04_MUSIC_AND_SOUND/effects/boiling.wav",music और sound,282
+"04_MUSIC_AND_SOUND/effects/ceiling_fan.wav",music और sound,563
+"04_MUSIC_AND_SOUND/effects/click.wav",music और sound,12
+"04_MUSIC_AND_SOUND/effects/clock_tick.wav",music और sound,5
+"04_MUSIC_AND_SOUND/effects/clock_tock.wav",music और sound,5
+"04_MUSIC_AND_SOUND/effects/cloth.wav",music और sound,57
+"04_MUSIC_AND_SOUND/effects/cough_synth.wav",music और sound,32
+"04_MUSIC_AND_SOUND/effects/cough_voice.wav",music और sound,32
+"04_MUSIC_AND_SOUND/effects/deep_hit.wav",music और sound,113
+"04_MUSIC_AND_SOUND/effects/door_creak.wav",music और sound,36
+"04_MUSIC_AND_SOUND/effects/door_knock.wav",music और sound,21
+"04_MUSIC_AND_SOUND/effects/doorbell.wav",music और sound,141
+"04_MUSIC_AND_SOUND/effects/drone_dark.wav",music और sound,751
+"04_MUSIC_AND_SOUND/effects/flute.wav",music और sound,188
+"04_MUSIC_AND_SOUND/effects/fridge_hum.wav",music और sound,563
+"04_MUSIC_AND_SOUND/effects/gas_leak_hiss.wav",music और sound,563
+"04_MUSIC_AND_SOUND/effects/gasp_voice.wav",music और sound,29
+"04_MUSIC_AND_SOUND/effects/glass.wav",music और sound,169
+"04_MUSIC_AND_SOUND/effects/glass_tink.wav",music और sound,66
+"04_MUSIC_AND_SOUND/effects/heartbeat.wav",music और sound,47
+"04_MUSIC_AND_SOUND/effects/latch_rattle.wav",music और sound,33
+"04_MUSIC_AND_SOUND/effects/laugh_1.wav",music और sound,183
+"04_MUSIC_AND_SOUND/effects/laugh_2.wav",music और sound,192
+"04_MUSIC_AND_SOUND/effects/laugh_3.wav",music और sound,223
+"04_MUSIC_AND_SOUND/effects/light_switch.wav",music और sound,8
+"04_MUSIC_AND_SOUND/effects/metal_clang.wav",music और sound,47
+"04_MUSIC_AND_SOUND/effects/pad.wav",music और sound,563
+"04_MUSIC_AND_SOUND/effects/phone_ring.wav",music और sound,188
+"04_MUSIC_AND_SOUND/effects/pizzicato.wav",music और sound,57
+"04_MUSIC_AND_SOUND/effects/pluck.wav",music और sound,151
+"04_MUSIC_AND_SOUND/effects/riser.wav",music और sound,376
+"04_MUSIC_AND_SOUND/effects/room_hum.wav",music और sound,563
+"04_MUSIC_AND_SOUND/effects/scratch.wav",music और sound,16
+"04_MUSIC_AND_SOUND/effects/sigh_voice.wav",music और sound,57
+"04_MUSIC_AND_SOUND/effects/sizzle.wav",music और sound,141
+"04_MUSIC_AND_SOUND/effects/slap.wav",music और sound,17
+"04_MUSIC_AND_SOUND/effects/sniff_synth.wav",music और sound,25
+"04_MUSIC_AND_SOUND/effects/sniff_voice.wav",music और sound,22
+"04_MUSIC_AND_SOUND/effects/sob_voice.wav",music और sound,77
+"04_MUSIC_AND_SOUND/effects/spoon.wav",music और sound,19
+"04_MUSIC_AND_SOUND/effects/step_barefoot.wav",music और sound,16
+"04_MUSIC_AND_SOUND/effects/step_running.wav",music और sound,16
+"04_MUSIC_AND_SOUND/effects/step_shoe.wav",music और sound,16
+"04_MUSIC_AND_SOUND/effects/strings.wav",music और sound,563
+"04_MUSIC_AND_SOUND/effects/strings_tremolo.wav",music और sound,563
+"04_MUSIC_AND_SOUND/effects/tape_pull.wav",music और sound,38
+"04_MUSIC_AND_SOUND/effects/whoosh.wav",music और sound,57
+"04_MUSIC_AND_SOUND/effects/wind.wav",music और sound,563
+"05_STORY/cuts.json",कहानी,5
+"05_STORY/lines.json",कहानी,19
+"05_STORY/script.txt",कहानी,13
+"06_ENGINE/cut.py",film का code,3
+"06_ENGINE/cuts.json",film का code,5
+"06_ENGINE/farm.py",film का code,2
+"06_ENGINE/fixcut.py",film का code,3
+"06_ENGINE/join_film.sh",film का code,1
+"06_ENGINE/lines.json",film का code,19
+"06_ENGINE/mix2.py",film का code,30
+"06_ENGINE/norm.sh",film का code,1
+"06_ENGINE/s1.py",film का code,3
+"06_ENGINE/scenes.py",film का code,8
+"06_ENGINE/snd.py",film का code,6
+"06_ENGINE/tl.py",film का code,3
+"06_ENGINE/e4/Poppins-Bold.ttf",film का code,153
+"06_ENGINE/e4/anim.js",film का code,7
+"06_ENGINE/e4/base.js",film का code,2
+"06_ENGINE/e4/char.js",film का code,17
+"06_ENGINE/e4/core.js",film का code,6
+"06_ENGINE/e4/family.js",film का code,26
+"06_ENGINE/e4/film.html",film का code,1
+"06_ENGINE/e4/kit.js",film का code,21
+"06_ENGINE/e4/look.html",film का code,2
+"06_ENGINE/e4/prof.js",film का code,2
+"06_ENGINE/e4/props.js",film का code,7
+"06_ENGINE/e4/pv.js",film का code,1
+"06_ENGINE/e4/pv.py",film का code,1
+"06_ENGINE/e4/rbox.js",film का code,5
+"06_ENGINE/e4/render.js",film का code,1
+"06_ENGINE/e4/room.html",film का code,2
+"06_ENGINE/e4/s1.js",film का code,21
+"06_ENGINE/e4/s1.json",film का code,73
+"06_ENGINE/e4/s10.js",film का code,6
+"06_ENGINE/e4/s10.json",film का code,99
+"06_ENGINE/e4/s10_steps.json",film का code,1
+"06_ENGINE/e4/s11.js",film का code,6
+"06_ENGINE/e4/s11.json",film का code,88
+"06_ENGINE/e4/s11_steps.json",film का code,1
+"06_ENGINE/e4/s12.js",film का code,13
+"06_ENGINE/e4/s12.json",film का code,189
+"06_ENGINE/e4/s12_steps.json",film का code,2
+"06_ENGINE/e4/s1_steps.json",film का code,3
+"06_ENGINE/e4/s2.js",film का code,8
+"06_ENGINE/e4/s2.json",film का code,97
+"06_ENGINE/e4/s2_steps.json",film का code,5
+"06_ENGINE/e4/s3.js",film का code,9
+"06_ENGINE/e4/s3.json",film का code,163
+"06_ENGINE/e4/s3_steps.json",film का code,4
+"06_ENGINE/e4/s4.js",film का code,5
+"06_ENGINE/e4/s4.json",film का code,97
+"06_ENGINE/e4/s4_steps.json",film का code,1
+"06_ENGINE/e4/s5.js",film का code,7
+"06_ENGINE/e4/s5.json",film का code,166
+"06_ENGINE/e4/s5_steps.json",film का code,3
+"06_ENGINE/e4/s6.js",film का code,5
+"06_ENGINE/e4/s6.json",film का code,82
+"06_ENGINE/e4/s6_steps.json",film का code,2
+"06_ENGINE/e4/s7.js",film का code,7
+"06_ENGINE/e4/s7.json",film का code,46
+"06_ENGINE/e4/s7_steps.json",film का code,2
+"06_ENGINE/e4/s8.js",film का code,11
+"06_ENGINE/e4/s8.json",film का code,141
+"06_ENGINE/e4/s8_steps.json",film का code,7
+"06_ENGINE/e4/s9.js",film का code,12
+"06_ENGINE/e4/s9.json",film का code,84
+"06_ENGINE/e4/s9_steps.json",film का code,1
+"06_ENGINE/e4/set.js",film का code,30
+"06_ENGINE/e4/sheet.js",film का code,1
+"06_ENGINE/e4/shot.js",film का code,2
+"06_ENGINE/e4/shotr.js",film का code,1
+"06_ENGINE/e4/stage.js",film का code,8
+"06_ENGINE/e4/steps.js",film का code,1
+"06_ENGINE/e4/steps2.js",film का code,2
+"06_ENGINE/e4/three.js",film का code,1284
+"06_ENGINE/e4/w.js",film का code,1
+"06_ENGINE/e4/walk.html",film का code,2
+"07_STILL_PICTURE_TOOL/character_sheet.py",still तस्वीर का code,11
+"07_STILL_PICTURE_TOOL/et2/Poppins-Bold.ttf",still तस्वीर का code,153
+"07_STILL_PICTURE_TOOL/et2/anim.js",still तस्वीर का code,7
+"07_STILL_PICTURE_TOOL/et2/b1.py",still तस्वीर का code,4
+"07_STILL_PICTURE_TOOL/et2/base.js",still तस्वीर का code,2
+"07_STILL_PICTURE_TOOL/et2/c1.py",still तस्वीर का code,4
+"07_STILL_PICTURE_TOOL/et2/c2.py",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/char.js",still तस्वीर का code,17
+"07_STILL_PICTURE_TOOL/et2/core.js",still तस्वीर का code,7
+"07_STILL_PICTURE_TOOL/et2/cs.py",still तस्वीर का code,4
+"07_STILL_PICTURE_TOOL/et2/family.js",still तस्वीर का code,26
+"07_STILL_PICTURE_TOOL/et2/film.html",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/kit.js",still तस्वीर का code,21
+"07_STILL_PICTURE_TOOL/et2/look.html",still तस्वीर का code,2
+"07_STILL_PICTURE_TOOL/et2/mk.py",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/prof.js",still तस्वीर का code,2
+"07_STILL_PICTURE_TOOL/et2/props.js",still तस्वीर का code,7
+"07_STILL_PICTURE_TOOL/et2/pv.js",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/pv.py",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/rbox.js",still तस्वीर का code,5
+"07_STILL_PICTURE_TOOL/et2/render.js",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/room.html",still तस्वीर का code,2
+"07_STILL_PICTURE_TOOL/et2/s1.js",still तस्वीर का code,21
+"07_STILL_PICTURE_TOOL/et2/s1.json",still तस्वीर का code,73
+"07_STILL_PICTURE_TOOL/et2/s10.js",still तस्वीर का code,6
+"07_STILL_PICTURE_TOOL/et2/s10.json",still तस्वीर का code,99
+"07_STILL_PICTURE_TOOL/et2/s10_steps.json",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/s11.js",still तस्वीर का code,6
+"07_STILL_PICTURE_TOOL/et2/s11.json",still तस्वीर का code,88
+"07_STILL_PICTURE_TOOL/et2/s11_steps.json",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/s12.js",still तस्वीर का code,13
+"07_STILL_PICTURE_TOOL/et2/s12.json",still तस्वीर का code,189
+"07_STILL_PICTURE_TOOL/et2/s12_steps.json",still तस्वीर का code,2
+"07_STILL_PICTURE_TOOL/et2/s1_steps.json",still तस्वीर का code,3
+"07_STILL_PICTURE_TOOL/et2/s2.js",still तस्वीर का code,4
+"07_STILL_PICTURE_TOOL/et2/s2.json",still तस्वीर का code,97
+"07_STILL_PICTURE_TOOL/et2/s2_steps.json",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/s3.js",still तस्वीर का code,9
+"07_STILL_PICTURE_TOOL/et2/s3.json",still तस्वीर का code,163
+"07_STILL_PICTURE_TOOL/et2/s3_steps.json",still तस्वीर का code,4
+"07_STILL_PICTURE_TOOL/et2/s4.js",still तस्वीर का code,5
+"07_STILL_PICTURE_TOOL/et2/s4.json",still तस्वीर का code,97
+"07_STILL_PICTURE_TOOL/et2/s4_steps.json",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/s5.js",still तस्वीर का code,6
+"07_STILL_PICTURE_TOOL/et2/s5.json",still तस्वीर का code,166
+"07_STILL_PICTURE_TOOL/et2/s5_steps.json",still तस्वीर का code,3
+"07_STILL_PICTURE_TOOL/et2/s6.js",still तस्वीर का code,4
+"07_STILL_PICTURE_TOOL/et2/s6.json",still तस्वीर का code,82
+"07_STILL_PICTURE_TOOL/et2/s6_steps.json",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/s7.js",still तस्वीर का code,7
+"07_STILL_PICTURE_TOOL/et2/s7.json",still तस्वीर का code,46
+"07_STILL_PICTURE_TOOL/et2/s7_steps.json",still तस्वीर का code,2
+"07_STILL_PICTURE_TOOL/et2/s8.js",still तस्वीर का code,11
+"07_STILL_PICTURE_TOOL/et2/s8.json",still तस्वीर का code,141
+"07_STILL_PICTURE_TOOL/et2/s8_steps.json",still तस्वीर का code,7
+"07_STILL_PICTURE_TOOL/et2/s9.js",still तस्वीर का code,12
+"07_STILL_PICTURE_TOOL/et2/s9.json",still तस्वीर का code,84
+"07_STILL_PICTURE_TOOL/et2/s9_steps.json",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/set.js",still तस्वीर का code,30
+"07_STILL_PICTURE_TOOL/et2/sheet.js",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/shot.js",still तस्वीर का code,2
+"07_STILL_PICTURE_TOOL/et2/shotr.js",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/stage.js",still तस्वीर का code,8
+"07_STILL_PICTURE_TOOL/et2/steps.js",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/steps2.js",still तस्वीर का code,2
+"07_STILL_PICTURE_TOOL/et2/tb.js",still तस्वीर का code,8
+"07_STILL_PICTURE_TOOL/et2/tb_run.js",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/three.js",still तस्वीर का code,1284
+"07_STILL_PICTURE_TOOL/et2/w.js",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/et2/walk.html",still तस्वीर का code,2
+"07_STILL_PICTURE_TOOL/gimp/lib.scm",still तस्वीर का code,4
+"07_STILL_PICTURE_TOOL/gimp/run.sh",still तस्वीर का code,1
+"07_STILL_PICTURE_TOOL/gimp/th.scm",still तस्वीर का code,5
+"07_STILL_PICTURE_TOOL/gimp/th2.scm",still तस्वीर का code,2
+"07_STILL_PICTURE_TOOL/gimp/th3.scm",still तस्वीर का code,2
+"_PREVIEW/family.jpg",preview,144
+"_PREVIEW/house.jpg",preview,160
+"_PREVIEW/sheets.jpg",preview,389

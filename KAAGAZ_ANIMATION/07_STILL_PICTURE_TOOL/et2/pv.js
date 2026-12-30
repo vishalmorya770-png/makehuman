@@ -1,0 +1,2 @@
+// node pv.js s1 WxH dt pre from to
+const m=require('./shot.js'),fs=require('fs');(async()=>{const [,,s,wh,dt,pre,a,z]=process.argv;const [w,h]=wh.split('x').map(Number);const {p,b,s:sv}=await m.open(`film.html?s=${s}&w=${wh}`,w,h);let i=0;for(let t=+a;t<+z;t+=+dt){const d=await p.evaluate(t=>snap(t,.9),t);fs.writeFileSync(`${pre}${String(i++).padStart(4,'0')}.jpg`,Buffer.from(d,'base64'))}await b.close();sv.close()})();

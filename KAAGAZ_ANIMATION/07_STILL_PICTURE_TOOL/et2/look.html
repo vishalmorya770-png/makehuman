@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf8><body style="margin:0"><script type=module>
+import {T,V,INK} from './core.js';import {make} from './family.js';
+const W=1600,H=900;const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;document.body.appendChild(R.domElement);
+const sc=new T.Scene();sc.background=new T.Color(0xdfe3e8);sc.add(new T.HemisphereLight(0xffffff,0xb9c0d8,1.5));const d=new T.DirectionalLight(0xfff2dd,2.1);d.position.set(-2,4,4);d.castShadow=true;d.shadow.mapSize.set(2048,2048);Object.assign(d.shadow.camera,{left:-3,right:3,top:3,bottom:-1});d.shadow.normalBias=.02;sc.add(d);
+const f=new T.Mesh(new T.PlaneGeometry(20,20),new T.MeshToonMaterial({color:0xd5d9df}));f.rotation.x=-Math.PI/2;f.receiveShadow=true;sc.add(f);
+const names=['papa','maa','ankur','pinky','dadi','mama'];const C=names.map(n=>{const c=make(n);sc.add(c.G);return c});const cam=new T.PerspectiveCamera(24,W/H,.05,50);
+window.shot=(o)=>{C.forEach((c,i)=>{c.G.visible=o.only==null||o.only==i;c.update({x:o.only!=null?0:(i-2.5)*.72,yaw:o.yaw||0,...(o.p||{})},o.t||0)});const a=o.cam||[0,.95,6.2,0,.82,0];cam.fov=o.fov||24;cam.updateProjectionMatrix();cam.position.set(a[0],a[1],a[2]);cam.lookAt(a[3],a[4],a[5]);const t=performance.now();R.render(sc,cam);R.getContext().finish();return performance.now()-t};window.ok=1;
+</script>

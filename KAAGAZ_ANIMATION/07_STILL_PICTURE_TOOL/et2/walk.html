@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf8><body style="margin:0"><script type=module>
+import {T,V,INK} from './core.js';import {make} from './family.js';import {Go,look,blink} from './anim.js';
+const W=1600,H=420;const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.shadowMap.enabled=true;R.autoClear=false;document.body.appendChild(R.domElement);
+const sc=new T.Scene();sc.background=null;R.setClearColor(0xdfe3e8);sc.add(new T.HemisphereLight(0xffffff,0xb9c0d8,1.5));const d=new T.DirectionalLight(0xfff2dd,2.1);d.position.set(1,4,4);sc.add(d);
+const f=new T.GridHelper(20,40);sc.add(f);
+const cam=new T.PerspectiveCamera(20,200/H,.05,50);const C={};
+window.strip=(o)=>{R.clear();const c=C[o.n]||(C[o.n]=make(o.n));for(const k in C)C[k].G.visible=false;c.G.visible=true;sc.add(c.G);const g=new Go({path:o.path||[[-2,0],[2,0]],t0:0,t1:o.T,run:o.run,...o.go});
+ for(let i=0;i<8;i++){const t=o.a+i*o.dt;const P=g.apply({},t,c.sp);c.update(P,t);const x=o.fix?0:P.x;cam.position.set(x+(o.cx||0),.9,o.cz||6);cam.lookAt(x,.82,P.z);R.setViewport(i*200,0,200,H);R.setScissor(i*200,0,200,H);R.setScissorTest(true);cam.updateMatrixWorld();R.render(sc,cam)}
+ // foot slip check
+ let mx=0;for(let t=0;t<o.T;t+=1/60)for(const j of[0,1]){const a=g.foot(j,t,c.sp),b=g.foot(j,t+1/60,c.sp);if(a.y<.003&&b.y<.003)mx=Math.max(mx,Math.hypot(a.x-b.x,a.z-b.z))}return {stride:g.stride,v:g.vm,slip:mx}};window.ok=1;
+</script>

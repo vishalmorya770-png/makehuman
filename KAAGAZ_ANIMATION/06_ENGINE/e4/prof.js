@@ -1,0 +1,5 @@
+const m=require('./shot.js');(async()=>{const {p,b,s}=await m.open('film.html?s=s1&w=1600x900'+(process.argv[2]||''),1600,900);console.log(process.argv[2]||'',await p.evaluate(async()=>{const M=await import('./s1.js');const TT=await import('./three.js');const S=M.S,R=S.R,g=R.getContext();const fin=()=>{const q=new Uint8Array(4);g.readPixels(0,0,1,1,6408,5121,q)};const T=(n,f)=>{f(0);fin();const a=performance.now();for(let i=1;i<5;i++)f(i);return n+': '+((performance.now()-a)/4).toFixed(0)};const F=i=>{M.frame(17+i*.1);fin()};const o=[];o.push(T('all',F));
+const tx=new Set();S.sc.traverse(x=>{if(x.material&&x.material.map)tx.add(x.material.map)});for(const t of tx){t.anisotropy=1;t.needsUpdate=true}o.push(T('aniso1',F));
+S.fill.visible=false;o.push(T('nofill',F));S.fill.visible=true;
+const ink=[];S.sc.traverse(x=>{if(x.ink){ink.push(x.ink)}});ink.forEach(k=>k.visible=false);o.push(T('noink',F));ink.forEach(k=>k.visible=true);
+S.sun.castShadow=false;o.push(T('nosh',F));return o.join('\n')}));await b.close();s.close()})();

@@ -1,0 +1,1 @@
+const m=require('./shot.js');(async()=>{const {p,b,s}=await m.open('room.html',1280,720);let i=0;for(const o of JSON.parse(process.argv[2])){console.log(await p.evaluate(o=>shot(o),o));await p.screenshot({path:`/tmp/r${i++}.png`})}await b.close();s.close()})();

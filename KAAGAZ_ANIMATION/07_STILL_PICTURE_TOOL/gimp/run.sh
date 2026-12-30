@@ -1,0 +1,1 @@
+cat lib.scm th.scm th2.scm th3.scm $1.scm > /tmp/run_$1.scm; echo '(gimp-quit 0)' >> /tmp/run_$1.scm; gimp -i -b "(load \"/tmp/run_$1.scm\")" > log_$1 2>&1; grep -iE "error|unbound|illegal" log_$1 | head -4

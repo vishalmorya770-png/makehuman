@@ -1,0 +1,2 @@
+// node sheet.js s1 out.png t1 t2 ...   -> contact sheet frames
+const m=require('./shot.js'),fs=require('fs');(async()=>{const [,,s,pre,...ts]=process.argv;const {p,b,s:sv}=await m.open('film.html?s='+s,1920,1080);const t0=Date.now();let i=0;for(const t of ts){const d=await p.evaluate(t=>snap(t),+t);fs.writeFileSync(`${pre}${String(i++).padStart(3,'0')}.jpg`,Buffer.from(d,'base64'))}console.log('ms/frame',(Date.now()-t0)/ts.length);await b.close();sv.close()})();

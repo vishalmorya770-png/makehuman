@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf8><body style="margin:0"><script type=module>
+import {T,V,INK} from './core.js';import {build} from './set.js';
+const W=1280,H=720;const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;document.body.appendChild(R.domElement);
+const sc=new T.Scene();sc.background=new T.Color(0x0a1122);const {W:S,P}=build();sc.add(S);
+const hemi=new T.HemisphereLight(0x8fa8e8,0x4a4068,1.35);sc.add(hemi);const d=new T.DirectionalLight(0xffb066,3.2);d.position.set(1.8,4.6,9.5);d.target.position.set(-.4,.2,-1.2);d.castShadow=true;d.shadow.mapSize.set(2048,2048);Object.assign(d.shadow.camera,{left:-7,right:7,top:4,bottom:-4,near:1,far:20});d.shadow.normalBias=.02;d.shadow.bias=-.0004;sc.add(d,d.target);const f=new T.DirectionalLight(0x9db8ff,.7);f.position.set(-3,3,3);sc.add(f);
+const cam=new T.PerspectiveCamera(50,W/H,.05,60);P.setClock(220,14);
+window.shot=o=>{const a=o.cam;cam.fov=o.fov||50;cam.updateProjectionMatrix();cam.position.set(a[0],a[1],a[2]);cam.lookAt(a[3],a[4],a[5]);P.ceil.visible=!o.top;const t=performance.now();R.render(sc,cam);const q=new Uint8Array(4);R.getContext().readPixels(0,0,1,1,6408,5121,q);return performance.now()-t};window.ok=1;
+</script>

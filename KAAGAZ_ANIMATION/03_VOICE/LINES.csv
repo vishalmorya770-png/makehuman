@@ -1,0 +1,139 @@
+﻿file,scene,who,line,how_to_say,seconds
+lines/Ankur/s01_000_Ankur.wav,1,Ankur,"मम्मी! बत्ती मत जलाना!","घबराकर, तेज़",1.33
+lines/Mummy/s01_001_Mummy.wav,1,Mummy,"हाय राम! चोर समझ के अभी मार देती!","चौंककर, साँस फूली",2.44
+lines/Ankur/s01_002_Ankur.wav,1,Ankur,"सूँघो।","फुसफुसाकर",0.59
+lines/Mummy/s01_003_Mummy.wav,1,Mummy,"...गैस।","डर से धीमी",0.56
+lines/Mummy/s01_004_Mummy.wav,1,Mummy,"सुनिए! उठिए!","घबराकर",1.09
+lines/Papa/s01_005_Papa.wav,1,Papa,"बिजली नहीं है। सो जाओ।","गहरी नींद में, बुदबुदाकर",2.24
+lines/Mummy/s01_006_Mummy.wav,1,Mummy,"गैस है!","चीख़कर",0.80
+lines/Papa/s01_007_Papa.wav,1,Papa,"तो चाय बना दो।","नींद में, मासूम",1.48
+lines/Papa/s01_008_Papa.wav,1,Papa,"गैस है?!","अचानक जागकर, चौंककर",0.81
+lines/Mummy/s01_009_Mummy.wav,1,Mummy,"बत्ती मत जलाना!","चीख़कर",1.00
+lines/Ankur/s01_010_Ankur.wav,1,Ankur,"बत्ती मत जलाना!","चीख़कर",0.75
+lines/Pinky/s02_011_Pinky.wav,2,Pinky,"पर लाइट तो है ही नहीं।","मासूम",1.39
+lines/Ankur/s02_012_Ankur.wav,2,Ankur,"अभी नहीं है। रोज़ कब आती है?","दबी, तेज़",2.41
+lines/Pinky/s02_013_Pinky.wav,2,Pinky,"चार बजे।","मासूम",0.86
+lines/Ankur/s02_014_Ankur.wav,2,Ankur,"पंखा, फ्रिज, टीवी। चार बजे सब अपने आप चालू। एक चिंगारी... और सब ख़त्म।","डरा हुआ, धीमा होता",5.61
+lines/Mummy/s02_015_Mummy.wav,2,Mummy,"टीवी किसने चालू छोड़ा?","डाँटकर",1.22
+lines/Ankur/s02_016_Ankur.wav,2,Ankur,"मम्मी, अभी?","चिढ़कर",0.46
+lines/Mummy/s02_017_Mummy.wav,2,Mummy,"तो मेन गिरा दीजिए।","जल्दी में",0.99
+lines/Mummy/s02_018_Mummy.wav,2,Mummy,"मेन गिरा दीजिए ना!","और ज़ोर से",1.03
+lines/Papa/s02_019_Papa.wav,2,Papa,"वो... बार-बार गिर जाता था। तो मैंने तार सीधा जोड़ दिया।","झिझककर, शर्मिंदा",3.97
+lines/Mummy/s02_020_Mummy.wav,2,Mummy,"मतलब?","शक से",0.45
+lines/Papa/s02_021_Papa.wav,2,Papa,"अब कभी नहीं गिरेगा। पक्का काम किया है।","धीमा, गर्व और शर्म साथ",2.49
+lines/Pinky/s02_022_Pinky.wav,2,Pinky,"पापा, ये अच्छी बात नहीं है।","मासूम, गंभीर",2.69
+lines/Mummy/s02_023_Mummy.wav,2,Mummy,"सब बाहर। अभी।","सख़्त",1.56
+lines/Pinky/s03_024_Pinky.wav,3,Pinky,"पापा... दरवाज़ा नहीं आया।","मासूम",2.61
+lines/Mummy/s03_025_Mummy.wav,3,Mummy,"इसे भी ठीक किया था?","ताना, दाँत भींचकर",1.00
+lines/Papa/s03_026_Papa.wav,3,Papa,"पिछले हफ़्ते।","धीमा",0.70
+lines/Mummy/s03_027_Mummy.wav,3,Mummy,"किससे?","ठंडा ग़ुस्सा",0.67
+lines/Papa/s03_028_Papa.wav,3,Papa,"...टेप से।","शर्मिंदा",0.62
+lines/Mummy/s03_029_Mummy.wav,3,Mummy,"इनका बस चले तो मुझे भी टेप से जोड़ दें।","ताना",2.05
+lines/Papa/s03_030_Papa.wav,3,Papa,"तुम टूटी ही कब हो?","नरम, प्यार से",0.93
+lines/Ankur/s03_031_Ankur.wav,3,Ankur,"पेचकस लाऊँ?","जल्दी में",0.55
+lines/Mummy/s03_032_Mummy.wav,3,Mummy,"लोहे पे लोहा मारेगा? चिंगारी चाहिए तुझे?","डाँट",2.49
+lines/Ankur/s03_033_Ankur.wav,3,Ankur,"तो खिड़की!","उम्मीद से",0.62
+lines/Papa/s03_034_Papa.wav,3,Papa,"ठंड आती थी।","सफ़ाई देते हुए",1.13
+lines/Mummy/s03_035_Mummy.wav,3,Mummy,"अब कुछ नहीं आएगा। हवा भी नहीं।","कड़वा",1.99
+lines/Ankur/s03_036_Ankur.wav,3,Ankur,"इतनी मज़बूत टेप लाते कहाँ से हो?!","ज़ोर लगाते हुए, चिढ़ा",1.68
+lines/Papa/s03_037_Papa.wav,3,Papa,"पक्का काम है।","धीरे, थोड़ा गर्व",0.75
+lines/Papa/s03_038_Papa.wav,3,Papa,"रुको! शीशा...","घबराकर",1.33
+lines/Mummy/s03_039_Mummy.wav,3,Mummy,"ये आपने लगाया था?","रुककर, गंभीर",1.51
+lines/Papa/s03_040_Papa.wav,3,Papa,"नहीं।","सीधा",0.47
+lines/Mummy/s03_041_Mummy.wav,3,Mummy,"तब टूट जाएगा।","ठंडा, पक्का",0.71
+lines/Ankur/s03_042_Ankur.wav,3,Ankur,"हवा आ रही है... पर गैस भी तो आ रही है।","राहत से डर में",3.63
+lines/Mummy/s03_043_Mummy.wav,3,Mummy,"नीचे वालों को आवाज़ दो!","जल्दी में",1.12
+lines/Pinky/s03_044_Pinky.wav,3,Pinky,"वो तो शादी में गए हैं। पापा को चाबी भी दी थी।","मासूम",3.52
+lines/Mummy/s03_045_Mummy.wav,3,Mummy,"चाबी कहाँ है?","उम्मीद से",0.61
+lines/Papa/s03_046_Papa.wav,3,Papa,"...टेप से चिपकाई थी।","शर्मिंदा",1.30
+lines/Mummy/s03_047_Mummy.wav,3,Mummy,"कहाँ?","ठंडा",0.49
+lines/Papa/s03_048_Papa.wav,3,Papa,"दरवाज़े के बाहर।","बहुत धीमा",0.91
+lines/Ankur/s04_049_Ankur.wav,4,Ankur,"टेप! गैस के पाइप पे टेप, पापा?","ग़ुस्से में हैरान",2.37
+lines/Papa/s04_050_Papa.wav,4,Papa,"बस दो दिन के लिए लगाई थी।","सफ़ाई",1.47
+lines/Ankur/s04_051_Ankur.wav,4,Ankur,"कब?","सख़्त",0.35
+lines/Papa/s04_052_Papa.wav,4,Papa,"...दिवाली पे।","शर्मिंदा",0.69
+lines/Ankur/s04_053_Ankur.wav,4,Ankur,"नया पाइप कितने का आता है? बोलो ना! कितने का?","ग़ुस्सा, आवाज़ टूटती",2.17
+lines/Mummy/s04_054_Mummy.wav,4,Mummy,"रेगुलेटर बंद कीजिए!","दूर से, चिल्लाकर",1.06
+lines/Papa/s04_055_Papa.wav,4,Papa,"ये गोल घूम रहा है।","घबराया",1.18
+lines/Mummy/s04_056_Mummy.wav,4,Mummy,"इसे भी?","थकी, हैरान",0.60
+lines/Papa/s04_057_Papa.wav,4,Papa,"ढीला था।","बहुत धीमा",0.72
+lines/Pinky/s04_058_Pinky.wav,4,Pinky,"भैया... आवाज़ वहाँ से नहीं आ रही।","धीरे, झिझककर",2.78
+lines/Ankur/s04_059_Ankur.wav,4,Ankur,"पिंकी, पीछे हट!","चिल्लाकर",1.12
+lines/Pinky/s04_060_Pinky.wav,4,Pinky,"पर भैया...","डरी",0.88
+lines/Ankur/s04_061_Ankur.wav,4,Ankur,"बोला ना, पीछे हट!","और ज़ोर से",0.85
+lines/Pinky/s04_062_Pinky.wav,4,Pinky,"मम्मी... दादी कहाँ हैं?","धीमी, डरी",2.08
+lines/Mummy/s05_063_Mummy.wav,5,Mummy,"माँजी! माचिस नीचे रखिए!","चीख़कर",1.38
+lines/Dadi/s05_064_Dadi.wav,5,Dadi,"चार बजने दो। दीया जलाना है।","शांत",3.68
+lines/Mummy/s05_065_Mummy.wav,5,Mummy,"आज नहीं माँजी!","विनती",1.02
+lines/Dadi/s05_066_Dadi.wav,5,Dadi,"चालीस साल में एक दिन नहीं छूटा।","ज़िद, नरम",3.68
+lines/Ankur/s05_067_Ankur.wav,5,Ankur,"दादी, पूरे घर में गैस भरी है!","घबराकर",1.36
+lines/Dadi/s05_068_Dadi.wav,5,Dadi,"कहाँ? मुझे तो कुछ नहीं आ रहा।","हैरान",3.83
+lines/Ankur/s05_069_Ankur.wav,5,Ankur,"इतनी तेज़ बदबू है, दादी!","हैरान",1.47
+lines/Pinky/s05_070_Pinky.wav,5,Pinky,"दादी... आपको बदबू नहीं आती?","बहुत धीमी, नरम",2.55
+lines/Dadi/s05_071_Dadi.wav,5,Dadi,"दो साल से कुछ नहीं आता।","आम बात की तरह, थकी",2.54
+lines/Mummy/s05_072_Mummy.wav,5,Mummy,"आपने बताया क्यों नहीं?","नरम, दुखी",1.26
+lines/Dadi/s05_073_Dadi.wav,5,Dadi,"बता देती... तो तुम लोग मुझे रसोई में आने देते?","काँपती, धीमी",5.31
+lines/Papa/s05_074_Papa.wav,5,Papa,"माँ, आज दीया रहने दो।","बहुत नरम",1.92
+lines/Dadi/s05_075_Dadi.wav,5,Dadi,"तू चार बजे मिला था।","दूर खोई हुई",2.08
+lines/Ankur/s06_076_Ankur.wav,6,Ankur,"कोई हाथ मत लगाना।","फुसफुसाकर",0.98
+lines/Mummy/s06_077_Mummy.wav,6,Mummy,"हे भगवान। बबलू की गाड़ी तो चार बजे की थी।","घबराकर",1.92
+lines/Pinky/s06_078_Pinky.wav,6,Pinky,"मामा आ गए?","ख़ुश",0.86
+lines/Ankur/s06_079_Ankur.wav,6,Ankur,"आते ही सबसे पहले क्या करेंगे?","डर समझते हुए",1.22
+lines/Pinky/s06_080_Pinky.wav,6,Pinky,"घंटी बजाएँगे! मामा तो घंटी पे हाथ रख के भूल जाते हैं।","मासूम उत्साह",4.44
+lines/Mummy/s06_081_Mummy.wav,6,Mummy,"अरे, बिजली ही नहीं है। घंटी बजेगी कैसे?","राहत, हल्की हँसी",2.15
+lines/Papa/s06_082_Papa.wav,6,Papa,"बजेगी।","मरा हुआ सा",0.61
+lines/Mummy/s06_083_Mummy.wav,6,Mummy,"क्या मतलब, बजेगी?","धीरे-धीरे डर",0.91
+lines/Papa/s06_084_Papa.wav,6,Papa,"बैटरी लगा दी थी। बिजली जाए, तब भी बजे।","शर्मिंदा",2.78
+lines/Mummy/s06_085_Mummy.wav,6,Mummy,"आगे मत बोलिएगा।","ठंडी, रोकते हुए",0.84
+lines/Papa/s06_086_Papa.wav,6,Papa,"...पक्का काम किया है।","बहुत धीमा, रोनी सूरत",0.96
+lines/Ankur/s07_087_Ankur.wav,7,Ankur,"चादर लाओ! गैस नीचे बैठती है। हवा करो, बाहर धकेलो!","हुक्म, तेज़",3.08
+lines/Ankur/s07_088_Ankur.wav,7,Ankur,"बंद हो गई! कैसे किया?","हाँफते, ख़ुश",1.29
+lines/Papa/s07_089_Papa.wav,7,Papa,"...टेप और लगा दी।","छुपाते हुए, भारी",1.13
+lines/Ankur/s07_090_Ankur.wav,7,Ankur,"फिर टेप!","चिढ़कर",1.31
+lines/Mummy/s08_091_Mummy.wav,8,Mummy,"घंटी मत बजाना! बबलू! घंटी मत बजाना!","पूरे गले से चिल्लाकर",3.32
+lines/Mama/s08_092_Mama.wav,8,Mama,"भूऽऽत!","डरकर चीख़",1.23
+lines/Pinky/s08_093_Pinky.wav,8,Pinky,"मामा, घंटी मत बजाना!","चिल्लाकर",1.93
+lines/Mama/s08_094_Mama.wav,8,Mama,"पिंकी? बाक़ी की पिंकी कहाँ है?","डरा, हैरान",2.52
+lines/Mummy/s08_095_Mummy.wav,8,Mummy,"बबलू! घर में गैस भरी है! नीचे जा, उन्नीस सौ छह पे फ़ोन कर!","चिल्लाकर",3.41
+lines/Mama/s08_096_Mama.wav,8,Mama,"दीदी, पहले दरवाज़ा तो खोलो!","घबराया",2.25
+lines/Mummy/s08_097_Mummy.wav,8,Mummy,"हैंडल तेरे जीजाजी के हाथ में है!","झल्लाकर",1.56
+lines/Mama/s08_098_Mama.wav,8,Mama,"तो जीजाजी से बोलो खोल दें!","भोला, घबराया",1.81
+lines/Ankur/s08_099_Ankur.wav,8,Ankur,"पापा, टेप से नहीं होगा।","टूटी आवाज़",1.01
+lines/Mummy/s08_100_Mummy.wav,8,Mummy,"होने दे।","धीमी, भरोसे से",0.64
+lines/Papa/s08_101_Papa.wav,8,Papa,"चलो!","ज़ोर से, हाँफते",0.36
+lines/TV/s09_102_TV.wav,9,TV,"और अब देखिए, घर घर की खुशियाँ!","टीवी का जोशीला एंकर",2.31
+lines/Mummy/s09_103_Mummy.wav,9,Mummy,"टीवी किसने चालू छोड़ा था?","ठंडी, हाँफती",1.34
+lines/Ankur/s09_104_Ankur.wav,9,Ankur,"...अभी भी?","थका, हैरान",0.47
+lines/Mummy/s09_105_Mummy.wav,9,Mummy,"आपके हाथ काँप रहे हैं।","नरम",2.08
+lines/Papa/s09_106_Papa.wav,9,Papa,"ठंड है।","काँपती, छुपाते हुए",0.65
+lines/Mistri/s10_107_Mistri.wav,10,Mistri,"पाइप से तो एक बूँद नहीं निकली।","काम वाला, आम",1.32
+lines/Ankur/s10_108_Ankur.wav,10,Ankur,"मतलब?","हैरान",0.37
+lines/Mistri/s10_109_Mistri.wav,10,Mistri,"इतनी टेप है भाई साहब, पाइप सड़ जाएगा, टेप नहीं खुलेगी।","मज़ाकिया",3.47
+lines/Ankur/s10_110_Ankur.wav,10,Ankur,"तो गैस निकली कहाँ से?","धीमा",1.57
+lines/Mistri/s10_111_Mistri.wav,10,Mistri,"चूल्हे से। दूध उबल के गिरा, आँच बुझ गई, बटन खुला रह गया। रात को दूध किसने चढ़ाया था?","आम, सीधा",6.07
+lines/Papa/s10_112_Papa.wav,10,Papa,"मैंने।","जल्दी, पक्का",0.42
+lines/Mummy/s10_113_Mummy.wav,10,Mummy,"आपने? आपको दूध उबालना कब से...","हैरान, फिर रुकती",2.12
+lines/Mummy/s10_114_Mummy.wav,10,Mummy,"हाँ। रोज़ उबालते हैं। रोज़ गिराते हैं।","भरा गला, सँभालते हुए",1.77
+lines/Mistri/s10_115_Mistri.wav,10,Mistri,"पाइप और रेगुलेटर आज ही नया लगवाइए। और रात को सोने से पहले रेगुलेटर बंद।","समझाते हुए",4.24
+lines/Papa/s11_116_Papa.wav,11,Papa,"माँ। चश्मा।","बहुत नरम",1.55
+lines/Dadi/s11_117_Dadi.wav,11,Dadi,"आठ साल का था तू। मेले में खो गया था। तीन दिन ढूँढा।","याद में खोई, धीमी",6.87
+lines/Dadi/s11_118_Dadi.wav,11,Dadi,"चौथे दिन, सुबह चार बजे, दरवाज़े पे खड़ा था। तब से रोज़ दीया जलाती हूँ... तेरे लिए।","काँपती, प्यार",9.89
+lines/Dadi/s11_119_Dadi.wav,11,Dadi,"और कल रात... मैंने ही...","टूटती, रोती",2.64
+lines/Dadi/s11_120_Dadi.wav,11,Dadi,"अंकुर खाँस रहा था। सोचा, हल्दी वाला दूध...","रोते हुए सफ़ाई",4.60
+lines/Papa/s11_121_Papa.wav,11,Papa,"पता है।","बहुत नरम",0.47
+lines/Dadi/s11_122_Dadi.wav,11,Dadi,"मुझे गंध ही नहीं आई, बेटा।","रोती",2.19
+lines/Papa/s11_123_Papa.wav,11,Papa,"पता है, माँ।","नरम",0.71
+lines/Dadi/s11_124_Dadi.wav,11,Dadi,"कब से पता है?","हैरान, धीमी",1.06
+lines/Papa/s11_125_Papa.wav,11,Papa,"जब आपकी खीर जल गई थी... और आपको पता नहीं चला।","बहुत धीमा, प्यार",3.17
+lines/Dadi/s11_126_Dadi.wav,11,Dadi,"तूने तो... दो कटोरी खाई थी।","टूटती, हैरान",2.86
+lines/Papa/s11_127_Papa.wav,11,Papa,"अच्छी बनी थी।","भरा गला, मुस्कुराता",0.92
+lines/Ankur/s12_128_Ankur.wav,12,Ankur,"रहने दो, पापा।","नरम",0.90
+lines/Papa/s12_129_Papa.wav,12,Papa,"क्यों?","हैरान",0.32
+lines/Ankur/s12_130_Ankur.wav,12,Ankur,"पक्का काम करती है।","मुस्कुराता, नरम",0.99
+lines/Pinky/s12_131_Pinky.wav,12,Pinky,"मम्मी, बत्ती जला दूँ?","मासूम",1.92
+lines/Mummy/s12_132_Mummy.wav,12,Mummy,"जला दे।","मुस्कुराती",1.08
+lines/Mama/s12_133_Mama.wav,12,Mama,"बत्ती आ गई ना? अब तो बजा सकता हूँ?","दूर से, ख़ुश",2.24
+lines/Mummy/s12_134_Mummy.wav,12,Mummy,"हाथ हटा, बबलू!","झल्लाकर, हँसती",1.41
+lines/Dadi/s12_135_Dadi.wav,12,Dadi,"कुछ आ रहा है क्या?","उम्मीद से, धीमी",1.24
+lines/Papa/s12_136_Papa.wav,12,Papa,"खीर।","प्यार से",0.49
+lines/Ankur/s12_137_Ankur.wav,12,Ankur,"दादी... एक कटोरी और मिलेगी?","भरा गला, प्यार",1.96
