@@ -440,6 +440,44 @@
 "07_STILL_PICTURE_TOOL/gimp/th.scm",still तस्वीर का code,5
 "07_STILL_PICTURE_TOOL/gimp/th2.scm",still तस्वीर का code,2
 "07_STILL_PICTURE_TOOL/gimp/th3.scm",still तस्वीर का code,2
+"08_THUMBNAILS/README.md",thumbnail,2
+"08_THUMBNAILS/preview.jpg",thumbnail,156
+"08_THUMBNAILS/1_Naya_Style/Naya 1 Gas Khuli Hai Layers.xcf",thumbnail,14565
+"08_THUMBNAILS/1_Naya_Style/Naya 1 Gas Khuli Hai.png",thumbnail,620
+"08_THUMBNAILS/1_Naya_Style/Naya 2 Dadi Ruko Layers.xcf",thumbnail,13294
+"08_THUMBNAILS/1_Naya_Style/Naya 2 Dadi Ruko.png",thumbnail,710
+"08_THUMBNAILS/1_Naya_Style/Naya 3 Kiska Haath Layers.xcf",thumbnail,12862
+"08_THUMBNAILS/1_Naya_Style/Naya 3 Kiska Haath.png",thumbnail,662
+"08_THUMBNAILS/2_Paanch_Thumbnail/1 Inhe Pata Hi Nahin Layers.xcf",thumbnail,14401
+"08_THUMBNAILS/2_Paanch_Thumbnail/1 Inhe Pata Hi Nahin.png",thumbnail,659
+"08_THUMBNAILS/2_Paanch_Thumbnail/2 Bas 1 Minute Layers.xcf",thumbnail,16244
+"08_THUMBNAILS/2_Paanch_Thumbnail/2 Bas 1 Minute.png",thumbnail,729
+"08_THUMBNAILS/2_Paanch_Thumbnail/3 Ye Kiska Haath Layers.xcf",thumbnail,12172
+"08_THUMBNAILS/2_Paanch_Thumbnail/3 Ye Kiska Haath.png",thumbnail,651
+"08_THUMBNAILS/2_Paanch_Thumbnail/4 Pakka Kaam Layers.xcf",thumbnail,18374
+"08_THUMBNAILS/2_Paanch_Thumbnail/4 Pakka Kaam.png",thumbnail,734
+"08_THUMBNAILS/2_Paanch_Thumbnail/5 Mat Dabana Layers.xcf",thumbnail,13196
+"08_THUMBNAILS/2_Paanch_Thumbnail/5 Mat Dabana.png",thumbnail,625
+"08_THUMBNAILS/3_Pehle_Do/Thumbnail 1 Dadi Nahin.png",thumbnail,718
+"08_THUMBNAILS/3_Pehle_Do/Thumbnail 1 Layers.xcf",thumbnail,16696
+"08_THUMBNAILS/3_Pehle_Do/Thumbnail 2 Layers.xcf",thumbnail,17637
+"08_THUMBNAILS/3_Pehle_Do/Thumbnail 2 Mat Daba.png",thumbnail,713
+"08_THUMBNAILS/gimp_recipe/r1.scm",thumbnail,3
+"08_THUMBNAILS/gimp_recipe/r2.scm",thumbnail,3
+"08_THUMBNAILS/gimp_recipe/r3.scm",thumbnail,2
+"08_THUMBNAILS/gimp_recipe/a/T1_ankur.png",thumbnail,281
+"08_THUMBNAILS/gimp_recipe/a/T1_bg.png",thumbnail,748
+"08_THUMBNAILS/gimp_recipe/a/T1_cyl.png",thumbnail,80
+"08_THUMBNAILS/gimp_recipe/a/T1_maa.png",thumbnail,434
+"08_THUMBNAILS/gimp_recipe/a/T2_ankur.png",thumbnail,231
+"08_THUMBNAILS/gimp_recipe/a/T2_bg.png",thumbnail,1030
+"08_THUMBNAILS/gimp_recipe/a/T2_dadi.png",thumbnail,261
+"08_THUMBNAILS/gimp_recipe/a/T2_maa.png",thumbnail,159
+"08_THUMBNAILS/gimp_recipe/a/T2_papa.png",thumbnail,261
+"08_THUMBNAILS/gimp_recipe/a/T3_arm.png",thumbnail,82
+"08_THUMBNAILS/gimp_recipe/a/T3_bg.png",thumbnail,1363
+"08_THUMBNAILS/gimp_recipe/a/T3_mama.png",thumbnail,548
+"08_THUMBNAILS/gimp_recipe/a/T3_pinky.png",thumbnail,82
 "_PREVIEW/family.jpg",preview,144
 "_PREVIEW/house.jpg",preview,160
 "_PREVIEW/sheets.jpg",preview,389

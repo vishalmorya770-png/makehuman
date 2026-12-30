@@ -16,6 +16,7 @@
 | कहानी, संवाद | [05_STORY](05_STORY) |
 | फिल्म का engine: किरदार, घर, 12 सीन | [06_ENGINE](06_ENGINE) |
 | Character sheet और still तस्वीर बनाने का औज़ार | [07_STILL_PICTURE_TOOL](07_STILL_PICTURE_TOOL) |
+| Thumbnails, GIMP की layers के साथ | [08_THUMBNAILS](08_THUMBNAILS) |
 | **कौन सी चीज़ कहाँ से बनी (Google या अपना code)** | [SOURCES.md](SOURCES.md) |
 | स्टाइल के नियम | [STYLE_GUIDE.md](STYLE_GUIDE.md) |
 | क्या यहाँ नहीं है | [NOT_INCLUDED.md](NOT_INCLUDED.md) |
